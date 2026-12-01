@@ -17,6 +17,8 @@ public class PlayerLook : MonoBehaviour
     void Update()
     {
         HandleMouseLook();
+
+        lookInput = Vector2.zero; // Reset look input after handling it
     }
     public void OnLook(InputValue Value)
     {
@@ -25,6 +27,11 @@ public class PlayerLook : MonoBehaviour
 
     void HandleMouseLook()
     {
+        if (lookInput.sqrMagnitude < 0.001f)
+        {
+            return;
+        }
+
         float mouseX = lookInput.x * Mouse_sensitivity * Time.deltaTime;
         float mouseY = lookInput.y * Mouse_sensitivity * Time.deltaTime;
 

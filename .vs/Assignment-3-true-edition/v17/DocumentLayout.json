@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\unity\\Assignment 3\\Assignment-3-true-edition\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|e:\\unity\\assignment 3\\assignment-3-true-edition\\assets\\scripts\\enemyscipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemyscipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|e:\\unity\\assignment 3\\assignment-3-true-edition\\assets\\scripts\\melee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\melee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|E:\\unity\\Assignment 3\\Assignment-3-true-edition\\assets\\scripts\\playerlook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playerlook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|E:\\unity\\Assignment 3\\Assignment-3-true-edition\\assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EnemyScipt.cs",
+              "DocumentMoniker": "E:\\unity\\Assignment 3\\Assignment-3-true-edition\\Assets\\Scripts\\EnemyScipt.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\EnemyScipt.cs",
+              "ToolTip": "E:\\unity\\Assignment 3\\Assignment-3-true-edition\\Assets\\Scripts\\EnemyScipt.cs",
+              "RelativeToolTip": "Assets\\Scripts\\EnemyScipt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:31:53.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PlayerLook.cs",
+              "DocumentMoniker": "E:\\unity\\Assignment 3\\Assignment-3-true-edition\\Assets\\Scripts\\PlayerLook.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerLook.cs",
+              "ToolTip": "E:\\unity\\Assignment 3\\Assignment-3-true-edition\\Assets\\Scripts\\PlayerLook.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerLook.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwB0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T23:55:07.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PlayerMovement.cs",
+              "DocumentMoniker": "E:\\unity\\Assignment 3\\Assignment-3-true-edition\\Assets\\Scripts\\PlayerMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerMovement.cs",
+              "ToolTip": "E:\\unity\\Assignment 3\\Assignment-3-true-edition\\Assets\\Scripts\\PlayerMovement.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerMovement.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAIwB0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T23:53:20.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Melee.cs",
+              "DocumentMoniker": "E:\\unity\\Assignment 3\\Assignment-3-true-edition\\Assets\\Scripts\\Melee.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Melee.cs",
+              "ToolTip": "E:\\unity\\Assignment 3\\Assignment-3-true-edition\\Assets\\Scripts\\Melee.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Melee.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwCUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T23:09:23.195Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
