@@ -1,9 +1,21 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio 15
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CFXRRuntime", "CFXRRuntime.csproj", "{2686293F-8B63-C996-DFA5-8E0C723ED914}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CFXRDemo", "CFXRDemo.csproj", "{54C76941-07BF-8035-B4D1-223AAAEAD878}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CFXREditor", "CFXREditor.csproj", "{2DF61739-F05F-B4D9-97B8-EBE42816638D}"
+EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor", "Assembly-CSharp-Editor.csproj", "{6248838E-5C5E-7F7D-6561-91AADC0704E0}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{3A15E4E9-6BA5-81D0-052C-53EBEDDC4278}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KinoBloom.Runtime", "KinoBloom.Runtime.csproj", "{499C4067-0984-E50A-3955-9EFD9DC6994A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CFXR.WelcomeScreen", "CFXR.WelcomeScreen.csproj", "{84D6646E-A9FB-8DD5-5882-63C840280CEB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ToonyColorsPro.Demo.Editor", "ToonyColorsPro.Demo.Editor.csproj", "{697E5141-5843-22DF-9A4B-C42A9B7356D2}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -11,6 +23,18 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2686293F-8B63-C996-DFA5-8E0C723ED914}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2686293F-8B63-C996-DFA5-8E0C723ED914}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2686293F-8B63-C996-DFA5-8E0C723ED914}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2686293F-8B63-C996-DFA5-8E0C723ED914}.Release|Any CPU.Build.0 = Release|Any CPU
+		{54C76941-07BF-8035-B4D1-223AAAEAD878}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{54C76941-07BF-8035-B4D1-223AAAEAD878}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{54C76941-07BF-8035-B4D1-223AAAEAD878}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{54C76941-07BF-8035-B4D1-223AAAEAD878}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2DF61739-F05F-B4D9-97B8-EBE42816638D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2DF61739-F05F-B4D9-97B8-EBE42816638D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2DF61739-F05F-B4D9-97B8-EBE42816638D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2DF61739-F05F-B4D9-97B8-EBE42816638D}.Release|Any CPU.Build.0 = Release|Any CPU
 		{6248838E-5C5E-7F7D-6561-91AADC0704E0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{6248838E-5C5E-7F7D-6561-91AADC0704E0}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{6248838E-5C5E-7F7D-6561-91AADC0704E0}.Release|Any CPU.ActiveCfg = Release|Any CPU
@@ -19,6 +43,18 @@ Global
 		{3A15E4E9-6BA5-81D0-052C-53EBEDDC4278}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{3A15E4E9-6BA5-81D0-052C-53EBEDDC4278}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{3A15E4E9-6BA5-81D0-052C-53EBEDDC4278}.Release|Any CPU.Build.0 = Release|Any CPU
+		{499C4067-0984-E50A-3955-9EFD9DC6994A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{499C4067-0984-E50A-3955-9EFD9DC6994A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{499C4067-0984-E50A-3955-9EFD9DC6994A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{499C4067-0984-E50A-3955-9EFD9DC6994A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{84D6646E-A9FB-8DD5-5882-63C840280CEB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{84D6646E-A9FB-8DD5-5882-63C840280CEB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{84D6646E-A9FB-8DD5-5882-63C840280CEB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{84D6646E-A9FB-8DD5-5882-63C840280CEB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{697E5141-5843-22DF-9A4B-C42A9B7356D2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{697E5141-5843-22DF-9A4B-C42A9B7356D2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{697E5141-5843-22DF-9A4B-C42A9B7356D2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{697E5141-5843-22DF-9A4B-C42A9B7356D2}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
