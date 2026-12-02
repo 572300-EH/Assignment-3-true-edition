@@ -1,16 +1,20 @@
  using UnityEngine;
+using UnityEngine.VFX;
+
 
 public class Slash : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    [SerializeField] private Melee meleescript;
+    [SerializeField] VisualEffect SlashVFX;
+     public void Animate()
     {
-        
-    }
+        float size = meleescript.attackrange * 4;
+        transform.localScale = new Vector3(size*2, size, size);
+        PlayVFX();
 
-    // Update is called once per frame
-    void Update()
+    }
+    void PlayVFX()
     {
-        
+        SlashVFX.Play();
     }
 }

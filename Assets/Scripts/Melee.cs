@@ -14,6 +14,8 @@ private bool canAttack = true;
     public float WindTime = 0.1f; // Time before the attack hits
     public float AttackCooldown = 0.5f; // Time between attacks 
 
+    [SerializeField]Slash SlashSCript;
+
     public Transform attackpoint;
     public float attackrange;
     public LayerMask EnemyLayer;
@@ -30,6 +32,7 @@ private bool canAttack = true;
         {
             StartCoroutine(Attack());
         }
+        
     }
     IEnumerator Attack()
     {
@@ -37,6 +40,7 @@ private bool canAttack = true;
         animator.Play("Dagger Swing");
         yield return new WaitForSeconds(WindTime);
 
+        SlashSCript.Animate();
         Collider[] hits = Physics.OverlapSphere(attackpoint.position, attackrange,EnemyLayer);
         foreach (Collider hit in hits)
         {
@@ -55,4 +59,5 @@ private bool canAttack = true;
         Gizmos.DrawWireSphere(attackpoint.position, attackrange);
     }
 }
+
 
