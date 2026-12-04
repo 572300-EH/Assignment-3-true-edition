@@ -6,6 +6,7 @@ public class EnemyScipt : MonoBehaviour,IDamageable
     public float Health;
     [SerializeField] private ParticleSystem ImpactParticles;
     [SerializeField] private Material HitMaterial;
+    [SerializeField] private EXPManager EXPManager;
     private Material NormMaterial;
 
     private ParticleSystem ImpactInstance;
@@ -20,6 +21,7 @@ public class EnemyScipt : MonoBehaviour,IDamageable
         spawnImpactParticles();
         if (Health <= 0)
         {
+            EXPManager.GainEXP(1);
             Destroy(gameObject);
         }
         StartCoroutine(FlashHitMaterial());
