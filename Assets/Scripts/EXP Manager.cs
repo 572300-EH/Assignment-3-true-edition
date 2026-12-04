@@ -1,19 +1,31 @@
-using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 
 public class EXPManager : MonoBehaviour
 {
+    public static EXPManager Instance { get; private set; }
+
    public int Level;
-   public int CurrentEXP;
+   public int CurrentEXP = 0;
    public int EXPToNextLevel= 10;
    public float EXPGROWTHRATE = 1.5f;//times EXP requirement
    public Slider EXPBAR;
    public TMP_Text EXPTEXT;
 
+    private void Awake()
+    {
+        if (Instance != null && Instance != this)
+        {
+            Destroy(gameObject);
+            return;
+        }
+        Instance = this;
+    }
+
     private void Start()
     {
+        
         UpdateUI();
     }
     private void Update()
@@ -25,8 +37,9 @@ public class EXPManager : MonoBehaviour
     }
     public void GainEXP(int amount)
     {
+
         CurrentEXP += amount;
-        if (CurrentEXP >= EXPToNextLevel)
+        while (CurrentEXP >= EXPToNextLevel)
         {
             LevelUp();
         }

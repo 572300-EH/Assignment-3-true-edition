@@ -1,27 +1,44 @@
 using System.Collections;
 using UnityEngine;
 
-public class EnemyScipt : MonoBehaviour,IDamageable
+public class EnemyScript : MonoBehaviour,IDamageable
 {
+ 
+
     public float Health;
+    public float MAXHealth;
     [SerializeField] private ParticleSystem ImpactParticles;
     [SerializeField] private Material HitMaterial;
-    [SerializeField] private EXPManager EXPManager;
+    private HealthBar _healthBar;
     private Material NormMaterial;
 
     private ParticleSystem ImpactInstance;
     private void Awake()
     {
+        Health = MAXHealth;
         NormMaterial = GetComponent<Renderer>().material;
-    }
+
+        _healthBar = GetComponentInChildren<HealthBar>();
+        if(_healthBar != null)
+        {
+            _healthBar.Initalize(MAXHealth);
+        }
+}
 
     public void TakeDamage(float amount)
     {
         Health -= amount;
+        if(_healthBar != null)
+        {
+            _healthBar.SetHealth(Health, MAXHealth);
+        }
         spawnImpactParticles();
         if (Health <= 0)
         {
-            EXPManager.GainEXP(1);
+            if (EXPManager.Instance != null)
+            {
+                EXPManager.Instance.GainEXP(2);
+            }
             Destroy(gameObject);
         }
         StartCoroutine(FlashHitMaterial());
