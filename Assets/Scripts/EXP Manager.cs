@@ -10,8 +10,9 @@ public class EXPManager : MonoBehaviour
    public int CurrentEXP = 0;
    public int EXPToNextLevel= 10;
    public float EXPGROWTHRATE = 1.5f;//times EXP requirement
-   public Slider EXPBAR;
-   public TMP_Text EXPTEXT;
+   public float LerpSpeed = 0.05f;
+    public Slider EXPSLIDER;
+    public TMP_Text EXPTEXT;
 
     private void Awake()
     {
@@ -30,9 +31,16 @@ public class EXPManager : MonoBehaviour
     }
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Z))
+        if (!Mathf.Approximately(EXPSLIDER.value, CurrentEXP))
         {
-            GainEXP(2);
+            EXPSLIDER.value = Mathf.Lerp(EXPSLIDER.value, CurrentEXP, LerpSpeed);
+
+            if (Mathf.Abs(EXPSLIDER.value - CurrentEXP) < 0.01f)
+            {
+                EXPSLIDER.value = CurrentEXP
+;
+            }
+
         }
     }
     public void GainEXP(int amount)
@@ -58,8 +66,7 @@ public class EXPManager : MonoBehaviour
     }
     public void UpdateUI()
     {
-        EXPBAR.maxValue = EXPToNextLevel;
-        EXPBAR.value = CurrentEXP;
+        EXPSLIDER.maxValue = EXPToNextLevel;
         EXPTEXT.text = "Level: " + Level;
     }
 }

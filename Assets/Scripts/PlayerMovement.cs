@@ -3,6 +3,9 @@ using UnityEngine.InputSystem;
 
 public class NewMonoBehaviourScript : MonoBehaviour
 {
+    public int Health;//hp
+    public int MaxHealth;
+
     public float MoveSpeed = 5f;//Movement variables.
     public float JumpHeight = 5f;
 
@@ -49,4 +52,17 @@ public class NewMonoBehaviourScript : MonoBehaviour
         direction.Normalize();
         rb.linearVelocity = new Vector3(direction.x * MoveSpeed, rb.linearVelocity.y, direction.z * MoveSpeed);
     }
+    private void OnCollisionEnter(Collision collision)
+    {
+        if (collision.gameObject.CompareTag("Enemy"))
+        {
+            Health -= 1;
+            if (Health <= 0)
+            {
+                // Handle player death here
+                Debug.Log("Player has died.");
+            }
+        }
+    }
 }
+

@@ -3,16 +3,24 @@
   "WorkspaceRootPath": "E:\\unity\\Assignment 3\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{3A15E4E9-6BA5-81D0-052C-53EBEDDC4278}|Assembly-CSharp.csproj|e:\\unity\\assignment 3\\assets\\scripts\\enemyscipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A15E4E9-6BA5-81D0-052C-53EBEDDC4278}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemyscipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3A15E4E9-6BA5-81D0-052C-53EBEDDC4278}|Assembly-CSharp.csproj|e:\\unity\\assignment 3\\assets\\scripts\\melee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A15E4E9-6BA5-81D0-052C-53EBEDDC4278}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\melee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3A15E4E9-6BA5-81D0-052C-53EBEDDC4278}|Assembly-CSharp.csproj|E:\\unity\\Assignment 3\\assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A15E4E9-6BA5-81D0-052C-53EBEDDC4278}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3A15E4E9-6BA5-81D0-052C-53EBEDDC4278}|Assembly-CSharp.csproj|e:\\unity\\assignment 3\\assets\\scripts\\exp manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3A15E4E9-6BA5-81D0-052C-53EBEDDC4278}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\exp manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A15E4E9-6BA5-81D0-052C-53EBEDDC4278}|Assembly-CSharp.csproj|E:\\unity\\Assignment 3\\assets\\scripts\\healthbar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A15E4E9-6BA5-81D0-052C-53EBEDDC4278}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\healthbar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A15E4E9-6BA5-81D0-052C-53EBEDDC4278}|Assembly-CSharp.csproj|E:\\unity\\Assignment 3\\assets\\scripts\\enemyscipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A15E4E9-6BA5-81D0-052C-53EBEDDC4278}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemyscipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A15E4E9-6BA5-81D0-052C-53EBEDDC4278}|Assembly-CSharp.csproj|E:\\unity\\Assignment 3\\assets\\scripts\\melee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A15E4E9-6BA5-81D0-052C-53EBEDDC4278}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\melee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3A15E4E9-6BA5-81D0-052C-53EBEDDC4278}|Assembly-CSharp.csproj|E:\\unity\\Assignment 3\\assets\\scripts\\slash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -21,10 +29,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{3A15E4E9-6BA5-81D0-052C-53EBEDDC4278}|Assembly-CSharp.csproj|E:\\unity\\Assignment 3\\assets\\scripts\\playerlook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3A15E4E9-6BA5-81D0-052C-53EBEDDC4278}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playerlook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3A15E4E9-6BA5-81D0-052C-53EBEDDC4278}|Assembly-CSharp.csproj|E:\\unity\\Assignment 3\\assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3A15E4E9-6BA5-81D0-052C-53EBEDDC4278}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,37 +38,48 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
+              "Title": "HealthBar.cs",
+              "DocumentMoniker": "E:\\unity\\Assignment 3\\Assets\\Scripts\\HealthBar.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\HealthBar.cs",
+              "ToolTip": "E:\\unity\\Assignment 3\\Assets\\Scripts\\HealthBar.cs",
+              "RelativeToolTip": "Assets\\Scripts\\HealthBar.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T21:43:06.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "EnemyScipt.cs",
               "DocumentMoniker": "E:\\unity\\Assignment 3\\Assets\\Scripts\\EnemyScipt.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\EnemyScipt.cs",
               "ToolTip": "E:\\unity\\Assignment 3\\Assets\\Scripts\\EnemyScipt.cs",
               "RelativeToolTip": "Assets\\Scripts\\EnemyScipt.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAiAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T03:07:12.905Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-04T03:07:12.905Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "EXP Manager.cs",
               "DocumentMoniker": "E:\\unity\\Assignment 3\\Assets\\Scripts\\EXP Manager.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\EXP Manager.cs",
               "ToolTip": "E:\\unity\\Assignment 3\\Assets\\Scripts\\EXP Manager.cs",
               "RelativeToolTip": "Assets\\Scripts\\EXP Manager.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAxwDQAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAC0AAAAAAAAAAAA0wEQAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-03T18:43:34.948Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "Melee.cs",
               "DocumentMoniker": "E:\\unity\\Assignment 3\\Assets\\Scripts\\Melee.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Melee.cs",
@@ -72,12 +87,11 @@
               "RelativeToolTip": "Assets\\Scripts\\Melee.cs",
               "ViewState": "AgIAAAcAAAAAAAAAAAAkwBYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T19:49:22.544Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-02T19:49:22.544Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "Slash.cs",
               "DocumentMoniker": "E:\\unity\\Assignment 3\\Assets\\Scripts\\Slash.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Slash.cs",
@@ -85,12 +99,11 @@
               "RelativeToolTip": "Assets\\Scripts\\Slash.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T21:08:45.778Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-01T21:08:45.778Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "PlayerLook.cs",
               "DocumentMoniker": "E:\\unity\\Assignment 3\\Assets\\Scripts\\PlayerLook.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerLook.cs",
@@ -102,15 +115,16 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 0,
               "Title": "PlayerMovement.cs",
               "DocumentMoniker": "E:\\unity\\Assignment 3\\Assets\\Scripts\\PlayerMovement.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerMovement.cs",
               "ToolTip": "E:\\unity\\Assignment 3\\Assets\\Scripts\\PlayerMovement.cs",
               "RelativeToolTip": "Assets\\Scripts\\PlayerMovement.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAxwCoAAAApAAAAAAAAAA==",
+              "ViewState": "AgIAADAAAAAAAAAAAAAMwEMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T14:27:50.198Z"
+              "WhenOpened": "2026-11-30T14:27:50.198Z",
+              "EditorCaption": ""
             }
           ]
         }

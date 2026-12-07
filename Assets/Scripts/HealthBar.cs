@@ -13,7 +13,11 @@ public class HealthBar : MonoBehaviour
 
     private EnemyScript _enemy;
 
-    
+    public void Awake()
+    {
+        _enemy = GetComponentInParent<EnemyScript>();
+    }
+
     public void SetHealth(float CurrentHealth, float MaxHealth)
     {
         HealthSlider.maxValue = _enemy.MAXHealth;
@@ -35,7 +39,7 @@ public class HealthBar : MonoBehaviour
     {
        if (!Mathf.Approximately(EaseHealthSlider.value, Targethealth))
         {
-            EaseHealthSlider.value = Mathf.Lerp(EaseHealthSlider.value, Targethealth, LerpSpeed * Time.deltaTime);
+            EaseHealthSlider.value = Mathf.Lerp(EaseHealthSlider.value, Targethealth, LerpSpeed);
 
             if(Mathf.Abs(EaseHealthSlider.value - Targethealth)< 0.01f)
             {
