@@ -37,8 +37,7 @@ public class EXPManager : MonoBehaviour
 
             if (Mathf.Abs(EXPSLIDER.value - CurrentEXP) < 0.01f)
             {
-                EXPSLIDER.value = CurrentEXP
-;
+                EXPSLIDER.value = CurrentEXP;
             }
 
         }

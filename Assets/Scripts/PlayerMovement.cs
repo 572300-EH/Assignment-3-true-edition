@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-public class NewMonoBehaviourScript : MonoBehaviour
+public class PlayerMovement : MonoBehaviour
 {
     public int Health;//hp
     public int MaxHealth;
@@ -17,18 +17,30 @@ public class NewMonoBehaviourScript : MonoBehaviour
     private Vector2 moveInput;
     private bool IsGrounded;
     private PlayerInput playerinput;
+    public PlayerHealthBar _healthBar;
 
-     void Start()
+    void Start()
     {
+        Time.timeScale = 1;
+        Health = MaxHealth;
         rb = GetComponent<Rigidbody>();
         playerinput = new PlayerInput();
+        if (_healthBar != null)
+        {
+            _healthBar.Initalize(Health, MaxHealth);
+            _healthBar.SetHealth(Health, MaxHealth);
+        }
     }
     private void Update()
     {
-        CheckGround();
+        if (Keyboard.current.eKey.wasPressedThisFrame)
+        {
+            TakeDamage(1);
+        }
     }
     private void FixedUpdate()
     {
+        CheckGround();
         MovePlayer();
     }
     void OnJump()//made using input managers from unity
@@ -52,17 +64,33 @@ public class NewMonoBehaviourScript : MonoBehaviour
         direction.Normalize();
         rb.linearVelocity = new Vector3(direction.x * MoveSpeed, rb.linearVelocity.y, direction.z * MoveSpeed);
     }
+    public void TakeDamage(int amount)
+    {
+        Health -= amount;
+        if (_healthBar != null)
+        {
+            _healthBar.SetHealth(Health, MaxHealth);
+        }
+        if(Health <= 0)
+        {
+            Die();
+        }
+
+    }
+    private void Die()
+    {
+        Cursor.lockState = CursorLockMode.None;//makes mouse stay in the middle of the screen and be invisible.
+        Cursor.visible = true;
+        Time.timeScale = 0;
+        RespawnSystem.instance.EnableDeath();
+    }
     private void OnCollisionEnter(Collision collision)
     {
         if (collision.gameObject.CompareTag("Enemy"))
         {
-            Health -= 1;
-            if (Health <= 0)
-            {
-                // Handle player death here
-                Debug.Log("Player has died.");
-            }
+            TakeDamage(1);
         }
     }
+
 }
 

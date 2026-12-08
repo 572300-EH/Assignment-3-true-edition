@@ -5,7 +5,8 @@ TagManager:
   serializedVersion: 3
   tags:
   - FxTemporaire
-  - XPUI
+  - Enemy
+  - DIECOUNTER
   layers:
   - Default
   - TransparentFX

@@ -2,7 +2,7 @@ using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class HealthBar : MonoBehaviour
+public class ENEMYHealthBar : MonoBehaviour
 {
     public Slider HealthSlider;
     public Slider EaseHealthSlider;
