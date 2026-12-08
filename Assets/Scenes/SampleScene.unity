@@ -362,7 +362,7 @@ MeshCollider:
   serializedVersion: 5
   m_Convex: 0
   m_CookingOptions: 30
-  m_Mesh: {fileID: 138913720}
+  m_Mesh: {fileID: 2003077671}
 --- !u!33 &97821567
 MeshFilter:
   m_ObjectHideFlags: 10
@@ -5528,7 +5528,7 @@ MeshCollider:
   m_Mesh: {fileID: 138913720}
 --- !u!33 &1079740091
 MeshFilter:
-  m_ObjectHideFlags: 0
+  m_ObjectHideFlags: 10
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
@@ -7177,9 +7177,9 @@ Rigidbody:
   m_ImplicitTensor: 1
   m_UseGravity: 1
   m_IsKinematic: 0
-  m_Interpolate: 0
+  m_Interpolate: 1
   m_Constraints: 80
-  m_CollisionDetection: 0
+  m_CollisionDetection: 1
 --- !u!114 &1476680867
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7242,7 +7242,7 @@ MeshCollider:
   serializedVersion: 5
   m_Convex: 0
   m_CookingOptions: 30
-  m_Mesh: {fileID: 125937701}
+  m_Mesh: {fileID: 669924579}
 --- !u!33 &1528901927
 MeshFilter:
   m_ObjectHideFlags: 10
@@ -8434,7 +8434,7 @@ MeshCollider:
   serializedVersion: 5
   m_Convex: 0
   m_CookingOptions: 30
-  m_Mesh: {fileID: 2003077671}
+  m_Mesh: {fileID: 965520922}
 --- !u!33 &1686975079
 MeshFilter:
   m_ObjectHideFlags: 10
