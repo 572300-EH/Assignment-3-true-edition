@@ -5,6 +5,7 @@ using UnityEngine.UI;
 
 public class PlayerHealthBar : MonoBehaviour
 {
+    //if you want notes, most of this code is reused from the enemy health bar comments are there.
     public Slider HealthSlider;
     public float Health;
     public float MaxHealth;
@@ -33,6 +34,7 @@ public class PlayerHealthBar : MonoBehaviour
     }
     public void UpdateHealthText(float CurrentHealth,float Maxhealth)
     {
+        //minus this thing which is one cuz the enemies dont used text rn.
         HPTEXT.text = "HP: " + CurrentHealth + "/" + Maxhealth;
     }
     void Update()

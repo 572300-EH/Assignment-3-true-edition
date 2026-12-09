@@ -12,5 +12,6 @@ public class BillBoardScript : MonoBehaviour
     void LateUpdate()
     {
         transform.LookAt(transform.position + Cam.forward);   
+        // the UI above the enemy is constantly looking at the player looks better than it being faced by the enemy.
     }
 }

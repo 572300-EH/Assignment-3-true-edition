@@ -20,6 +20,7 @@ public class ENEMYHealthBar : MonoBehaviour
 
     public void SetHealth(float CurrentHealth, float MaxHealth)
     {
+        //setting all constantly changing values.
         HealthSlider.maxValue = _enemy.MAXHealth;
         EaseHealthSlider.maxValue = _enemy.MAXHealth;
 
@@ -28,6 +29,7 @@ public class ENEMYHealthBar : MonoBehaviour
     }
      public void Initalize(float Maxhealth)
     {
+        //setup more idle variables.
         HealthSlider.maxValue = Maxhealth;
         EaseHealthSlider.maxValue = Maxhealth;
 
@@ -37,6 +39,7 @@ public class ENEMYHealthBar : MonoBehaviour
     }
     void Update()
     {
+        //all the smoothing used for the bars movement.
        if (!Mathf.Approximately(EaseHealthSlider.value, Targethealth))
         {
             EaseHealthSlider.value = Mathf.Lerp(EaseHealthSlider.value, Targethealth, LerpSpeed);

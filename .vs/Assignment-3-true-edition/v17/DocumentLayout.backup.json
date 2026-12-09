@@ -3,40 +3,44 @@
   "WorkspaceRootPath": "C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|c:\\users\\572300\\source\\repos\\assignment-3-true-edition\\assets\\scripts\\enemy nav.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy nav.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\assets\\scripts\\exp manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\exp manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\assets\\scripts\\billboard script.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\billboard script.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\assets\\scripts\\enemyscipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemyscipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\assets\\scripts\\enemy die count.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy die count.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\assets\\scripts\\slash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\slash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\assets\\scripts\\exp manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\exp manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\assets\\scripts\\respawn system.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\respawn system.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\assets\\scripts\\player health bar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player health bar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\assets\\scripts\\enemyhealthbar1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemyhealthbar1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\assets\\scripts\\player health bar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player health bar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\assets\\scripts\\respawn system.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\respawn system.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\assets\\scripts\\enemy die count.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy die count.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|c:\\users\\572300\\source\\repos\\assignment-3-true-edition\\assets\\scripts\\enemy nav.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy nav.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|c:\\users\\572300\\source\\repos\\assignment-3-true-edition\\assets\\scripts\\enemymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\assets\\scripts\\enemyscipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemyscipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\assets\\scripts\\slash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\slash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6D377757-5193-136F-D427-CC00AAD8FB54}|Assembly-CSharp.csproj|C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -58,24 +62,37 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 7,
+              "Title": "ENEMYManager.cs",
+              "DocumentMoniker": "C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\Assets\\Scripts\\ENEMYManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ENEMYManager.cs",
+              "ToolTip": "C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\Assets\\Scripts\\ENEMYManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ENEMYManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T11:55:59.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "Enemy NAV.cs",
               "DocumentMoniker": "C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\Assets\\Scripts\\Enemy NAV.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy NAV.cs",
               "ToolTip": "C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\Assets\\Scripts\\Enemy NAV.cs",
               "RelativeToolTip": "Assets\\Scripts\\Enemy NAV.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAuAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-08T16:15:02.773Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "Enemy Die Count.cs",
               "DocumentMoniker": "C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\Assets\\Scripts\\Enemy Die Count.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy Die Count.cs",
@@ -83,11 +100,12 @@
               "RelativeToolTip": "Assets\\Scripts\\Enemy Die Count.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T13:29:46.6Z"
+              "WhenOpened": "2026-12-08T13:29:46.6Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 4,
               "Title": "Respawn System.cs",
               "DocumentMoniker": "C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\Assets\\Scripts\\Respawn System.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Respawn System.cs",
@@ -95,31 +113,34 @@
               "RelativeToolTip": "Assets\\Scripts\\Respawn System.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T16:15:42.061Z"
+              "WhenOpened": "2026-12-07T16:15:42.061Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 3,
               "Title": "ENEMYHealthBar1.cs",
               "DocumentMoniker": "C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\Assets\\Scripts\\ENEMYHealthBar1.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\ENEMYHealthBar1.cs",
               "ToolTip": "C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\Assets\\Scripts\\ENEMYHealthBar1.cs",
               "RelativeToolTip": "Assets\\Scripts\\ENEMYHealthBar1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAArAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T15:02:42.062Z"
+              "WhenOpened": "2026-12-07T15:02:42.062Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 2,
               "Title": "Player Health Bar.cs",
               "DocumentMoniker": "C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\Assets\\Scripts\\Player Health Bar.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Player Health Bar.cs",
               "ToolTip": "C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\Assets\\Scripts\\Player Health Bar.cs",
               "RelativeToolTip": "Assets\\Scripts\\Player Health Bar.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAABKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T14:02:11.451Z"
+              "WhenOpened": "2026-12-07T14:02:11.451Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -129,25 +150,27 @@
               "RelativeDocumentMoniker": "Assets\\Scripts\\BillBoard Script.cs",
               "ToolTip": "C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\Assets\\Scripts\\BillBoard Script.cs",
               "RelativeToolTip": "Assets\\Scripts\\BillBoard Script.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAB0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T11:13:11.375Z"
+              "WhenOpened": "2026-12-04T11:13:11.375Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 0,
               "Title": "EXP Manager.cs",
               "DocumentMoniker": "C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\Assets\\Scripts\\EXP Manager.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\EXP Manager.cs",
               "ToolTip": "C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\Assets\\Scripts\\EXP Manager.cs",
               "RelativeToolTip": "Assets\\Scripts\\EXP Manager.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwCEAAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T09:15:46.188Z"
+              "WhenOpened": "2026-12-04T09:15:46.188Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 9,
               "Title": "Slash.cs",
               "DocumentMoniker": "C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\Assets\\Scripts\\Slash.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Slash.cs",
@@ -159,7 +182,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 8,
               "Title": "EnemyScipt.cs",
               "DocumentMoniker": "C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\Assets\\Scripts\\EnemyScipt.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\EnemyScipt.cs",
@@ -171,7 +194,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "PlayerLook.cs",
               "DocumentMoniker": "C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\Assets\\Scripts\\PlayerLook.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerLook.cs",
@@ -183,7 +206,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "PlayerMovement.cs",
               "DocumentMoniker": "C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\Assets\\Scripts\\PlayerMovement.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerMovement.cs",
@@ -195,7 +218,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "Melee.cs",
               "DocumentMoniker": "C:\\Users\\572300\\source\\repos\\Assignment-3-true-edition\\Assets\\Scripts\\Melee.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Melee.cs",

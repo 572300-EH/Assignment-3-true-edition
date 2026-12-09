@@ -31,6 +31,7 @@ public class EXPManager : MonoBehaviour
     }
     private void Update()
     {
+        //all the smoothing jazz used by the healthbars.
         if (!Mathf.Approximately(EXPSLIDER.value, CurrentEXP))
         {
             EXPSLIDER.value = Mathf.Lerp(EXPSLIDER.value, CurrentEXP, LerpSpeed);

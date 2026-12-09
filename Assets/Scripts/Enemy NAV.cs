@@ -13,6 +13,9 @@ public class EnemyNAV : MonoBehaviour
     }
     void Update()
     {
+        //navmesh can do the work for me.
         Enemy.SetDestination(Player.position);
+        //makes the enemy Lookat the player, i know shocking.
+        transform.LookAt(Player.position);
     }
 }
