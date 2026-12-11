@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c46eb1887d8b64da5aaa6c92bc6dc53f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Recipes/Strokes/Outline Trace/Authored
+    pressure reversed.prefab
+  uploadId: 1079828

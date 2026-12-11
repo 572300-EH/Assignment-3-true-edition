@@ -1,0 +1,132 @@
+{
+    "manifest": {
+        "schemaVersion": 1,
+        "packageId": "b2d8f3514691c064dadbebed5daf0de0",
+        "ownerPackageName": "com.wetzold.text-studio",
+        "ownerVersion": "1.6.0",
+        "payloadKind": 1,
+        "contentFingerprint": "6d73a0f335eb8b9fafadc45755579dc8d41019f2888e086f99e906c1a57ff5dc",
+        "entries": [
+            {
+                "guid": "b2d8f3514691c064dadbebed5daf0de0",
+                "path": "TextStudio.Integration.UnitySplines",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "8f51845c7661149b6f30f7b66e26253f42574bfe6018f3a590334b23430ba655"
+            },
+            {
+                "guid": "a6722b7c794224d4291193dbd1f4041c",
+                "path": "TextStudio.Integration.UnitySplines/Samples",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "b4a17dd00fdc735c94aa2e7a8d3b8c06def2bf6d1534e1e0e948f941437c40ee"
+            },
+            {
+                "guid": "123a9efa11d7f5e498407d69037bb216",
+                "path": "TextStudio.Integration.UnitySplines/Samples/Art",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "14ed05fe0c4ee3d8245043316598fb401350e01049ce54151ccc20f56500a895"
+            },
+            {
+                "guid": "ce702990b2f769b4ab834426739c99cd",
+                "path": "TextStudio.Integration.UnitySplines/Samples/Art/SplinePlacement_Amber.mat",
+                "folder": false,
+                "assetSha256": "e7a0b1ebdfeed6ff05caabe765b215156f9f5e5ef4c51bc102883e66a5682dbd",
+                "metaSha256": "9978e409454ed6e5cbbdf7a04944e253cf51db592219f414f2f34831eb265eb0"
+            },
+            {
+                "guid": "5e430ebd996652545a36e8b54b026041",
+                "path": "TextStudio.Integration.UnitySplines/Samples/Art/SplinePlacement_Backdrop.mat",
+                "folder": false,
+                "assetSha256": "51c06934e404f9215237b79cc06f3b2bd9115db355d56a1a645baaf248d7a39c",
+                "metaSha256": "3169a13f192bcdd0594d6be316f6b6107041ae203ea7b518983784cdcaf021d4"
+            },
+            {
+                "guid": "d3a2be58b1945e4429b66974f40216b7",
+                "path": "TextStudio.Integration.UnitySplines/Samples/Art/SplinePlacement_Cyan.mat",
+                "folder": false,
+                "assetSha256": "5d5b8f3422c4fe75a18f6f71a574c03ea11221d8c3401f6419630ddae4c4f6e5",
+                "metaSha256": "839ea58e4a58835bcdfe11c54563c8e3c0170ef58ea6a2ac3f0d26fa3f22cceb"
+            },
+            {
+                "guid": "1cfe38318c2db614287443af6c05f7e9",
+                "path": "TextStudio.Integration.UnitySplines/Samples/Art/SplinePlacement_Graphite.mat",
+                "folder": false,
+                "assetSha256": "08b56e635a8cc129a7eb093fc8a87d6d47af7f6174f5028fe9f61791cca0aad3",
+                "metaSha256": "8251ce7987f2432d1245e761f0569cb7003f37f04feed13d5a86179267d09324"
+            },
+            {
+                "guid": "122d542e21ae82f4d8dfb98355404279",
+                "path": "TextStudio.Integration.UnitySplines/Samples/Art/SplinePlacement_Panel.mat",
+                "folder": false,
+                "assetSha256": "ab63862b00951519b2dd5cc28d5e87a1683fdea97baa86b11897d72e16d37dd5",
+                "metaSha256": "3f0576b4de8139dfa0fa021dd569b29f6246b4efdeb8a9ddb8031a50052f7bf0"
+            },
+            {
+                "guid": "8d4d50fe6be3d406ab18ea2eab34f982",
+                "path": "TextStudio.Integration.UnitySplines/Samples/Art/Wayfinding valley.png",
+                "folder": false,
+                "assetSha256": "71d63164a70e3ef94f19fae10a229b2df085a8950e0ad2a69cd300dafddae55f",
+                "metaSha256": "1358ad0ac547faaa0e93803bb6fdd86cba2a7e517869e06d06d091d9da856f07"
+            },
+            {
+                "guid": "90130eacc1e26864cb13b54d6393eaff",
+                "path": "TextStudio.Integration.UnitySplines/Samples/README.md",
+                "folder": false,
+                "assetSha256": "0254ecc6f74cd77bc23ff705d6fad0c4cf0c388a21101ae222870df224978c70",
+                "metaSha256": "054ffa7bab970138c0e9f96bdf4fba0bddb7c2699ccba798abf71d81347f025a"
+            },
+            {
+                "guid": "183c8ef30e398244ea386cf5aa072866",
+                "path": "TextStudio.Integration.UnitySplines/Samples/Scripts",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "7c3f4d498726f9203f08c069dcf9aa46bcae434a8a70237ee9635a19976a0463"
+            },
+            {
+                "guid": "426cfb8703d3bc346af02eb7149081ce",
+                "path": "TextStudio.Integration.UnitySplines/Samples/Scripts/TextStudio.Samples.UnitySplines.asmdef",
+                "folder": false,
+                "assetSha256": "71b1db4cac2521c8ae60c7a91966905c7fed4c13f52ce8b9d8033876ac43593d",
+                "metaSha256": "ab825b5b4a1b08c2d1618554aa2910c27e6db13084fdc006cc9d1f0b7d9e0ee3"
+            },
+            {
+                "guid": "7dbc0ee7bd8474bed961c623494c3ad5",
+                "path": "TextStudio.Integration.UnitySplines/Samples/Scripts/TextStudioSplineCourseController.cs",
+                "folder": false,
+                "assetSha256": "673925e89af4e899eee020bd75f3cf65f6661ddd70628b49b179bf432baf05c8",
+                "metaSha256": "fa5e407dfa0f0bf5612456245c611b155ba494978a2ac63fc01ecd982a3dab93"
+            },
+            {
+                "guid": "3f5a696fc2b6f4f158dfa832686c7d5a",
+                "path": "TextStudio.Integration.UnitySplines/Samples/Scripts/TextStudioSplineCourseGuide.cs",
+                "folder": false,
+                "assetSha256": "de35e2359b26e454926aec1c7694f011b6edd4e9abc694b6ef4e77083e7d4584",
+                "metaSha256": "7bc2a52372fb2243a3bf13cd04d044498680b1098203fecc4bd518cbf562757f"
+            },
+            {
+                "guid": "b44a4eb15d5734a07b53f09d9f60c71b",
+                "path": "TextStudio.Integration.UnitySplines/Samples/Scripts/TextStudioSplineCourseViewport.cs",
+                "folder": false,
+                "assetSha256": "7165aaa91a7f7cc6a267ed1574bdbccbe18675dc965436a4aa6baa2b9de02d2c",
+                "metaSha256": "710ff368533cb662598e8664cc345ea209f8e593c39f51936a669ea8b7a88bf4"
+            },
+            {
+                "guid": "3db8191f49436d2429cb6fc9f977e8c8",
+                "path": "TextStudio.Integration.UnitySplines/Samples/Scripts/TextStudioSplinePlacementShowcase.cs",
+                "folder": false,
+                "assetSha256": "822a014133d26bad52aef5987713b4d83e6d109a568fd73af34b144f8b059784",
+                "metaSha256": "a91d466559a089dee3005e2e38582de4ec78f68b2f288839f4b40600571a4951"
+            },
+            {
+                "guid": "38da869fa7d3546359a1cecb0bf12cc5",
+                "path": "TextStudio.Integration.UnitySplines/Samples/Spline Wayfinding.unity",
+                "folder": false,
+                "assetSha256": "e96e6eae544c2fa7c8717408b71e93e5ac3484f5224a31e738a466154196deb7",
+                "metaSha256": "79192723d125ddb76e8c67c205f1abe6338cb170dac967ae0eeaff1cfee8015d"
+            }
+        ]
+    },
+    "archiveSha256": "34c0a1f09d201b7fedf04d9a484c493e4e689954c30e50988f4c623880c1fd09"
+}

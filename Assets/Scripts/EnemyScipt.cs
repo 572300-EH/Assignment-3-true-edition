@@ -9,6 +9,8 @@ public class EnemyScript : MonoBehaviour,IDamageable
     public float MAXHealth;
     [SerializeField] private ParticleSystem ImpactParticles;
     [SerializeField] private Material HitMaterial;
+    private PlayerLook playerlook;
+    private Rigidbody RB;
     private ENEMYHealthBar _healthBar;
     private EnemyDieCount DIECOUNTER;
     private GameObject DCOUNTUI;
@@ -19,16 +21,23 @@ public class EnemyScript : MonoBehaviour,IDamageable
     {
         Health = MAXHealth;
         NormMaterial = GetComponent<Renderer>().material;
-
+        playerlook = GameObject.FindWithTag("Player").GetComponent<PlayerLook>();
         _healthBar = GetComponentInChildren<ENEMYHealthBar>();
         DCOUNTUI = GameObject.FindWithTag("DIECOUNTER");
+        RB = GetComponent<Rigidbody>();
         DIECOUNTER = DCOUNTUI.GetComponent<EnemyDieCount>();
         if(_healthBar != null)
         {
             _healthBar.Initalize(MAXHealth);
         }
 }
-
+    private void Update()
+    {
+        if (playerlook.Alive == false)
+        {
+            RB.linearVelocity = Vector3.zero;
+        }
+    }
     public void TakeDamage(float amount)
     {
         Health -= amount;

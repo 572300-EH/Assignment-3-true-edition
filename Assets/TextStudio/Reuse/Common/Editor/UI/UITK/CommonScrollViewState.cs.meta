@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: 837431acc3574a359ae16f3842458a62
+timeCreated: 1783848912
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Reuse/Common/Editor/UI/UITK/CommonScrollViewState.cs
+  uploadId: 1079828

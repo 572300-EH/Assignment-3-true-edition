@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 0decf751316365340b942bb4acd3f81f
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Fonts/Appearance/Audiowide-Regular/Audiowide-Regular
+    Gallery SDF.asset
+  uploadId: 1079828

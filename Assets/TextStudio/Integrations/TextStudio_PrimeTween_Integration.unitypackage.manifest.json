@@ -1,0 +1,153 @@
+{
+    "manifest": {
+        "schemaVersion": 1,
+        "packageId": "2bb91f4f78925e24eb575151a5fb6e72",
+        "ownerPackageName": "com.wetzold.text-studio",
+        "ownerVersion": "1.6.0",
+        "payloadKind": 1,
+        "contentFingerprint": "821db5613c94c88d8af3dd7c0df63ddfd3313d03a51db90c8d0ff19a105dc97d",
+        "entries": [
+            {
+                "guid": "2bb91f4f78925e24eb575151a5fb6e72",
+                "path": "TextStudio.Integration.PrimeTween",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "4b8daf8fdc70744dcb27cc2f5595af774d9cbb59d0005daa9884c97040fb8e2e"
+            },
+            {
+                "guid": "ff11d4a9cb54915468972257c3cffe61",
+                "path": "TextStudio.Integration.PrimeTween/Samples",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "1dc4cca2780e269320dc106d7f988f3913b82b173fa4adc2691feef365d18fec"
+            },
+            {
+                "guid": "037a9d7ccd011480a88bd3d875cdc3f6",
+                "path": "TextStudio.Integration.PrimeTween/Samples/Art",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "5602dc7b21196db255b11241e5fa9894c3eb54d7113f881a2860e28f0a1de540"
+            },
+            {
+                "guid": "6e4e7c82380f845ccaf70feff4f7b9a8",
+                "path": "TextStudio.Integration.PrimeTween/Samples/Art/README.md",
+                "folder": false,
+                "assetSha256": "c117fab30ae832969168fc67272b97b11c380ce7641cac015a03eca737ae016f",
+                "metaSha256": "dd73617db4b9256b55b8bb163ba45953b5fd85d75dc2cf057811b678f54faf72"
+            },
+            {
+                "guid": "4db55011b678b46989a6352fbc102fbe",
+                "path": "TextStudio.Integration.PrimeTween/Samples/Art/Ridge checkpoint.png",
+                "folder": false,
+                "assetSha256": "5f6f645094ae77d4887056839754c90a8a765c0ff94e96b90ffb7204b4c7a704",
+                "metaSha256": "09508a8f46fcd52a36c900562437addcebaae60d51b85cfa94614a8967fa2eba"
+            },
+            {
+                "guid": "3e7d9ec4a4cd84d9899509aa7eda83c4",
+                "path": "TextStudio.Integration.PrimeTween/Samples/Notification Stack.unity",
+                "folder": false,
+                "assetSha256": "962eaa92c3fe0b9ae3e86f54a73f168e259176afd07c423314e65140169e9650",
+                "metaSha256": "a27aa7b824d7c742ff7538d756703d15a77ea0b979387edd5a86b920ba67ffdb"
+            },
+            {
+                "guid": "32596e021b0f4d6459766a61ae888b12",
+                "path": "TextStudio.Integration.PrimeTween/Samples/README.md",
+                "folder": false,
+                "assetSha256": "6ca6e2ee5da03cfbf4dd7eef2aa12f8fb16597b914d6eda920ceb7844e036ce7",
+                "metaSha256": "20cd8aa7e3f1c7c29b80fe59440d2900d7f959a7f0cca2e89aca9674cbcbe46d"
+            },
+            {
+                "guid": "39bf4d63e6c9cd341806c00e85e2c760",
+                "path": "TextStudio.Integration.PrimeTween/Samples/Scripts",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "c8a05e3e107910900f9020933672dc16e544dc1c6e837665e4a50e4081b11aa7"
+            },
+            {
+                "guid": "955f7a7910bac5948aa560eb9e6450f5",
+                "path": "TextStudio.Integration.PrimeTween/Samples/Scripts/AssemblyInfo.cs",
+                "folder": false,
+                "assetSha256": "44b9dc91178926d1b2cc7ef62df0d3415a711837fa2f1b8fe2d091f3b30885fd",
+                "metaSha256": "d6b2faadbf84a698de46fff84c3b6e1a313e27828cad029c8894384d7068edd3"
+            },
+            {
+                "guid": "18cf9b65dd922624db76d9919684c476",
+                "path": "TextStudio.Integration.PrimeTween/Samples/Scripts/TextStudio.Samples.PrimeTween.asmdef",
+                "folder": false,
+                "assetSha256": "0fe91dc823ae7e489af8abcbc025715cd92876b11845e60296ffb1ebe7ed35d8",
+                "metaSha256": "23e01bd034612693e5fd348fa05def8490e776f8bf86c30bded335c17568420c"
+            },
+            {
+                "guid": "b4c6b4d367738458990dcf366dde11f6",
+                "path": "TextStudio.Integration.PrimeTween/Samples/Scripts/TextStudioPrimeTweenNotificationCourse.Presentation.cs",
+                "folder": false,
+                "assetSha256": "5b5ac6e6ade9102a0627b78a6c1921c9df7e063a12b6593be2ebca0975c1ab3b",
+                "metaSha256": "8fa992fa58e49442e36b6bbd5a6a2bcea3fa5867b1d54295dea25480a3c1a5c6"
+            },
+            {
+                "guid": "91b967b8b3bdf4dfb8187cf984b74876",
+                "path": "TextStudio.Integration.PrimeTween/Samples/Scripts/TextStudioPrimeTweenNotificationCourse.cs",
+                "folder": false,
+                "assetSha256": "6402aa9f7fd8a26c838eb1d5886cfa2f839001cc022ff9aabd10ccb2fa033a02",
+                "metaSha256": "66758ae155b714bba29641e319977df99daee5afb25a3a828e87c6fdac32d0dc"
+            },
+            {
+                "guid": "188296961a4f28445a7831c46184ba13",
+                "path": "TextStudio.Integration.PrimeTween/Samples/Scripts/TextStudioPrimeTweenShowcase.cs",
+                "folder": false,
+                "assetSha256": "78c946be73b6fd5d6593d5fdc60fe92ac70b04bac2191d3fb7a37c2b99f92e19",
+                "metaSha256": "6c84cd9b0aca3c58f6c0e26b70e5b5b8afa7da02659b0b7183097c509ea2548c"
+            },
+            {
+                "guid": "f1b2d751ad62c3940b2b2246a99b0406",
+                "path": "TextStudio.Integration.PrimeTween/Samples/UI",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "9700b6800f9bfa60a780693bc758c1c194b04e800c7db7842747df6179463fef"
+            },
+            {
+                "guid": "aa35ad8ac981346818eee6d7c9c1cdb2",
+                "path": "TextStudio.Integration.PrimeTween/Samples/UI/E11Notifications.uss",
+                "folder": false,
+                "assetSha256": "2505411894deb509c6206a6ac90f89559af4ac77c5a36a46b1e554b73b1a2073",
+                "metaSha256": "241cc6c571010444bff966b4919cd748dc193e1b083728d41f0daf5ca5652065"
+            },
+            {
+                "guid": "c32872c4e859f4abfbdc56419de30916",
+                "path": "TextStudio.Integration.PrimeTween/Samples/UI/E11Notifications.uxml",
+                "folder": false,
+                "assetSha256": "6fdd90f043ece83283634143997cbe46af70893e955c49bda56adc05b1ee74b7",
+                "metaSha256": "5fb48d065aa5cba2c352192485bcb371e9f88d31b7b96e0a03fb7a51a1e8dc01"
+            },
+            {
+                "guid": "9436c524ea12f4b1e9d1f13216f40136",
+                "path": "TextStudio.Integration.PrimeTween/Samples/UI/E11PanelSettings.asset",
+                "folder": false,
+                "assetSha256": "acf94202df438c6f76d20a74b70e47a5888241b51a1683c62cba038c0463631b",
+                "metaSha256": "0372f8db892fa25afce7bf046003cafa22b3a481d04d5fcccc88addf3b5233ab"
+            },
+            {
+                "guid": "54fd204dad221ab40b9da55923b802e1",
+                "path": "TextStudio.Integration.PrimeTween/Samples/UI/TextStudioPrimeTweenPanelSettings.asset",
+                "folder": false,
+                "assetSha256": "d8791ce8ccad3ec2cbbec5701efc63326c82d2592bf54b5ec2d6443083197328",
+                "metaSha256": "b44c0c7a3e40f32e77a8d7dd3739b14ae9c92b552854a4c780a2e3b36d53f249"
+            },
+            {
+                "guid": "1190a8aa42f4a4d4a8fa345f5e989da1",
+                "path": "TextStudio.Integration.PrimeTween/Samples/UI/TextStudioPrimeTweenShowcase.uss",
+                "folder": false,
+                "assetSha256": "0ba7393afc30ac613a9e6ff56164bfd7a62383f31ab4fe39e2736667d7a202d8",
+                "metaSha256": "2e924671965bc97cb5bd64812654c6c18ea9c200afb6cb0385e131f0516893d2"
+            },
+            {
+                "guid": "7570dea489e506f418f77d849841379e",
+                "path": "TextStudio.Integration.PrimeTween/Samples/UI/TextStudioPrimeTweenShowcase.uxml",
+                "folder": false,
+                "assetSha256": "c486aadd311aad2f3b9b89dcb0dd99b8b7e1b26c5e3ef135d0a030dbc7e96156",
+                "metaSha256": "afc717d67034a58928db035721fb3c7f35c6efd0802f3d6f8654b483d60f3424"
+            }
+        ]
+    },
+    "archiveSha256": "7438a9f52ee113b36db2411f289b54f377b536a023dfc2b0804da50c779cd796"
+}

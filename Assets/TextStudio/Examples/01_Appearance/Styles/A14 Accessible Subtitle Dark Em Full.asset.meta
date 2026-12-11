@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 3176daa65f4e6418b82437b91a56126c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Styles/A14 Accessible Subtitle
+    Dark Em Full.asset
+  uploadId: 1079828

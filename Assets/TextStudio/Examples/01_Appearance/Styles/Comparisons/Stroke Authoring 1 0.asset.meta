@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 228a46ff96e444ab1a8fdc5ce221572d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Styles/Comparisons/Stroke Authoring
+    1 0.asset
+  uploadId: 1079828

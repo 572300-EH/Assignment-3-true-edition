@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 6ee6e3e1c99e44c59ed6a3eb7d8ce6aa
+ShaderIncludeImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Resources/TextStudio2DFieldCoverageCommon.cginc
+  uploadId: 1079828

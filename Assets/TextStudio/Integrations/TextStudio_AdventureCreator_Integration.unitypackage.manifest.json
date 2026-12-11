@@ -1,0 +1,188 @@
+{
+    "manifest": {
+        "schemaVersion": 1,
+        "packageId": "cb659ba1152be164c9d2eafa244424d4",
+        "ownerPackageName": "com.wetzold.text-studio",
+        "ownerVersion": "1.6.0",
+        "payloadKind": 0,
+        "contentFingerprint": "efebf622d75cdf9dbe769985e6b94866292d1d69c71cc87903dfa50e49d13d3d",
+        "entries": [
+            {
+                "guid": "cb659ba1152be164c9d2eafa244424d4",
+                "path": "TextStudio.Integration.AdventureCreator",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "62c4264263e6d3e116b779f479d789e50509d65f26fdaab2759bef45749638c0"
+            },
+            {
+                "guid": "f7291dd061f63c441a613b4075a7ca38",
+                "path": "TextStudio.Integration.AdventureCreator/Editor",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "f8bbe3b63098dedd0b16f352aa6f25fc98731367a92e66515981e6a2b39438ff"
+            },
+            {
+                "guid": "69ae923e676fafe488c51dbbb2ceeb69",
+                "path": "TextStudio.Integration.AdventureCreator/Editor/TextStudio.Integration.AdventureCreator.Editor.asmdef",
+                "folder": false,
+                "assetSha256": "11238d4f02ef3694401b6b26f118440cada68253d86099821d629eef70f32662",
+                "metaSha256": "456611859c97d255ba9d6315ed051dcf772e72e9973f2b7baeee00bc2ef5919d"
+            },
+            {
+                "guid": "b55310be82a82524492b55ef3c594ca7",
+                "path": "TextStudio.Integration.AdventureCreator/Editor/TextStudioAdventureCreatorIntegrationProvider.cs",
+                "folder": false,
+                "assetSha256": "1d3386d010422c1136dadc85b6e3202356a64f6438f716fabda033ef4e1e8938",
+                "metaSha256": "27733a816349adcb80d5a5c6cf68dce00a6a2c0168090f21fdb31b18ce5efb19"
+            },
+            {
+                "guid": "9c304bafcd2a20c4baffefe9ceea0c5f",
+                "path": "TextStudio.Integration.AdventureCreator/Runtime",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "4fffa3b18492b7f72759a8661663d4d38be2bc673bac0e8d469fb0506167f026"
+            },
+            {
+                "guid": "2f404d0841eaa804cae53c05c910e70b",
+                "path": "TextStudio.Integration.AdventureCreator/Runtime/TextStudio.Integration.AdventureCreator.asmdef",
+                "folder": false,
+                "assetSha256": "820b2f64faf9eed68ceed3425ed36b7870bffd4e6cf9f12a802cf1c161ca1e57",
+                "metaSha256": "ea53f66334b9c34817242a7fe8c6f94da2b1edf0cbac7b593aa56223f85df812"
+            },
+            {
+                "guid": "88cf711e554022a42b2f6f177562f1cd",
+                "path": "TextStudio.Integration.AdventureCreator/Runtime/TextStudioAdventureCreatorSpeechBridge.cs",
+                "folder": false,
+                "assetSha256": "3e4293b9bb47b931cdb542216c94e3d144f60468df30041db9e883fe4326a7c6",
+                "metaSha256": "ac93a7b397a57760e98a1955923dda86cd101c408548e7cf36f10ecb4915c145"
+            },
+            {
+                "guid": "282f7952be3f7ce40881b84218902d1e",
+                "path": "TextStudio.Integration.AdventureCreator/Samples",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "4294de1606e3860f02912e28d1ecc85716aec6bcf18225bb10ea5d09870fb105"
+            },
+            {
+                "guid": "f1c6d32e2ff1746ed89cbd4ea08404de",
+                "path": "TextStudio.Integration.AdventureCreator/Samples/Adventure Creator Dialogue.unity",
+                "folder": false,
+                "assetSha256": "c8ba00c87507b77101ef6042cbd3b8ee152583478ff9a358051141bc02fce721",
+                "metaSha256": "1d011efb08c2a6b464226611533db44a911f0c4c6ce1af63f9f9445a7320e5f4"
+            },
+            {
+                "guid": "3ca19a8d7554842049877f347445fc0e",
+                "path": "TextStudio.Integration.AdventureCreator/Samples/Art",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "8a08922f676426b4a0182691428ffad34496cd6f26f8db0f3ad820f877c3ada1"
+            },
+            {
+                "guid": "6a605d9921f7147beb21f55fbb975059",
+                "path": "TextStudio.Integration.AdventureCreator/Samples/Art/Whisperwood Gate.png",
+                "folder": false,
+                "assetSha256": "2d47e390aeaf98b9b26856d3d07298c19dbd344999f5bb0fea19d70f24eecd4a",
+                "metaSha256": "502fe4a22b8687c99d14f70e437e1e585f9481138ebac868b0e9cca2c555ea21"
+            },
+            {
+                "guid": "ca6fe59e911e54000b257c0728613473",
+                "path": "TextStudio.Integration.AdventureCreator/Samples/Configuration",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "94f69dddd27bd47709d1a93925b295ea414d387c755486e6e355f41062555fbb"
+            },
+            {
+                "guid": "714dbdbe2f19f4258967f9b0adfdcfdc",
+                "path": "TextStudio.Integration.AdventureCreator/Samples/Configuration/Whisperwood Managers.asset",
+                "folder": false,
+                "assetSha256": "b399d6e726cb51f1fe217ee9701ec4673c6062e17c6a99206d94737a2e2eeac4",
+                "metaSha256": "984293f2b8e4ab7150b23d98528f1f6012b47dfe77ffa8f976a747c03047f070"
+            },
+            {
+                "guid": "0afdbe043442e43449432964b7d134f9",
+                "path": "TextStudio.Integration.AdventureCreator/Samples/Configuration/Whisperwood Speech.asset",
+                "folder": false,
+                "assetSha256": "1f145546bf02aa2ec92fd5a576623c7e019787a9bd54ba04ddf30437b165ec4a",
+                "metaSha256": "5b996248bbbf88dea7fbba5f6ecf609756cea2075d401815655208f42cde819e"
+            },
+            {
+                "guid": "f8ea4ccec3d2ec740b7c49c6bf55604c",
+                "path": "TextStudio.Integration.AdventureCreator/Samples/Generated",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "dfbc3e317fbe6a07527d31a0d2a3fb1008a80fef3ddd5c6261c4faf422aa92b1"
+            },
+            {
+                "guid": "e98289049c79bd548936f47358104f92",
+                "path": "TextStudio.Integration.AdventureCreator/Samples/Generated/TextStudioAdventureCreator_MenuManager.asset",
+                "folder": false,
+                "assetSha256": "55644b527014513a54bdeea94f4f07a5b774ec0072f29f759573290b70dd3638",
+                "metaSha256": "96e7766bb91cd98699eb22ccc49d801c7d0e3cf189c68213e6e3cb7cf71b12f2"
+            },
+            {
+                "guid": "9078264e8faa037489fe5b1bece01d25",
+                "path": "TextStudio.Integration.AdventureCreator/Samples/README.md",
+                "folder": false,
+                "assetSha256": "e7408e15d802043fee8c98fff75cac83211ae9880aae6f2af8f24f06982a0ecf",
+                "metaSha256": "ff4d382e4e0695caf6e857ebe3c61e6b888cd45a9d8009319f6c468f5b9c2630"
+            },
+            {
+                "guid": "c928c4c0cca535146a4b528137159a80",
+                "path": "TextStudio.Integration.AdventureCreator/Samples/Scripts",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "5a3b2d1f08d933a1c6be946d65b03eac6ab22a0fd8e89e6d3ce9731e728beed2"
+            },
+            {
+                "guid": "5d503140bd365864f92611e155880bf8",
+                "path": "TextStudio.Integration.AdventureCreator/Samples/Scripts/TextStudio.Integration.AdventureCreator.Samples.asmdef",
+                "folder": false,
+                "assetSha256": "66bb68d4e68004e651f58165fa98b37c40eb5a10c95645e9cef08b8bd0b005f8",
+                "metaSha256": "1bc7260c4ffdc2159f9edb80f21a595eaa6874e01e6af5a35d5e89bc1239513a"
+            },
+            {
+                "guid": "ae2fff27f6a541cd973461a404af4aa4",
+                "path": "TextStudio.Integration.AdventureCreator/Samples/Scripts/TextStudioAdventureCreatorCourseControls.cs",
+                "folder": false,
+                "assetSha256": "21bf38689b61aa831ad40da06e2d0c9839f25e99e08114c4b708b60be6a04622",
+                "metaSha256": "3ed3e796e512865562868e96aad87f5580bb61b427342a1e0b8b8eed2e0bea4d"
+            },
+            {
+                "guid": "b523270e62e995542a29293e5d8d8801",
+                "path": "TextStudio.Integration.AdventureCreator/Samples/Scripts/TextStudioAdventureCreatorDemoControls.cs",
+                "folder": false,
+                "assetSha256": "36d9d524c80e7723a9c233181e26b49624e0ce4cd5acd63cd89beee5c49fda3b",
+                "metaSha256": "fe72756df89d3913d53c7b70fb15a992fc74eb1a8ddf4f8ad520c238b2fcde84"
+            },
+            {
+                "guid": "f18fa5af5ce2743d481bdc59ad94ceec",
+                "path": "TextStudio.Integration.AdventureCreator/Samples/Voice",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "102d15b66d2191ad4ae652a4477cd7b942eadbfe824f10a135bb8d12175132c6"
+            },
+            {
+                "guid": "c251df49781d348f583207a7b401b4fe",
+                "path": "TextStudio.Integration.AdventureCreator/Samples/Voice/Mara.aiff",
+                "folder": false,
+                "assetSha256": "c001151a74c6ceb0f05e31f1a77beb38903064455364b0930999ff04c56d01e0",
+                "metaSha256": "333eea88523cce639586855ddb0a9e5eccdbcc3094bde8c044a7b7e29256b8ca"
+            },
+            {
+                "guid": "0a77b73f8b5844e20aede06f67058b31",
+                "path": "TextStudio.Integration.AdventureCreator/Samples/Voice/Narrator.aiff",
+                "folder": false,
+                "assetSha256": "f4581df8797c429308ff96eb0adcf09f6b4bdfcdf8929e9307ccd448ecb482fb",
+                "metaSha256": "e62f08b43080fba4e4ce0765df1efc3acdab3d94c5b59fe1ee8e5cc316509a3e"
+            },
+            {
+                "guid": "374a5266d5cd7428d84294bfe44960d1",
+                "path": "TextStudio.Integration.AdventureCreator/Samples/Voice/Rowan.aiff",
+                "folder": false,
+                "assetSha256": "ac7a086a99300e403beb3eaf801bbe9bf60b4209254d66baefe3737c5bf3ffa7",
+                "metaSha256": "47478d7ec5c801d707348bf6142b69603ccdbb099c2e830667909db0bc6ec726"
+            }
+        ]
+    },
+    "archiveSha256": "058a0bd5f35d6b9bd5378182d34efa7ad61e4db564b4328aa4f9a30751bd3271"
+}

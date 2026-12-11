@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 465d195075646480797f91ff45bf58a1
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Fields/12 Blend - Minimum - Combined
+    Fields.asset
+  uploadId: 1079828

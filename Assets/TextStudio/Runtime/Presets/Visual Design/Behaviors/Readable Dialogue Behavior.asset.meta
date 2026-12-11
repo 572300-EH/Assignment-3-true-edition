@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: fda43adefbbfd4d39918a6fbb239a153
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Presets/Visual Design/Behaviors/Readable Dialogue
+    Behavior.asset
+  uploadId: 1079828

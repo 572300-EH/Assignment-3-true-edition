@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 2092d750e374a0744a35f0899fcd1fbe
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/03_ProductionExamples/Scripts/TextStudioTextMagnifierDragHandle.cs
+  uploadId: 1079828

@@ -6,6 +6,7 @@ public class PlayerLook : MonoBehaviour
     public float Mouse_sensitivity = 400f;
     public Transform Cam;
 
+    public bool Alive = true;
     float xRotation = 0f;
     private Vector2 lookInput;
 
@@ -16,9 +17,12 @@ public class PlayerLook : MonoBehaviour
     }
     void Update()
     {
-        HandleMouseLook();
+        if(Alive == true)
+        {
+            HandleMouseLook();
+        }
 
-        lookInput = Vector2.zero; // Reset look input after handling it
+        lookInput = Vector3.zero; // Reset look input after handling it
     }
     public void OnLook(InputValue Value)
     {

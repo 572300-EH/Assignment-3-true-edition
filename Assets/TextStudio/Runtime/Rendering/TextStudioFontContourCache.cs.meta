@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 0ed69627f2abd564095ddd0d1e13a3a5
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Rendering/TextStudioFontContourCache.cs
+  uploadId: 1079828

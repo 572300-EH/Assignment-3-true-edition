@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d7c6696c79d2e4954902c73a85c8e883
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Recipes/Expressive Motion/Composed
+    impact/README.md
+  uploadId: 1079828

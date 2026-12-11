@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 5a469d9e72b946c68781a58eab29cd3b
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Resources/TextStudio/ReactionPresets/World
+    Outgoing Shards Action.asset
+  uploadId: 1079828

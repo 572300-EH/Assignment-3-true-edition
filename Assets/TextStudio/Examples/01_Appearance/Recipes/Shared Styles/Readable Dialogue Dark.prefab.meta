@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b4d4e3c05ce2b4cd7bdd62ad85ad91a3
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Recipes/Shared Styles/Readable
+    Dialogue Dark.prefab
+  uploadId: 1079828

@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: f4ef138bcd6e4c5ca30ee6efce3e35e2
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Core/TextStudio2DGraphicEffects.cs
+  uploadId: 1079828

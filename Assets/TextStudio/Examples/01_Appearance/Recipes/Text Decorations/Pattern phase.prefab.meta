@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: fe65f4759c10c48ff827e8bf7f5aa1f4
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Recipes/Text Decorations/Pattern
+    phase.prefab
+  uploadId: 1079828

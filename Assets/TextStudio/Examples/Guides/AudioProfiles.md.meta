@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ab1b4e6bd14fe86448506d144dee6d22
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/Guides/AudioProfiles.md
+  uploadId: 1079828

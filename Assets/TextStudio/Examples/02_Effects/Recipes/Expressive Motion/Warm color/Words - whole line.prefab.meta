@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b0e5e40bdb16a40bca46f66011dd7036
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Recipes/Expressive Motion/Warm
+    color/Words - whole line.prefab
+  uploadId: 1079828

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f5029a02e2ceb4572991930d3eda1fb6
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Styles/A04 Inner shadow.asset
+  uploadId: 1079828

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 902ddf19cb1fb644e9b8d7895adeef2c
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/03_ProductionExamples/Shared/Prefabs/SubtitlePanel.prefab
+  uploadId: 1079828

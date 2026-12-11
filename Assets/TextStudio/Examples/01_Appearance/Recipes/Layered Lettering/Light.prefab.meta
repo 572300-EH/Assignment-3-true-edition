@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 217ca7327d4244933bf2a58b67bc5d9a
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Recipes/Layered Lettering/Light.prefab
+  uploadId: 1079828

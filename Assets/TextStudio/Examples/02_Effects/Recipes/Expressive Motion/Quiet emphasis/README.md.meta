@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 87491b87a9f0c4d04adddfac24377627
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Recipes/Expressive Motion/Quiet
+    emphasis/README.md
+  uploadId: 1079828

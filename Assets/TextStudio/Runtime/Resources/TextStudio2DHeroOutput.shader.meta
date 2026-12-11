@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 5edc7a307c894959b393c9e3df9b79ae
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures:
+  - _MainTex: {instanceID: 0}
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Resources/TextStudio2DHeroOutput.shader
+  uploadId: 1079828

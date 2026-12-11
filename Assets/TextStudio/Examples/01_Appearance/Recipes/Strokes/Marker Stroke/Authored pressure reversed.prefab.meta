@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 09e0fab8899424c4c80b82dd5298954b
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Recipes/Strokes/Marker Stroke/Authored
+    pressure reversed.prefab
+  uploadId: 1079828

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 36dad3dbd47ad4af18daa7d89490f2ae
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/HUD/B13 Notice.prefab
+  uploadId: 1079828

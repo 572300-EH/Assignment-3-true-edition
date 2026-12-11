@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 692ee5721e9494fd795df2d52f172721
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Karaoke Styles.unity
+  uploadId: 1079828

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: da7d06073f0a94f3dbf1ac32c5d6634c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Presets/Visual Design/Appearance/Layered Outline.asset
+  uploadId: 1079828

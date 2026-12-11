@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 5bca33f0bb85940fa8d5392305c2e3bf
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Composed/B03/003 Linear - Once
+    - Color.asset
+  uploadId: 1079828

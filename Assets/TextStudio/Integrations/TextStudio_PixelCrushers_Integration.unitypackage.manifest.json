@@ -1,0 +1,181 @@
+{
+    "manifest": {
+        "schemaVersion": 1,
+        "packageId": "bcc0058f91118fa4c99a0b1b97a08bf7",
+        "ownerPackageName": "com.wetzold.text-studio",
+        "ownerVersion": "1.6.0",
+        "payloadKind": 0,
+        "contentFingerprint": "af5caea92d214f3dd6f69883bd4280d16d1fe806af3bee068604a94d7f8cbe3d",
+        "entries": [
+            {
+                "guid": "bcc0058f91118fa4c99a0b1b97a08bf7",
+                "path": "TextStudio.Integration.PixelCrushers",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "9a248c5bb059e4829573346c29e5d190feffc776a09fd5e67ef857cfea6089b4"
+            },
+            {
+                "guid": "74e5e9079156a4441987de543c653750",
+                "path": "TextStudio.Integration.PixelCrushers/Editor",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "cb0151d6ce5fcf4df61536b7476c9b9a2e1238315fb89dcc524f5262090c439d"
+            },
+            {
+                "guid": "3756386ae4f124e40be558930e29f018",
+                "path": "TextStudio.Integration.PixelCrushers/Editor/TextStudioPixelCrushersIntegrationProvider.cs",
+                "folder": false,
+                "assetSha256": "7f45ba27af62b08cc8062b2fa0a52044c472215a95635d7b5c0094392d7ac5c6",
+                "metaSha256": "92836877157993d1b491a6966ed3675798ee7a79eca966cf4c06b79b8d4d711e"
+            },
+            {
+                "guid": "0c5fcaa2d4db4961abd8e3a99d71adcd",
+                "path": "TextStudio.Integration.PixelCrushers/Runtime",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "86d84ea7a6570b0129a003aa1c4f3604e912901ac8183fcf949ee6c339a01a41"
+            },
+            {
+                "guid": "54d2481c248d043c78f91ba4dfd946ee",
+                "path": "TextStudio.Integration.PixelCrushers/Runtime/SequencerCommandTextStudioDisappear.cs",
+                "folder": false,
+                "assetSha256": "8f84d23da76fea41eca10e7e4591161cb7cfd20e34b4d7518a2b7ef2b8bb5b65",
+                "metaSha256": "616d0415e26fd1b00600f95eb969d7883bf0491a64d9d265c2d206334de9d044"
+            },
+            {
+                "guid": "9c16ba3f48c7147649b363b853991d05",
+                "path": "TextStudio.Integration.PixelCrushers/Runtime/SequencerCommandTextStudioWaitForReveal.cs",
+                "folder": false,
+                "assetSha256": "919d2753565379d7ca2e5cbc41cd2cdc24b88d0571e883f1a8e344eb73c55348",
+                "metaSha256": "9474fe7a1c67365263b23617c705a0d9944940a82dd60d6f334315f45b45fb30"
+            },
+            {
+                "guid": "388e4f8754d0e4a138d00ba8d0cda05d",
+                "path": "TextStudio.Integration.PixelCrushers/Runtime/TextStudioPixelCrushersResponseButton.cs",
+                "folder": false,
+                "assetSha256": "4923799546b23ebc24dabc8af2924c336f31ec8326db156dfb95cbbe1d081f2e",
+                "metaSha256": "2faee6f96b89d7c0011007995a6ead0687c5b76e95d8707d515c033beca5ebf0"
+            },
+            {
+                "guid": "e53debf8a1f7a4890ab446b11d9c8641",
+                "path": "TextStudio.Integration.PixelCrushers/Runtime/TextStudioPixelCrushersScrollFollow.cs",
+                "folder": false,
+                "assetSha256": "bbf66b32994de2ed5643aa688cbbbb7cf1d454b03baa8d74a23b481f93a7037c",
+                "metaSha256": "33e717b748a0bdba48a804742192a0d5c8807d4d1296fe1c854e48b160f70788"
+            },
+            {
+                "guid": "cc4080036e7534447aad79bc00f7c458",
+                "path": "TextStudio.Integration.PixelCrushers/Runtime/TextStudioPixelCrushersSequenceCommand.cs",
+                "folder": false,
+                "assetSha256": "c20f112459d534f8fa7deeed9ee385fc8a6341be1568f3aa8787ff07bf685cdd",
+                "metaSha256": "0a23aa350dd5d5d5470bfdaa0e782947954dd61259ee20eda8daf52527714f59"
+            },
+            {
+                "guid": "749d5476083d4900ba21338427108b57",
+                "path": "TextStudio.Integration.PixelCrushers/Runtime/TextStudioPixelCrushersSubtitlePanel.cs",
+                "folder": false,
+                "assetSha256": "3abe67a5d575bbd1639f633df68a9d18d9aeee140fc81fcd1d2fdad134ddddb3",
+                "metaSha256": "b4a2352e2c84b1099826662c272014e38386c7f664f45b44e41d39dd4a52e679"
+            },
+            {
+                "guid": "21c5197f8a3a4377866cef0a81e3abcb",
+                "path": "TextStudio.Integration.PixelCrushers/Samples",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "4fcc6d8be7a65f42aca8adc9e6117353596fc5e3c1465f0bb506e2e2e9a00987"
+            },
+            {
+                "guid": "5ea76a195d9d045e18686868aee89f06",
+                "path": "TextStudio.Integration.PixelCrushers/Samples/Art",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "d3bcd1cf3f218d29101225f73d7cf2bebe2d6dc6927ae18c31c13078247226ff"
+            },
+            {
+                "guid": "cfc142e1ea6084dcbad2901372d2df65",
+                "path": "TextStudio.Integration.PixelCrushers/Samples/Art/Forest gate unlit.png",
+                "folder": false,
+                "assetSha256": "d3814697314ed706508706ca934f32e75f36d73c89625ab959f489bb12f9529d",
+                "metaSha256": "330ccf5dd490ece6e6c53a8acb6120e8919d5dcba79b062f8af3530dd88e27b1"
+            },
+            {
+                "guid": "6ef37800285b040a3b2bfb78e2505a9b",
+                "path": "TextStudio.Integration.PixelCrushers/Samples/Art/Forest gate.png",
+                "folder": false,
+                "assetSha256": "9d8df4db2d7b3e8e36f21672ec3b96dd834d7d94013f8b56ecc2a8d47fd0d6ff",
+                "metaSha256": "6b8c1002effd3c24926ea4afb015eee327c25c622a525a98644df97e331d052a"
+            },
+            {
+                "guid": "20a70842fa115417db80bc36653ff2e2",
+                "path": "TextStudio.Integration.PixelCrushers/Samples/Art/Mara.png",
+                "folder": false,
+                "assetSha256": "218d5c8da0901e5a6c4c3bb291f5bd8e8b0d5012946b1f471ae8f3d269a6a147",
+                "metaSha256": "418cc5e44e761d20d1347014855c8c30f3c6e1117967a390cf5ec2f5d0d09764"
+            },
+            {
+                "guid": "4973bd9d03c1f465da294bbdcecfebf2",
+                "path": "TextStudio.Integration.PixelCrushers/Samples/Art/README.md",
+                "folder": false,
+                "assetSha256": "47e63fd406b38d8eaa1702fcbec4b42e13ea61703d8c1b67c4c8859da679e559",
+                "metaSha256": "c88b1a2dbbd173c0038312a9e3aed71d8e46db700fe552acc30e218b10f14690"
+            },
+            {
+                "guid": "5e028fef282d74d849958b9297e750bb",
+                "path": "TextStudio.Integration.PixelCrushers/Samples/Art/Traveler.png",
+                "folder": false,
+                "assetSha256": "1b833bb565b9a270ac3c6621cafe97d53f846b4661f71e24eda2c1f380f54353",
+                "metaSha256": "40e9229a00231a10e1bcf5dbe71d1cc1a1aab1305f889353e30f86fc6a85b1b2"
+            },
+            {
+                "guid": "2fed12d37224241aabca4598abd19af7",
+                "path": "TextStudio.Integration.PixelCrushers/Samples/Demo notes.md",
+                "folder": false,
+                "assetSha256": "9a58831ed8159564063ba55f81a1b15837b0a7057b59f0559628b746350780fd",
+                "metaSha256": "1742e9f46842f46125c9f7cdc08bd60caf92ede15ff488a8a19a868ed2826c48"
+            },
+            {
+                "guid": "43b5822890c3843bf93df24d2c86c3f6",
+                "path": "TextStudio.Integration.PixelCrushers/Samples/Dialogue System.unity",
+                "folder": false,
+                "assetSha256": "64b823c29337e61a919d758a10c12626e002fbfd7fb127ae3bafdc027d9a62fd",
+                "metaSha256": "aecfd45efc281808fc476c97c06dadade6ef02825a463efc7ab1b90cf080e4bc"
+            },
+            {
+                "guid": "4f237e5e1a714d88863f52d93753f0b0",
+                "path": "TextStudio.Integration.PixelCrushers/Samples/README.md",
+                "folder": false,
+                "assetSha256": "479dc3e84e7062ed7c6e283a3e4e2cdae8847d655d2fa2cb3f1ef1757e30ad37",
+                "metaSha256": "880c621e80e1d9e7d1fde98b38686b29e48f4a6988e540ffd6e33bc83e4d75b7"
+            },
+            {
+                "guid": "4309e124ea30442c4bce1d7c5505bbd4",
+                "path": "TextStudio.Integration.PixelCrushers/Samples/Scripts",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "91edb174f1591c6d4429a51310793144ecc823d67ee49285a9e5eeb238a5ca1b"
+            },
+            {
+                "guid": "39b0deef1820a45e19bfa614c7747915",
+                "path": "TextStudio.Integration.PixelCrushers/Samples/Scripts/TextStudioPixelCrushersCourseControls.cs",
+                "folder": false,
+                "assetSha256": "f1506dafc3edc80081b4dad4f83c10b21f442cc8c6c025cdb9e072a3abe30276",
+                "metaSha256": "d5d43356aecbd971fada421ea1c3014192df3357ab23c4eecfecd40f517a8245"
+            },
+            {
+                "guid": "b171e8569b3264c5ab4a98f65a3ec8b2",
+                "path": "TextStudio.Integration.PixelCrushers/Samples/Story",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "ac812d8ce77dd170f35f6916b54e707f97e14e2ec9976d96cef04584a6a31ecb"
+            },
+            {
+                "guid": "d86888b16b9c64baa9800dd367892565",
+                "path": "TextStudio.Integration.PixelCrushers/Samples/Story/Forest gate.asset",
+                "folder": false,
+                "assetSha256": "80729cef9607fa7b53779aede0522896ea511f5f8da45e9ffa7ef1a93be7db6c",
+                "metaSha256": "f60bb19bac0c00a8632e2e3bda78ac5a2d69d3eed42dc9f31e24e488de0a50cc"
+            }
+        ]
+    },
+    "archiveSha256": "111efc8be571a80721aca836cdaa93ad9c2bbd41bbceaeca04f10333981ee8b4"
+}

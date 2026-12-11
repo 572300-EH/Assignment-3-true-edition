@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 508dfc361b205c5499da19a6b2f17649
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Fonts/Appearance/Bungee-Regular/Bungee-Regular
+    Appearance.asset
+  uploadId: 1079828

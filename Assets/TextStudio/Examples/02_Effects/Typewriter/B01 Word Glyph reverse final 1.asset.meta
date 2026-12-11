@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 4bcd678e64eca48029a3c1273ed7a1bd
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Typewriter/B01 Word Glyph reverse
+    final 1.asset
+  uploadId: 1079828

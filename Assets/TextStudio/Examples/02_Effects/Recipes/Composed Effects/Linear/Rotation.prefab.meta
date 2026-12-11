@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0e078892e43d34f88ac8c50046428854
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Recipes/Composed Effects/Linear/Rotation.prefab
+  uploadId: 1079828

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 87d5117b7471e2b2f27f2bfc6ebae3c5
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Integrations/TextStudio_GameCreator3_Dialogue_Integration.unitypackage.manifest.json
+  uploadId: 1079828

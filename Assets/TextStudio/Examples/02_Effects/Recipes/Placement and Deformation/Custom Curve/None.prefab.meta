@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b65bc7889662446fea8ce9e5aef63878
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Recipes/Placement and Deformation/Custom
+    Curve/None.prefab
+  uploadId: 1079828

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 3b3600c5f0ee64c24aee587ab610be19
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Styles/Surfaces - Separate
+    hard breaks.asset
+  uploadId: 1079828

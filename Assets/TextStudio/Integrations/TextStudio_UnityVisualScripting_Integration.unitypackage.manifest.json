@@ -1,0 +1,160 @@
+{
+    "manifest": {
+        "schemaVersion": 1,
+        "packageId": "0b7dc6a04efde4d89b1f414a59681860",
+        "ownerPackageName": "com.wetzold.text-studio",
+        "ownerVersion": "1.6.0",
+        "payloadKind": 0,
+        "contentFingerprint": "27ffe5b35ced0a8d9189148a9056582673dd20a318d68e35ad13ccb4631e42a2",
+        "entries": [
+            {
+                "guid": "0b7dc6a04efde4d89b1f414a59681860",
+                "path": "TextStudio.Integration.UnityVisualScripting",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "0756ded1cabf41330245cebb2d08b144195ecbc69bd97588e466cbd26edb2eb7"
+            },
+            {
+                "guid": "f59bb42129e88e24aa5262b817ffe5d6",
+                "path": "TextStudio.Integration.UnityVisualScripting/Editor",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "d8b42cc1945574e00db2ad6afc0a5ed4435ba80f36bfe3a9463982e15fc9be96"
+            },
+            {
+                "guid": "88612f514e8767e4c932d7d5b948139b",
+                "path": "TextStudio.Integration.UnityVisualScripting/Editor/TextStudio.Integration.UnityVisualScripting.Editor.asmdef",
+                "folder": false,
+                "assetSha256": "b9af3bde5f0e9e30680c4bd8cea334939cb274242df9e2b5c2fb2afdf8f0d2fc",
+                "metaSha256": "f3e740548717aedd6a261b04789bb1ebf4b6ec72c6f7f7df9625ab3fa0e1bf6d"
+            },
+            {
+                "guid": "82c6505c6c06ee04f95d0d2f69a83047",
+                "path": "TextStudio.Integration.UnityVisualScripting/Editor/TextStudioVisualScriptingIntegrationProvider.cs",
+                "folder": false,
+                "assetSha256": "d75ff04ee5b891d069fe3b0204580883c2a7a6342cdf1104d6a89f1b84be6ad6",
+                "metaSha256": "422b76f1115d4d30901e28dad15f97a8647362194d0845253c59fda689e82795"
+            },
+            {
+                "guid": "7caae52f576ca41979d64d1e3cdcf7fe",
+                "path": "TextStudio.Integration.UnityVisualScripting/Runtime",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "6e6eb675350eec7ea9e2ea15b6a40e490a5efa4ab8a97268562067c83ce35e97"
+            },
+            {
+                "guid": "9a25fe36a516340ad9abfb3333b0f336",
+                "path": "TextStudio.Integration.UnityVisualScripting/Runtime/TextStudio.Integration.UnityVisualScripting.asmdef",
+                "folder": false,
+                "assetSha256": "820f249080f1c8409f7cbdfe558e983e68993880c6b9a1a53a2b11fc5fa05f7f",
+                "metaSha256": "1bff3108812478fb39235588bf415694049d689d998229d5befd764b5807afb7"
+            },
+            {
+                "guid": "6a2932bd4cf6a443b88b3bcde6248004",
+                "path": "TextStudio.Integration.UnityVisualScripting/Runtime/TextStudioVisualScriptingEvents.cs",
+                "folder": false,
+                "assetSha256": "5d8fb1b07ee8392ea22419526fb9b71456744fba204150e4ccc96e8653258018",
+                "metaSha256": "52bc0c45668e9d36dc06a553a9d2ee2ffed9dae097e9bd72b9c74f53b461c83b"
+            },
+            {
+                "guid": "c6129132bbaa540368409d0ea9a081f0",
+                "path": "TextStudio.Integration.UnityVisualScripting/Runtime/TextStudioVisualScriptingUnits.cs",
+                "folder": false,
+                "assetSha256": "65ce08cf91833888b22879a57737d3c6af88740f74b4cfebefb6da163646bc25",
+                "metaSha256": "5e94893a15ae3ac180c8934405981751d6a32b7d03fdc45d9e015246513203ba"
+            },
+            {
+                "guid": "ccc2875a4b1ca44d79cf11e110d17151",
+                "path": "TextStudio.Integration.UnityVisualScripting/Samples",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "514e0359fb419f1f59d4ab976d224a0855fcf0f62573b6bc3a7b34558d3bab00"
+            },
+            {
+                "guid": "0282e2db119754fce9dbd4cf06e54099",
+                "path": "TextStudio.Integration.UnityVisualScripting/Samples/Art",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "fa737069df7137487073246b241b06c11d5bcca99df7910b3579240f47ea9a82"
+            },
+            {
+                "guid": "be8e3601fd1ac420c8bf3b3b9f480c58",
+                "path": "TextStudio.Integration.UnityVisualScripting/Samples/Art/Forest gate.png",
+                "folder": false,
+                "assetSha256": "18d9574e8bd54efcc5cfb849061d396a856e08dafa78e195c981b568e6e8d475",
+                "metaSha256": "0015dcc08b181299f0770a96c152282b0b2870db85954ccfb7f0b182d2cf180d"
+            },
+            {
+                "guid": "111b0eccf158e4706bd5fa6f2e71b42f",
+                "path": "TextStudio.Integration.UnityVisualScripting/Samples/Art/README.md",
+                "folder": false,
+                "assetSha256": "c0b06cb5ae798fa3050956b392d1c595ac0725a4c3257d3bc9c8dde210bf13f4",
+                "metaSha256": "00993be04c0137682768fa44e582d24833be8e4ad2e80c27a7c3eb0fcb8c7e8d"
+            },
+            {
+                "guid": "ad97e47bf581a4cb987cbd6db54561dc",
+                "path": "TextStudio.Integration.UnityVisualScripting/Samples/Generated",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "448949e5aff38010df93298ca06a84300b23533f7f4f5c37ad83ef6d63355f90"
+            },
+            {
+                "guid": "87138ad59e4ec4f52a7ffaf643b0534a",
+                "path": "TextStudio.Integration.UnityVisualScripting/Samples/Generated/TextStudioVisualScriptingCourseGraph.asset",
+                "folder": false,
+                "assetSha256": "af3083b5eb467a3d61c68f5f68027ff6759f01bd73403568f694615c1eadd787",
+                "metaSha256": "c497072492276a0e3829e66e68d01e40f20bcfd836f67e5558083df52b5ab345"
+            },
+            {
+                "guid": "9c7759e7d3f7d45999b335a9b62ae022",
+                "path": "TextStudio.Integration.UnityVisualScripting/Samples/Generated/TextStudioVisualScriptingDemoGraph.asset",
+                "folder": false,
+                "assetSha256": "dfa5c1d3047a1a9103de96a8832f2783421dd5f0f07155d576125057e532c6a9",
+                "metaSha256": "bda5fce8bb5f4ce640367f42008c100ef7da82f73d53909076966ea2f68376a0"
+            },
+            {
+                "guid": "1fdb86a0fe624d88b260dfcb72dd3478",
+                "path": "TextStudio.Integration.UnityVisualScripting/Samples/README.md",
+                "folder": false,
+                "assetSha256": "65bb51798f674cedf473ae7df8a2b49c44d096051484cfcb3b7b912d090f1482",
+                "metaSha256": "02450fb1325ea611bb5f1f04d9050fbf74ec60d054cdb99f104acc8f10934ea8"
+            },
+            {
+                "guid": "1a91ffb0831544c189fa20a4d30eca29",
+                "path": "TextStudio.Integration.UnityVisualScripting/Samples/Runtime",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "2d7474cd54d2f6dc0fa5cd0676a335585588c4d92096328372e789f681d5dd3b"
+            },
+            {
+                "guid": "83b5ec5b04d64397ab9caf73299fa6af",
+                "path": "TextStudio.Integration.UnityVisualScripting/Samples/Runtime/TextStudio.Samples.UnityVisualScripting.asmdef",
+                "folder": false,
+                "assetSha256": "53ba69cfb7296d3dea39d8a13133dd1876795291767d77d181861738870484be",
+                "metaSha256": "25e7d39457c61f8e5234117835e25969d2ddcaf3622733348221712abe09c8e6"
+            },
+            {
+                "guid": "2abce6751834c4a80b23ad25a02add5e",
+                "path": "TextStudio.Integration.UnityVisualScripting/Samples/Runtime/TextStudioVisualScriptingCoursePresentation.cs",
+                "folder": false,
+                "assetSha256": "445972c391acabd13dd2e369701864670752c22049a422dd171950fc9d098bae",
+                "metaSha256": "8306a12073cbb8b0338f0a7b113def92a75843b535645d1af03b7113d6509206"
+            },
+            {
+                "guid": "31de13651b224ef7b2b1c03ca7f0349b",
+                "path": "TextStudio.Integration.UnityVisualScripting/Samples/Runtime/TextStudioVisualScriptingDemoControls.cs",
+                "folder": false,
+                "assetSha256": "1dd30e1c1bb8c091705901d22fe22a447d0e0d2ec9ac4a5718c79d44fffe15b5",
+                "metaSha256": "a7d54666f7a4329444b6d1447bc309b5ef444c5c5bb4276a8bbbda3cd9f010ba"
+            },
+            {
+                "guid": "6312045f66e1546efb782ac4294af46f",
+                "path": "TextStudio.Integration.UnityVisualScripting/Samples/Visual Scripting.unity",
+                "folder": false,
+                "assetSha256": "bb50ae1bb60dd3c3effa40d222accf3680b27d300d582f4a0135d131f27e5f9b",
+                "metaSha256": "bb561deb0a39f690e6c1dccd5aa8b65a820a0f19d0c852a324ef5d5bec4e9281"
+            }
+        ]
+    },
+    "archiveSha256": "29ee3ed7bf6f1810cea6f95c886d823f48c46ecf46b619fd2c16b5442c0e38de"
+}

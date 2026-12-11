@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: c99c07cd2e83943058ce3dd2f8dfb042
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Surface Materials.unity
+  uploadId: 1079828

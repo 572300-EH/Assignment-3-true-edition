@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: cd898b26fd0d40218a5cf0a61ab67d3e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/Shared/Reactions/Typewriter Audio Reactions.asset
+  uploadId: 1079828

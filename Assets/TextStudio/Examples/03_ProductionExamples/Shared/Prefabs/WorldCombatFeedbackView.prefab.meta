@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 8823cae79a3f4724aa5c6e2cb7387731
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/03_ProductionExamples/Shared/Prefabs/WorldCombatFeedbackView.prefab
+  uploadId: 1079828

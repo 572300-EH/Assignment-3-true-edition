@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 07e7ca71e643c2f4186f2a936a305bde
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Geometry/ThirdParty/Clipper2Lib/LICENSE.txt
+  uploadId: 1079828

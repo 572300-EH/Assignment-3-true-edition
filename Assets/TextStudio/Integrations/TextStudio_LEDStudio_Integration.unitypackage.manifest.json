@@ -1,0 +1,195 @@
+{
+    "manifest": {
+        "schemaVersion": 1,
+        "packageId": "05c300f8c72a4cb68900a5d7ec91f08f",
+        "ownerPackageName": "com.wetzold.text-studio",
+        "ownerVersion": "1.6.0",
+        "payloadKind": 0,
+        "contentFingerprint": "e28336b9773894af8e06b9ce68f15fc55213fa9ae3eb26231c200baec4d83cda",
+        "entries": [
+            {
+                "guid": "05c300f8c72a4cb68900a5d7ec91f08f",
+                "path": "TextStudio.Integration.LEDStudio",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "4a7c75a97c612cfdf560ca33326a62a08448fe6312da6f74586cce4449803d52"
+            },
+            {
+                "guid": "e2b71d50211b4ad89d5b582133356538",
+                "path": "TextStudio.Integration.LEDStudio/Editor",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "f1239e36479244f8bb5c70fa99eb2e9ee31d73d55f2c1bcd751b889f35fba5d8"
+            },
+            {
+                "guid": "1079e8a1a58fd2249af85e32816e81d7",
+                "path": "TextStudio.Integration.LEDStudio/Editor/LedTextStudioBoardObjectGuard.cs",
+                "folder": false,
+                "assetSha256": "86acd00fda7dfe2da1c593d9f7056d164749e1b6862174d211c66773898cbafe",
+                "metaSha256": "6032a318f5fd3df6347fba38f74973ad5d64d85dbbbbb39e71460334815ffba4"
+            },
+            {
+                "guid": "bccbdb9ebb694607b3942943d38e3b14",
+                "path": "TextStudio.Integration.LEDStudio/Editor/LedTextStudioEditorProviderRegistration.cs",
+                "folder": false,
+                "assetSha256": "a13b69fa6d8e2228b9e1ee633e5c34654e5d99c2fde87e9ac6345565dea1c1a0",
+                "metaSha256": "acd858f1bb8652b08ad0d0af0bc3ac1381e23a9d71f1a18599e36b85017c1d25"
+            },
+            {
+                "guid": "8c8708e223d74f008f50e2db63f31db9",
+                "path": "TextStudio.Integration.LEDStudio/Editor/TextStudio.Integration.LEDStudio.Editor.asmdef",
+                "folder": false,
+                "assetSha256": "d10719a348cc5fe7400b23fbb24bda6898584dc3999e9f3496bb70de3b25714e",
+                "metaSha256": "7ef8c78013cf601c4d07490e5754f640e180efae564793181d4616eea0455320"
+            },
+            {
+                "guid": "f136317bf84f4a069dff1f23bbe06120",
+                "path": "TextStudio.Integration.LEDStudio/Runtime",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "ffcbefa0aa96a5b73f1116b9ea5f48ea4c8cc3df90c9aeca62e8daab3f0c0d3f"
+            },
+            {
+                "guid": "70eb37dc576942c78596d203132f9779",
+                "path": "TextStudio.Integration.LEDStudio/Runtime/LedTextStudioPorts.cs",
+                "folder": false,
+                "assetSha256": "1dcdcbb59ed6d06fced77880af338c71a335a8c50354f44dce9f8e0eed67100c",
+                "metaSha256": "9091b0adcdaed3cd121013c7f44d6862cbcebd0b76550a60ffd733dde9daa680"
+            },
+            {
+                "guid": "42476100647540c1a1a13f5831a7d73c",
+                "path": "TextStudio.Integration.LEDStudio/Runtime/LedTextStudioRenderBackend.Sizing.cs",
+                "folder": false,
+                "assetSha256": "8e2f63e2ce0247348297897b8ea15fd66d9c905f7cf54a566c46b488809b9bfb",
+                "metaSha256": "605cec31135c7754c69f31be3621c953ed6bab2dd598c34278abb7ec4e84d2d6"
+            },
+            {
+                "guid": "0158b3a8506e439b849c4ca71e989130",
+                "path": "TextStudio.Integration.LEDStudio/Runtime/LedTextStudioRenderBackend.cs",
+                "folder": false,
+                "assetSha256": "1088d287fd5bdf4a02850c69d55ed8fda22a7757ee312b447b898de7a10111ac",
+                "metaSha256": "6c3dedff36c36b636179eec17f448936698f102787659083b2d0fc0993c47e49"
+            },
+            {
+                "guid": "856f63c14bf54e559b3196facfa3bc9e",
+                "path": "TextStudio.Integration.LEDStudio/Runtime/Resources",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "1b3aea107c1cf5bbaea2894090466369c58d1423844e648bc8d50ad63c5b15fc"
+            },
+            {
+                "guid": "673cd664e9664e8b8598df85b2d6f252",
+                "path": "TextStudio.Integration.LEDStudio/Runtime/Resources/TextStudioLedCrisp.shader",
+                "folder": false,
+                "assetSha256": "92a3acacfb0ec8e7e7b4232da396f7c9b5bc67b24092abfd8c72b13273712ad6",
+                "metaSha256": "80d0690a84db8413c456cde6dbaa2379d1c796b24ab653dace5f2158e446a4ef"
+            },
+            {
+                "guid": "75068b989de9493eb72ccd0758d4a13b",
+                "path": "TextStudio.Integration.LEDStudio/Runtime/TextStudio.Integration.LEDStudio.asmdef",
+                "folder": false,
+                "assetSha256": "7d125c980779312633bf868c1909b1015ac648e870357a39b8e2c6ca7d594c73",
+                "metaSha256": "cbaca1c81896a0a8020c6a2dab2c78ad9ceea853407fd41347d8bae6abce5a6e"
+            },
+            {
+                "guid": "9cbf9a7f942849bd9c8056e58bd15c2f",
+                "path": "TextStudio.Integration.LEDStudio/Samples",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "d95e64126f1b3668a06ae05691270c29d8f9c047c813baacdf50f554a09f1085"
+            },
+            {
+                "guid": "c19664e4721b449879966315e23ddf12",
+                "path": "TextStudio.Integration.LEDStudio/Samples/Animated LED Boards.unity",
+                "folder": false,
+                "assetSha256": "915c55d366acab6f4ab35eca9bc10e58fc93cb73a6b5bca9e17c25e8f4139ea2",
+                "metaSha256": "f3f20faa7e7f595474a9ec85efaeaaada3d867aad849750f769758d318a9f385"
+            },
+            {
+                "guid": "183967d38faad485290eda1be792e6c1",
+                "path": "TextStudio.Integration.LEDStudio/Samples/Programs",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "e2be8dce416c80d437f231869faf8cfec0268051be3afa0d4eb51148c2ed2718"
+            },
+            {
+                "guid": "54a5d464ca8e5474f8198c1f43dd31ea",
+                "path": "TextStudio.Integration.LEDStudio/Samples/Programs/Status Literal.asset",
+                "folder": false,
+                "assetSha256": "e87355713dde59280732f43673f70ce99b09e505312a78b62ae600d3a8f1413c",
+                "metaSha256": "356601be39fb1a44db7f7c90880712f57d56c60d24127b69a51fa00ad6d4ffb2"
+            },
+            {
+                "guid": "cf16a08b1dd284f6b86bb531e85e7ebf",
+                "path": "TextStudio.Integration.LEDStudio/Samples/Programs/Status Next.asset",
+                "folder": false,
+                "assetSha256": "14eddbbc9ccc358271f86ab34f1b82a8539ee195d2fd2674cd45fe7644ea752d",
+                "metaSha256": "c26e08fbd3e47f7d9f6a36484d7a4bda692516ceee6e6a8c79060c149b4205fe"
+            },
+            {
+                "guid": "4feb96181ea9f42bd8e7a2dfb2dc798e",
+                "path": "TextStudio.Integration.LEDStudio/Samples/Programs/Status Ready.asset",
+                "folder": false,
+                "assetSha256": "5766d9b1455d5ffe4e4251e2c1ff63a2dc778be59530b7c58a2f99d5286bda4c",
+                "metaSha256": "ab35f6cf7ff7c0d367d9b540b8a47cb1cf4ae70be5a031ad4a5bc1c0f92a5a76"
+            },
+            {
+                "guid": "4aaf91c6dafae48a69f8b98cc5e755eb",
+                "path": "TextStudio.Integration.LEDStudio/Samples/Programs/Status messages.asset",
+                "folder": false,
+                "assetSha256": "6731d9d37f015f3277443064bf95651e65d491d75a0e995d9b076aaf76f4ccd0",
+                "metaSha256": "0bc3250bbdda0e6772edbe9645a3ae3ecd95798df61f3d237c31c8e95f4e53fd"
+            },
+            {
+                "guid": "912a0503ac2b41bc8f37a82d41e058a8",
+                "path": "TextStudio.Integration.LEDStudio/Samples/README.md",
+                "folder": false,
+                "assetSha256": "0108edab2bbfdca4a6c0f82b90638fe4df9908a7c0629aabeea87aab68a46373",
+                "metaSha256": "3328394b355298bb1e4c8daa2c8435a6160dc262c49fbfd82cc0a5967ee42fca"
+            },
+            {
+                "guid": "b7b3341bd05d43e6bbf2ab7787af7215",
+                "path": "TextStudio.Integration.LEDStudio/Samples/Scripts",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "c941cdea84a7f293574a523065235d26dd855e0b61217539f69fe8b7103db8fe"
+            },
+            {
+                "guid": "66f11d8968b34ae88c1f5414fce76f39",
+                "path": "TextStudio.Integration.LEDStudio/Samples/Scripts/TextStudio.Samples.LEDStudioIntegration.asmdef",
+                "folder": false,
+                "assetSha256": "4f11119e4c53770ef69f0e2643e23d905130fef436b66c346e2f38e1c1fd14d7",
+                "metaSha256": "48b5043bcfc5c99695cfdeffde883b80a4b2adbbfe8a67a15bcfac50ced01b51"
+            },
+            {
+                "guid": "b3c40322f4354e3e8343162f4780de6d",
+                "path": "TextStudio.Integration.LEDStudio/Samples/Scripts/TextStudioLedDemoController.cs",
+                "folder": false,
+                "assetSha256": "6e7adaee1a6ec1d7155e4a289088423a0e23263c46c719ce65bfb65e8383c1fe",
+                "metaSha256": "c37455f490a805475f2b4ff3b0abb16f058fc49dcaf244422f9da9edcb5735cd"
+            },
+            {
+                "guid": "d99bd021604e4f4c901192144074e3da",
+                "path": "TextStudio.Integration.LEDStudio/Samples/Scripts/TextStudioLedDemoLayout.cs",
+                "folder": false,
+                "assetSha256": "03e1ee4175946006cedda2a87077240c1c1cf7952de9724040c53a3264168153",
+                "metaSha256": "443ea71f7312768f877cf546e795608c79f49a533a3e1742ec0657ef0b2e06f4"
+            },
+            {
+                "guid": "09140dbdd7564568a5870679d44cffd7",
+                "path": "TextStudio.Integration.LEDStudio/Samples/Scripts/TextStudioLedSampleDriver.cs",
+                "folder": false,
+                "assetSha256": "d391f425565eb74a9422f9daaf47ff771eaf1ce7d9e049977abdf47e3a012382",
+                "metaSha256": "23bdf381886ef0dd95622f7d7090877cbb296b50b3a68d6955dbaf8519808dcb"
+            },
+            {
+                "guid": "7cb03ed56f004a2e980f76ce0cf32ac1",
+                "path": "TextStudio.Integration.LEDStudio/package.json",
+                "folder": false,
+                "assetSha256": "8d9fe4fd122c58ab5034fd9190848253f73ebe16d5c0943d5f226bc329619017",
+                "metaSha256": "4a423ae07c0a4197bf513372b46045946349f07037516c5eb3743c6b37a6a664"
+            }
+        ]
+    },
+    "archiveSha256": "f8cf05068e0a2121068cbd6b2c4a65fdddbc5d861fa759e1dfd25f23881d9668"
+}

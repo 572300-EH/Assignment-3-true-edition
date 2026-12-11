@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 23b16c0b0bbb320f35eedbc55089ae5a
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Integrations/TextStudio_PlayMaker2_Integration.unitypackage.manifest.json
+  uploadId: 1079828

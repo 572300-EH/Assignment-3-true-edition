@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 1b10a64b8e2845b390a915a08db1bca3
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Geometry/CurveGlyphSliceUtility.cs
+  uploadId: 1079828

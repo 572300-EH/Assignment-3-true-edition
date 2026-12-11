@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8104c0ba399c54c9a986262581110874
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Recipes/Writing/Clean Ink Reveal/Bottom
+    to top.prefab
+  uploadId: 1079828

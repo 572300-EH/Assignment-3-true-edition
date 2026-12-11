@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: db7c3a77652804284978b2f1267dab11
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Composed/B03/034 Bounce - Ping-pong
+    twice - Rotation.asset
+  uploadId: 1079828

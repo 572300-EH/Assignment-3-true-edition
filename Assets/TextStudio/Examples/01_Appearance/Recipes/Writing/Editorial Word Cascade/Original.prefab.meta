@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b3c0d4e37771749f3bb8e578ef92014f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Recipes/Writing/Editorial Word
+    Cascade/Original.prefab
+  uploadId: 1079828

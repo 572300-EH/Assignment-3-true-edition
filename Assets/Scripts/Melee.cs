@@ -19,18 +19,23 @@ private bool canAttack = true;
     public Transform attackpoint;
     public float attackrange;
     public LayerMask EnemyLayer;
+    private PlayerLook playerlook;
     public float Damage;
 
     private void Awake()
     {
         animator = GetComponent<Animator>();
+        playerlook = GameObject.FindWithTag("Player").GetComponent<PlayerLook>();
     }
 
     private void Update()
     {
         if (Mouse.current.leftButton.wasPressedThisFrame && canAttack)
         {
-            StartCoroutine(Attack());
+            if(playerlook.Alive == true)
+            {
+                StartCoroutine(Attack());
+            }
         }
         
     }

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 7907df524adf748f195b10d4b2797cfe
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Recipes/Animated Surfaces/Liquid
+    Drift.prefab
+  uploadId: 1079828

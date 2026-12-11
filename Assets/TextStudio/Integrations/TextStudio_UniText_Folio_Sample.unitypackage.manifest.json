@@ -1,0 +1,174 @@
+{
+    "manifest": {
+        "schemaVersion": 1,
+        "packageId": "270a1be553d3c4be79be77ccd6a91e51",
+        "ownerPackageName": "com.wetzold.text-studio",
+        "ownerVersion": "1.6.0",
+        "payloadKind": 1,
+        "contentFingerprint": "6ece0295d34f78a36b1741f263b4cccd544887f4383ed7253b53e304efb0e8ab",
+        "entries": [
+            {
+                "guid": "270a1be553d3c4be79be77ccd6a91e51",
+                "path": "TextStudio.Integration.UniText.Folio.Sample",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "151bce3f9e18f350d4213abc80b2a531e848cf288aee4ec3ac20008deafad0b6"
+            },
+            {
+                "guid": "f3d2454dc3d55424d9c3c59388450197",
+                "path": "TextStudio.Integration.UniText.Folio.Sample/Document Reader.unity",
+                "folder": false,
+                "assetSha256": "8133a1a7d224b59ac5e2d534c62582ca31234c3a42ba4540925be709a625b6ef",
+                "metaSha256": "695b89d90c3b3d3e9b58688bc4e62d72d58e96c9c54fba8967c915fee223a061"
+            },
+            {
+                "guid": "b309332edad7c434a98fdde11bdd59e6",
+                "path": "TextStudio.Integration.UniText.Folio.Sample/Field Notes.txt",
+                "folder": false,
+                "assetSha256": "59e38ac8871e6d2e71aa40592ae028b577e68220e52939775afc590ea4b43b41",
+                "metaSha256": "be9a3ed1731f46244d7774281e83c49480430c3bb78908a3124dbf8ee3c0d65f"
+            },
+            {
+                "guid": "16b6f1a7e8abe460fbe96828a666c224",
+                "path": "TextStudio.Integration.UniText.Folio.Sample/Fonts",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "795022d49e4ef25caf319bf62ba6cdbc33471c0f69cfe9b7c34426729d39026b"
+            },
+            {
+                "guid": "43591aaf3cd0b480a9b309d0b7c444b1",
+                "path": "TextStudio.Integration.UniText.Folio.Sample/Fonts/Multilingual font stack.asset",
+                "folder": false,
+                "assetSha256": "270e4dd7e817620692a394e6c60d83336b68969271724f21102ec0f601df3dd1",
+                "metaSha256": "058711dff66db7f451204d5e838ba796f3723c16d870f37f415879d3e8df91e0"
+            },
+            {
+                "guid": "999eed10898149758f914eb06345b50b",
+                "path": "TextStudio.Integration.UniText.Folio.Sample/Fonts/NotoFonts-LICENSE.txt",
+                "folder": false,
+                "assetSha256": "0a4d5647592a034dcc00f3163151b9dbb62e7eb6d3cdaefec515a928ff23f0fe",
+                "metaSha256": "7feb0359b8e4965ba4e6a2b2e951a56213bddba29f572cf741208b6e3ce600b6"
+            },
+            {
+                "guid": "203826d90aec4e0d8464e0c77ad1b61b",
+                "path": "TextStudio.Integration.UniText.Folio.Sample/Fonts/NotoSans-Regular.asset",
+                "folder": false,
+                "assetSha256": "1f3e8ead205255c75dc6dccbec6d14f4b09e601cd8ed6abaa60c281422e29c6b",
+                "metaSha256": "90834b40145b5ade1c3a03f21c73631f6e20e94829f7b2f5d9a3b7df2aefbe39"
+            },
+            {
+                "guid": "2f1f0fd2a937465f97c69891da9033ab",
+                "path": "TextStudio.Integration.UniText.Folio.Sample/Fonts/NotoSans-Regular.ttf",
+                "folder": false,
+                "assetSha256": "fe8c022f48d8dd29f17b744d16f9346f4357e16f7d4f7be58b000ae7c291b614",
+                "metaSha256": "dc1ce37747239672d2b39724daebccda266aeaa0947d536e18c28c2fec44b38f"
+            },
+            {
+                "guid": "e12edba3b9a845c3b72acaea25957f5b",
+                "path": "TextStudio.Integration.UniText.Folio.Sample/Fonts/NotoSansArabic-Regular.asset",
+                "folder": false,
+                "assetSha256": "c5df4992c93dc710da8b22e321d88fb517abba055278b528a62c2331e42e7ecb",
+                "metaSha256": "505c57b3e528d4303878f165f986b23488185c7cfc6e2c54fd50fa4e39026bad"
+            },
+            {
+                "guid": "5012f4675e5d423495fe654b0d8127dd",
+                "path": "TextStudio.Integration.UniText.Folio.Sample/Fonts/NotoSansArabic-Regular.ttf",
+                "folder": false,
+                "assetSha256": "7babaf48a110fb38a89339cec00b96df455424a5ff06065d4eea1e40d7efafe1",
+                "metaSha256": "80fd370c5db190b99d947c7099e70b639dffb577c39f7582b5c1dc569c37429f"
+            },
+            {
+                "guid": "a93ac0c6a71d413ba4354864b55414b0",
+                "path": "TextStudio.Integration.UniText.Folio.Sample/Fonts/NotoSansHebrew-Regular.asset",
+                "folder": false,
+                "assetSha256": "d507a9821897cc2d24a22278ff4b021a55820fcf26cf4036e6d3bd62ec7ff887",
+                "metaSha256": "5ce1f7ada47095f91dcfb47ef23d4239c910d45a6864819f1835585c81a02f34"
+            },
+            {
+                "guid": "623baf8a5f4042f89be947add0bb4bd7",
+                "path": "TextStudio.Integration.UniText.Folio.Sample/Fonts/NotoSansHebrew-Regular.ttf",
+                "folder": false,
+                "assetSha256": "e0ee753f09733337b9236221018d4bf71fd6d06c87dd76bbc83120514bc55911",
+                "metaSha256": "24ad2cbd19a33b0207ff921cf6f80bfaa3a3c69c2daa5bf025e359ecc4ebdcc0"
+            },
+            {
+                "guid": "322018ac9c50d4100a7bae6cfaa06d73",
+                "path": "TextStudio.Integration.UniText.Folio.Sample/Interactive Journal.unity",
+                "folder": false,
+                "assetSha256": "ef7656919a16ea3a8ee2e5292c05793830e30f48980f62bf83c5d99808e0100f",
+                "metaSha256": "7f0632e98bf7be0328c627dec3af32afe7d3ff59f3dd1a22cefae7d36cc32b53"
+            },
+            {
+                "guid": "23a2891397d574413b1c911b91ed8479",
+                "path": "TextStudio.Integration.UniText.Folio.Sample/Multilingual Lettering.unity",
+                "folder": false,
+                "assetSha256": "12b9b1dca98ecbc3c7423c8ef6dc3b500371e5c099043c1cf1d2b4a495132b51",
+                "metaSha256": "c7ffbc9e9483d98d0e6a47e1ff93ee5c8ce24e1f191ada31cf7a9240054f3a7a"
+            },
+            {
+                "guid": "0eb0826e9a31a47ba8af3506d26f5fa5",
+                "path": "TextStudio.Integration.UniText.Folio.Sample/README.md",
+                "folder": false,
+                "assetSha256": "26c9fe6888d110be381422e2e28156ce451ae9f65d265e9da958159df76c0781",
+                "metaSha256": "c179d67b77ad57456e275bd007d4f5e41ec3b1e35f53db90c594ae80c6e69bab"
+            },
+            {
+                "guid": "c536de569424349f49b10d583490bf5d",
+                "path": "TextStudio.Integration.UniText.Folio.Sample/Scripts",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "2bc7bed751ee3874679e7b74e4f44fa7cb9c4c1ac4df233d21ef5be48fd84f90"
+            },
+            {
+                "guid": "828619f37dd3c42aabb0137a298b009f",
+                "path": "TextStudio.Integration.UniText.Folio.Sample/Scripts/TextStudio.Integration.UniText.Folio.Sample.asmdef",
+                "folder": false,
+                "assetSha256": "621203400c74f6a98385e4793b7899ae0eea47edbeea86248efac41f7872a8ec",
+                "metaSha256": "4f46c215a79f28d9f0dbb8fe173578cc61b73aedac68ae53925efbcf0bd34245"
+            },
+            {
+                "guid": "06f234b725f3944a8889756b32819423",
+                "path": "TextStudio.Integration.UniText.Folio.Sample/Scripts/UniTextDocumentReader.cs",
+                "folder": false,
+                "assetSha256": "c2d65886b1a321ccc73396ef2b3051d422f729a26f945d40323c7f4e9909586f",
+                "metaSha256": "12a266b6fde1978a4e5e1bf7256c416487ad4b2c38991ecf9e7865fd4cc55986"
+            },
+            {
+                "guid": "5ef1ae312413a4f7a8a6428006a1a0fa",
+                "path": "TextStudio.Integration.UniText.Folio.Sample/Scripts/UniTextFolioDemo.cs",
+                "folder": false,
+                "assetSha256": "f74dc3c48063c9675eb7f868c7387e8e7741fe1f6cb7316a6dd3728f19724537",
+                "metaSha256": "fc634d356dcb71b33708c6700d18d9505c61f748aae014faa5fcba01a5dfab05"
+            },
+            {
+                "guid": "84eb10cef84ab459baeb5a3724f9ba78",
+                "path": "TextStudio.Integration.UniText.Folio.Sample/Scripts/UniTextInteractiveJournal.cs",
+                "folder": false,
+                "assetSha256": "09d43c041ae16a8696db64ba25ffdb57cf81584103eb10376221c04ab44e2ee8",
+                "metaSha256": "95eac12b93afa6ac24e54920551b574ac60f1d1dcf838b75a8e81406a927080f"
+            },
+            {
+                "guid": "718d0c848e9a64157814fb3e47f14e6d",
+                "path": "TextStudio.Integration.UniText.Folio.Sample/Scripts/UniTextReadingLayout.cs",
+                "folder": false,
+                "assetSha256": "0526a8900789648a25d8ef8405017873b38fbbff165a7bc2b8d53a003ba5762f",
+                "metaSha256": "b73956b087fed769d5e7ace0539a985cf40cb05e1b501c3eabd083e55534a484"
+            },
+            {
+                "guid": "54babd8b2be35410bbe3775fdf5c87f0",
+                "path": "TextStudio.Integration.UniText.Folio.Sample/Styles",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "c6988c5f14459bc93ced44254d0d155a5fb1f6f50aba7bc7c3d91df4ab54debd"
+            },
+            {
+                "guid": "f1a9e00245c954de4a902e4fb5267121",
+                "path": "TextStudio.Integration.UniText.Folio.Sample/Styles/Headline styles.asset",
+                "folder": false,
+                "assetSha256": "3e6820c0599e2969fb85339d65f8cf6360e47b3bd369ffb859c5161ac63ed5bf",
+                "metaSha256": "a29da19282a4c8ce1f784c900d599a93f57a6198e0684b112fc527e91e3652dd"
+            }
+        ]
+    },
+    "archiveSha256": "10ce5b8827ef440d9802041cf9de2e4b02082ecd3c4ee790d7eddb26e44e7509"
+}

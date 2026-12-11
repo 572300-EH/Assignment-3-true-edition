@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 973a0c1e7510045a39520311a4e765fd
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Recipes/Placement and Deformation/Arc/None.prefab
+  uploadId: 1079828

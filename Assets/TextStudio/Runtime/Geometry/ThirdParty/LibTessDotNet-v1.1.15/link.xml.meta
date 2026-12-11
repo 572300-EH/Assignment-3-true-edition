@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 9b2f7d4e5a8c14b29a1e3f6c2d8b7a45
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Geometry/ThirdParty/LibTessDotNet-v1.1.15/link.xml
+  uploadId: 1079828

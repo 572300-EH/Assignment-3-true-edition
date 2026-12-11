@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a595e65a0e2c04d268e7498af085b6dc
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Recipes/Shared Styles/Accessible
+    Subtitle Light.prefab
+  uploadId: 1079828

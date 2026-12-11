@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: b52855e896c24d23a7a551b94a31dd0e
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Timeline/TextRevealClip.cs
+  uploadId: 1079828

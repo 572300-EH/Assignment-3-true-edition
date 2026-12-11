@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 0e6ce7f70d5ef44f695b128f4a292f1f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Recipes/Animated Surfaces/Liquid
+    Tide.prefab
+  uploadId: 1079828

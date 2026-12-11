@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: b67f8a4ea725273488048b7cc9fa8755
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Rendering/TextStudio2DStyleDecorations.GlyphSurfaces.cs
+  uploadId: 1079828

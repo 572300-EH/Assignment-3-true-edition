@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 6a67bc5007e3e495f8f50d0f14fab0c4
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Paints/Tide Linear.asset
+  uploadId: 1079828

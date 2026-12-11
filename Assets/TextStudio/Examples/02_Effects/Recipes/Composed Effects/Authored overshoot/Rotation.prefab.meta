@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f89f7e21671d44677b7232ac865bfe8b
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Recipes/Composed Effects/Authored
+    overshoot/Rotation.prefab
+  uploadId: 1079828

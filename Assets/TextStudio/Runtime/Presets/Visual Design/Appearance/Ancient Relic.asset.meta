@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a274863a91fe53c4bad764b89d47726d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Presets/Visual Design/Appearance/Ancient Relic.asset
+  uploadId: 1079828

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b8b37faf7491e474e1706df4c8548062
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Integrations/TextStudio_PixelCrushers_Integration.unitypackage.manifest.json
+  uploadId: 1079828

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 8a69458190aaf45ae95f6f96f099bc0d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Writing/Stroke comparisons/Chalk
+    Lettering/Even pressure 100 percent.asset
+  uploadId: 1079828

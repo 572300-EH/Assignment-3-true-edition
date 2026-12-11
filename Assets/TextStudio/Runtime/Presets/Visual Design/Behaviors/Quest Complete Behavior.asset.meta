@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 69a5bc4c0f454160b3510a4fe8518f4a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Presets/Visual Design/Behaviors/Quest Complete
+    Behavior.asset
+  uploadId: 1079828

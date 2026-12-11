@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 6a0a65dfa1d4d4723965b4ed4f63704a
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Recipes/Expressive Motion/Friendly
+    wave/Glyphs - tagged.prefab
+  uploadId: 1079828

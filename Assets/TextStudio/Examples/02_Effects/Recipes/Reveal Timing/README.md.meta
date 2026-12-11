@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 58317a116ecce43cba7805a4bc79121f
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Recipes/Reveal Timing/README.md
+  uploadId: 1079828

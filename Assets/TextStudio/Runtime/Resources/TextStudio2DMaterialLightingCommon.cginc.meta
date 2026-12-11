@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b38f3c686d267034fa7c953db2b449b5
+ShaderIncludeImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Resources/TextStudio2DMaterialLightingCommon.cginc
+  uploadId: 1079828

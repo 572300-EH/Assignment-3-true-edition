@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 445ad9d53c34a4a39964c4b7035f3791
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Recipes/Text Decorations/Thickness
+    metrics.prefab
+  uploadId: 1079828

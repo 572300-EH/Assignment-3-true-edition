@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: e9a963933c5a48258234bd3284124ad4
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Resources/TextStudio/ReactionPresets/UI Counter
+    Outgoing Reaction.asset
+  uploadId: 1079828

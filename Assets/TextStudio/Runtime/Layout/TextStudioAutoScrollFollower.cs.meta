@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 521a1c7655a2400e922a431e82510989
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Layout/TextStudioAutoScrollFollower.cs
+  uploadId: 1079828

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8303c637e085fbd4ba9a2c6b5316e604
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/03_ProductionExamples/Shared/Karaoke/Assets/Styles/Effects/05_NeonWave_Full.asset
+  uploadId: 1079828

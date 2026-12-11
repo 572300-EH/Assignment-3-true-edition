@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b08de7f9ad054d944a02ee0f0761d7b4
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/04_CompleteDemo/Whisperwood/Data/WhisperwoodStory.asset
+  uploadId: 1079828

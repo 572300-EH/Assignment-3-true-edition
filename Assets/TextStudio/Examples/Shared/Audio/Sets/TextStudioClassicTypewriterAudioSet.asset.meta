@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 6956d3958c432a64fb2eccd40ebafff0
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/Shared/Audio/Sets/TextStudioClassicTypewriterAudioSet.asset
+  uploadId: 1079828

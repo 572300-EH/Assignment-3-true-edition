@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 478a7456ce66e4823b6451c7e04d7ed1
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Presets/Visual Design/Writing/Chalk Lettering.asset
+  uploadId: 1079828

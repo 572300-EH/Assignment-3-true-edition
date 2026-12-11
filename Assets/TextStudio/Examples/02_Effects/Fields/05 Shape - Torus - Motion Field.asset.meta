@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: b3f120552be5f4ba5bc8b39b66b8c58a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Fields/05 Shape - Torus - Motion
+    Field.asset
+  uploadId: 1079828

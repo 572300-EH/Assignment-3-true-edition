@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 9db28cbfe8874c0eb63a28e25b1283ce
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/AI/Skills/text-studio-create-animated-text/references/layered-appearance.md
+  uploadId: 1079828

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 5cc081a686d1e4d9495c8404716e067f
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Composed/B03/023 Bounce - Once
+    - Color.asset
+  uploadId: 1079828

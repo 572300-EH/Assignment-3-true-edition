@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 21a2c0e40c7a4cb38400e6367a653f1e
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Actions/TextStudioPlaySoundActions.cs
+  uploadId: 1079828

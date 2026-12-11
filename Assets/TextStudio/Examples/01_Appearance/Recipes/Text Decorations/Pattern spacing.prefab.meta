@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 59bd9d0d449994fdd8504f98664b84ac
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Recipes/Text Decorations/Pattern
+    spacing.prefab
+  uploadId: 1079828

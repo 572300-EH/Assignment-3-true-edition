@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 9b770861a8226c84a9a5677cf65c5c0a
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Editor/Inspectors/TextStudioAppearancePresetConversion.cs
+  uploadId: 1079828

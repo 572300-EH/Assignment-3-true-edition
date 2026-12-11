@@ -1,0 +1,177 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bcc38fa426921b046b06fb3d12d2e13b, type: 3}
+  m_Name: Syllables and Ball
+  m_EditorClassIdentifier: TextStudio::TextStudio.TextStudioKaraokeTrack
+  _audioClip: {fileID: 8300000, guid: c15cd6031c299df499717579605d90ca, type: 3}
+  _offsetSeconds: 0
+  _lines:
+  - _text: Light up the words and follow the sound
+    _startTime: 0.25
+    _endTime: 3.9
+    _cues:
+    - _textStart: 0
+      _textLength: 6
+      _startTime: 0.25
+      _endTime: 0.711
+    - _textStart: 6
+      _textLength: 3
+      _startTime: 0.711
+      _endTime: 1.171
+    - _textStart: 9
+      _textLength: 4
+      _startTime: 1.171
+      _endTime: 1.632
+    - _textStart: 13
+      _textLength: 6
+      _startTime: 1.632
+      _endTime: 2.093
+    - _textStart: 19
+      _textLength: 4
+      _startTime: 2.093
+      _endTime: 2.553
+    - _textStart: 23
+      _textLength: 3
+      _startTime: 2.553
+      _endTime: 2.766
+    - _textStart: 26
+      _textLength: 4
+      _startTime: 2.766
+      _endTime: 3.014
+    - _textStart: 30
+      _textLength: 4
+      _startTime: 3.014
+      _endTime: 3.474
+    - _textStart: 34
+      _textLength: 5
+      _startTime: 3.474
+      _endTime: 3.9
+  - _text: Every beat keeps color moving around
+    _startTime: 4.05
+    _endTime: 7.55
+    _cues:
+    - _textStart: 0
+      _textLength: 2
+      _startTime: 4.05
+      _endTime: 4.327
+    - _textStart: 2
+      _textLength: 4
+      _startTime: 4.327
+      _endTime: 4.639
+    - _textStart: 6
+      _textLength: 5
+      _startTime: 4.639
+      _endTime: 5.228
+    - _textStart: 11
+      _textLength: 6
+      _startTime: 5.228
+      _endTime: 5.818
+    - _textStart: 17
+      _textLength: 3
+      _startTime: 5.818
+      _endTime: 6.095
+    - _textStart: 20
+      _textLength: 3
+      _startTime: 6.095
+      _endTime: 6.407
+    - _textStart: 23
+      _textLength: 3
+      _startTime: 6.407
+      _endTime: 6.684
+    - _textStart: 26
+      _textLength: 4
+      _startTime: 6.684
+      _endTime: 6.996
+    - _textStart: 30
+      _textLength: 1
+      _startTime: 6.996
+      _endTime: 7.273
+    - _textStart: 31
+      _textLength: 5
+      _startTime: 7.273
+      _endTime: 7.55
+  - _text: Pause then seek and we stay in time
+    _startTime: 7.7
+    _endTime: 11.25
+    _cues:
+    - _textStart: 0
+      _textLength: 6
+      _startTime: 7.7
+      _endTime: 8.148
+    - _textStart: 6
+      _textLength: 5
+      _startTime: 8.148
+      _endTime: 8.596
+    - _textStart: 11
+      _textLength: 5
+      _startTime: 8.596
+      _endTime: 9.044
+    - _textStart: 16
+      _textLength: 4
+      _startTime: 9.044
+      _endTime: 9.492
+    - _textStart: 20
+      _textLength: 3
+      _startTime: 9.492
+      _endTime: 9.941
+    - _textStart: 23
+      _textLength: 5
+      _startTime: 9.941
+      _endTime: 10.389
+    - _textStart: 28
+      _textLength: 3
+      _startTime: 10.389
+      _endTime: 10.837
+    - _textStart: 31
+      _textLength: 4
+      _startTime: 10.837
+      _endTime: 11.25
+  - _text: Text Studio makes the moment shine
+    _startTime: 11.4
+    _endTime: 15.1
+    _cues:
+    - _textStart: 0
+      _textLength: 5
+      _startTime: 11.4
+      _endTime: 12.022
+    - _textStart: 5
+      _textLength: 3
+      _startTime: 12.022
+      _endTime: 12.218
+    - _textStart: 8
+      _textLength: 2
+      _startTime: 12.218
+      _endTime: 12.414
+    - _textStart: 10
+      _textLength: 2
+      _startTime: 12.414
+      _endTime: 12.645
+    - _textStart: 12
+      _textLength: 6
+      _startTime: 12.645
+      _endTime: 13.268
+    - _textStart: 18
+      _textLength: 4
+      _startTime: 13.268
+      _endTime: 13.89
+    - _textStart: 22
+      _textLength: 2
+      _startTime: 13.89
+      _endTime: 14.184
+    - _textStart: 24
+      _textLength: 5
+      _startTime: 14.184
+      _endTime: 14.513
+    - _textStart: 29
+      _textLength: 5
+      _startTime: 14.513
+      _endTime: 15.1

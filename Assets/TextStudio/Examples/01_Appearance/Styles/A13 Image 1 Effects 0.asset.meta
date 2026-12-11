@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 5d9a7ef2b29564be19d68fd8e7429578
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Styles/A13 Image 1 Effects
+    0.asset
+  uploadId: 1079828

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: aa79fda0ec0d442d1aa52ca2284b5602
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Recipes/Reveal Timing/Word boundaries
+    - forward - final pause.prefab
+  uploadId: 1079828

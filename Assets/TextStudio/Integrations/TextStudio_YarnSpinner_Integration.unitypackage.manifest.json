@@ -1,0 +1,202 @@
+{
+    "manifest": {
+        "schemaVersion": 1,
+        "packageId": "100b296430c93764e8ed3990bfb73292",
+        "ownerPackageName": "com.wetzold.text-studio",
+        "ownerVersion": "1.6.0",
+        "payloadKind": 0,
+        "contentFingerprint": "6692503cb98bdab1f07f7442fa3586b14530f2cf900e5ebeb67c1123d9121ca8",
+        "entries": [
+            {
+                "guid": "100b296430c93764e8ed3990bfb73292",
+                "path": "TextStudio.Integration.YarnSpinner",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "a687bc25124a8f110aeab8a1ac64af527d669e949b5a0be3d354837eb44f07da"
+            },
+            {
+                "guid": "ac94462744053994596b388122dd1de8",
+                "path": "TextStudio.Integration.YarnSpinner/Editor",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "f1d3266db4fecb33342192a74921b42ccdc8d0d7cfdbe30b1b789a54a457cd19"
+            },
+            {
+                "guid": "f76b4d0924a06d5419720fefd5f27fc2",
+                "path": "TextStudio.Integration.YarnSpinner/Editor/TextStudio.Integration.YarnSpinner.Editor.asmdef",
+                "folder": false,
+                "assetSha256": "845c6b65bef374fe5714be87ed8e613d86f8c7153b4da52513edee7e042f0bac",
+                "metaSha256": "a6c0299ed841b87ac7e317de7ea3be7b84e2e527340316c52a41155fedeb0938"
+            },
+            {
+                "guid": "3dd78a28387234d47a80debceea8c379",
+                "path": "TextStudio.Integration.YarnSpinner/Editor/TextStudioYarnIntegrationProvider.cs",
+                "folder": false,
+                "assetSha256": "9a30f5328fcdce41f9970e4a5c2271a46f11f293094bc436bba8b3e382ce5750",
+                "metaSha256": "052303b9bbc09933f8c1c89401e0c17547d952e5c27014fda329372da3e8f093"
+            },
+            {
+                "guid": "8b1ab2c8c5d642d99d2eb4cb621986f1",
+                "path": "TextStudio.Integration.YarnSpinner/Runtime",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "77edac88b57f64dc744605e5f7fe017621f177f14250aea4c1ac765ec90c0d0a"
+            },
+            {
+                "guid": "89dd0143b6ed450b8f0f7b47887fd9e8",
+                "path": "TextStudio.Integration.YarnSpinner/Runtime/TextStudio.Integration.YarnSpinner.asmdef",
+                "folder": false,
+                "assetSha256": "f6ce4a8c5f64181e780bbd0a303783d5c304c5ab672f565d9349a67e2b4a97d6",
+                "metaSha256": "7bd54a6f2b142c3415ae0b802fe11dbae21dd8445b017534e9421d733d11c4a8"
+            },
+            {
+                "guid": "27169792dfb989140861879489042694",
+                "path": "TextStudio.Integration.YarnSpinner/Runtime/TextStudioYarnMarkupProcessor.cs",
+                "folder": false,
+                "assetSha256": "5114ac1edc2dce5696d4558fd29cd92bddbd245bcf7059a81aeb6555abecf2b0",
+                "metaSha256": "2ad29dced0644494613470a0c8e6cbe12da4ddf7d2e360bb6f6b1086182a5d9d"
+            },
+            {
+                "guid": "9b77f92095b347147909eb9275fe8514",
+                "path": "TextStudio.Integration.YarnSpinner/Runtime/TextStudioYarnTypewriter.cs",
+                "folder": false,
+                "assetSha256": "04ba0c64c1ccbf797d0e41c782090349ee49a9ec04fcd0ff508f5bbae1ffcd74",
+                "metaSha256": "b5f7aef65aee5fb350b3ed99262ad6dd42c169f98d17d1e2990eed347a4ebc54"
+            },
+            {
+                "guid": "c3ac792263e248cfb532f6eeea59a3df",
+                "path": "TextStudio.Integration.YarnSpinner/Samples",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "2d719d74c448183eb89324310669c1eb1174fe81f6a36acf59d431c3e863682b"
+            },
+            {
+                "guid": "ffe368b17224445fe996a0a6ed838476",
+                "path": "TextStudio.Integration.YarnSpinner/Samples/Art",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "56e227957240c14efb1f52523c84c0c2da6142a3d27bc721a7b7755f6056ff1b"
+            },
+            {
+                "guid": "04fa40534b6fd47b5b2b66cff498d063",
+                "path": "TextStudio.Integration.YarnSpinner/Samples/Art/Forest gate closed.png",
+                "folder": false,
+                "assetSha256": "4560f85da66f0ad2c116a0fa367ddda3c7aa627849aaf466cd7bad7edea69721",
+                "metaSha256": "23681c3d49c815667d3db817a309bbe4b0dd825dd8cfe8226848fefa994fafc8"
+            },
+            {
+                "guid": "9b987d3658b8d4579adf584203092e61",
+                "path": "TextStudio.Integration.YarnSpinner/Samples/Art/Forest gate open.png",
+                "folder": false,
+                "assetSha256": "44161b075e45d5a0d9f0d07e283392545ecc8f4cff2e61eac58b3da56ba9a2d0",
+                "metaSha256": "3b857de8b95e669efdad77f66de69e7467ce0ab0ed66f69f7c24a3c0ca4b4cef"
+            },
+            {
+                "guid": "b4a789d59ac84744bb15882b9e48588c",
+                "path": "TextStudio.Integration.YarnSpinner/Samples/Demo notes.md",
+                "folder": false,
+                "assetSha256": "99b454c997c8af745c40948fe41374db04c3aae89851b31844bfe5d00f09a54c",
+                "metaSha256": "e9223b6936c98225518a273dc56812701192f2bf09251526bd4be768b8846276"
+            },
+            {
+                "guid": "5b7d3cd1fb5924504a1169c040260a2f",
+                "path": "TextStudio.Integration.YarnSpinner/Samples/Forest Gate.unity",
+                "folder": false,
+                "assetSha256": "2e49f404bfbd2e7304a8cf561597b1568bb8196f0ce71230aaaa67a5314ad459",
+                "metaSha256": "825634ead3de84b8c80cbaf2333644ef4ab220a8e57b1176678ee3104d531e29"
+            },
+            {
+                "guid": "6766cc1463d839841bff2020759a713e",
+                "path": "TextStudio.Integration.YarnSpinner/Samples/Generated",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "246e4548cd0ea8d390b80bfca836a2fc61c2ea3520a5caabad0ac13ea33d49ca"
+            },
+            {
+                "guid": "9fe003210b1b75d42bb02176883ad90f",
+                "path": "TextStudio.Integration.YarnSpinner/Samples/Generated/TextStudioYarnSpinnerDemo.yarn",
+                "folder": false,
+                "assetSha256": "22ec4f405d94ceaeae500278e95fc5f07445af5807c075e5c6d91253f4336ee1",
+                "metaSha256": "016e66234d171036c673e51de5cbe9175bd3bfcd29207912910e2ed9c2e9a159"
+            },
+            {
+                "guid": "505664cb36080964ea7b6ecff1633fe2",
+                "path": "TextStudio.Integration.YarnSpinner/Samples/Generated/TextStudioYarnSpinnerDemo.yarnproject",
+                "folder": false,
+                "assetSha256": "421a71d640b5b1abc7d5238d27281589aa1e955688a0af1a9744828873bbc43b",
+                "metaSha256": "efcd4d78ef4ceda1baff746879701ac4ab5c5fa40e91f54172bb3db3f2e0df30"
+            },
+            {
+                "guid": "88a7a0ba226be4053a5e2d350cc66bce",
+                "path": "TextStudio.Integration.YarnSpinner/Samples/Prefabs",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "a5b86f8032aa2ae0049b75a618667e8bfdb486adc7685adba6d61c66f7ff7da9"
+            },
+            {
+                "guid": "55929d9c43db5477b94d5011b2bc0189",
+                "path": "TextStudio.Integration.YarnSpinner/Samples/Prefabs/Forest gate option.prefab",
+                "folder": false,
+                "assetSha256": "c1e336c8d4aed13fe0c44d79d0b762c1c0f33a92d0234c04fc3075d6b47df06d",
+                "metaSha256": "3ac69cc71891d0e2dffdaccdb1ee3077f7e3dc230a8feec97caf06809e9bed08"
+            },
+            {
+                "guid": "1da2fb7413b24c9bad9a488b97f6d34d",
+                "path": "TextStudio.Integration.YarnSpinner/Samples/README.md",
+                "folder": false,
+                "assetSha256": "10da0f3c8def7c03ba3ec5d49210d62b55e75bc020d4132717900e975fe4c279",
+                "metaSha256": "7448672c22cdc57938297bd505f852f7cce35804d696cdd0309f8d80e19187c8"
+            },
+            {
+                "guid": "ef928fd3d0c01a145b909e69e354edbc",
+                "path": "TextStudio.Integration.YarnSpinner/Samples/Runtime",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "c845e7a4b5df17cb371f6284c2072f373a08d9fdd1ab2fd06c7852eb6a599937"
+            },
+            {
+                "guid": "4b038f0030d8a9042b54665939fb4b9a",
+                "path": "TextStudio.Integration.YarnSpinner/Samples/Runtime/TextStudio.Integration.YarnSpinner.Samples.asmdef",
+                "folder": false,
+                "assetSha256": "a0e305f870837576cbe1471e6bff74300247d25ef3c9ed86dd8961c093fb8b17",
+                "metaSha256": "d5de171b87023b812f4f1fdd0774638966879bfa400ed32f28cc1c383e989916"
+            },
+            {
+                "guid": "ea46b4b2cb7db411b86d249456f5a759",
+                "path": "TextStudio.Integration.YarnSpinner/Samples/Runtime/TextStudioYarnCoursePresentation.cs",
+                "folder": false,
+                "assetSha256": "7c70d6a11a1120a8a57572545542d46c9f1b0ecc749bac0a87a491e580673b8f",
+                "metaSha256": "c8041bc2472b9bebd9181d7d042d0826196c7c0d5dc170081053fb4ea5f70d70"
+            },
+            {
+                "guid": "e910b106086fc564aaa33dc6820f4ca1",
+                "path": "TextStudio.Integration.YarnSpinner/Samples/Runtime/TextStudioYarnSpinnerDemoControls.cs",
+                "folder": false,
+                "assetSha256": "05d9ffcea3ee2b23f6c6bb15c872320e41025db9656082558fccb01532f55cfa",
+                "metaSha256": "aa07e8a3c21389bafa2b26a8b40652e16c45b16066c0f4d8c0ab92a1dcc2b22c"
+            },
+            {
+                "guid": "c9102b7666c2641188b14dbf566cc538",
+                "path": "TextStudio.Integration.YarnSpinner/Samples/Story",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "d158bffb3e5070d3f371ac8181c4295aa80fb5c32888f61369b4be5a2e8355e6"
+            },
+            {
+                "guid": "7fbb8cab6cfac4e8fb4e87456316a113",
+                "path": "TextStudio.Integration.YarnSpinner/Samples/Story/ForestGate.yarn",
+                "folder": false,
+                "assetSha256": "7d5ab2158da7f306c950499d072e9438303f65a1307e6f3b486c33bf1d1e7240",
+                "metaSha256": "6b1bbca768ac8361eccefd733d92ff9c1164574ab50464f3b5c13b8ca88f6810"
+            },
+            {
+                "guid": "6a7881f381f994c63bfddc293c11552f",
+                "path": "TextStudio.Integration.YarnSpinner/Samples/Story/ForestGate.yarnproject",
+                "folder": false,
+                "assetSha256": "8940d1767caff1c2783ad6b2801aa5cdcb9c24e057582ea5d8b43eef36fc890f",
+                "metaSha256": "be1c467c83874d8330cb61531e6cc4f8058bcb742e9d418e79ebbeb247eb901b"
+            }
+        ]
+    },
+    "archiveSha256": "03dc6dc08285018d7d48f31e7123761062915125918509b6b15dcd0c7b873d53"
+}

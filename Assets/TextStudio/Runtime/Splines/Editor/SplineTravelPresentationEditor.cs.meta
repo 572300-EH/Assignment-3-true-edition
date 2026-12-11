@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: b8ff5fce95a94c2bbb5120079bb0601f
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Splines/Editor/SplineTravelPresentationEditor.cs
+  uploadId: 1079828

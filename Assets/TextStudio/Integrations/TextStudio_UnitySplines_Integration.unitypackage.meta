@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: cc1c142746d7bdf449bdfe64540c62c2
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Integrations/TextStudio_UnitySplines_Integration.unitypackage
+  uploadId: 1079828

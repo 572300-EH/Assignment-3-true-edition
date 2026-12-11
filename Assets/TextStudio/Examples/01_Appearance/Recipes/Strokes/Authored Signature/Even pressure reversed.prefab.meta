@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 96f8b5b48dbc4448ca2f387f9e786fc2
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Recipes/Strokes/Authored Signature/Even
+    pressure reversed.prefab
+  uploadId: 1079828

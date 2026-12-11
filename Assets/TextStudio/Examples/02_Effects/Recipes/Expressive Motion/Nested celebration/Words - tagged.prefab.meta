@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8ffdd740f577d46b899e53965cc74bcf
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Recipes/Expressive Motion/Nested
+    celebration/Words - tagged.prefab
+  uploadId: 1079828

@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: eb7977ee32497d142a778955b710c93c
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Adapters/TextStudioBinding.LayoutInterpolation.cs
+  uploadId: 1079828

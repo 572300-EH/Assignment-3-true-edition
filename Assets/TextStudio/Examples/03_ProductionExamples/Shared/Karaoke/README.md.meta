@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 1eb3ce17afdc37a4792b8f82eb50b806
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/03_ProductionExamples/Shared/Karaoke/README.md
+  uploadId: 1079828

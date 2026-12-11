@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 6791daca41f4e43c7be3a412d71bf71a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Fields/10 Blend - Add - Inverse
+    Spotlight.asset
+  uploadId: 1079828

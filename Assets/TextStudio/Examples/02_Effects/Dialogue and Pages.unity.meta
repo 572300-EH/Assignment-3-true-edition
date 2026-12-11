@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: bdbfbc4ddcb0245dd8b73edb2d134589
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Dialogue and Pages.unity
+  uploadId: 1079828

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 6f53d6cf3c82947218be6df51795dceb
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Recipes/Composed Effects/Step/Rotation.prefab
+  uploadId: 1079828

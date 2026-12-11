@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: c4f31936197e9404880ce0d29728a139
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Writing/Stroke comparisons/Stroke
+    To Fill/Authored pressure 100 percent.asset
+  uploadId: 1079828

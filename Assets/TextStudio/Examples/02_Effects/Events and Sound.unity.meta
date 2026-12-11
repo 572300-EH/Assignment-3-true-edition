@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 78a6fb52a64a84971b55e52ed3228364
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Events and Sound.unity
+  uploadId: 1079828

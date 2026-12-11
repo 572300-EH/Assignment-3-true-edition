@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2ccad9b89d5f643a8abee2c819465e70
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Recipes/Strokes/Authored Signature/Even
+    pressure.prefab
+  uploadId: 1079828

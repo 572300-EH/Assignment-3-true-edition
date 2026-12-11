@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: c8eaf815209248b4496cc4450af64978
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Fonts/Appearance/BebasNeue-Regular/OFL.txt
+  uploadId: 1079828

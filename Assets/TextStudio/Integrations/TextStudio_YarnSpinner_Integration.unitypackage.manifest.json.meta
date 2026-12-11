@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b2d7fecb6d73211fbae4abf47dac516e
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Integrations/TextStudio_YarnSpinner_Integration.unitypackage.manifest.json
+  uploadId: 1079828

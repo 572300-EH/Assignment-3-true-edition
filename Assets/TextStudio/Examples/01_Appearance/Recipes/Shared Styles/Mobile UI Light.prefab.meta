@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 90f15368c504a4ddea99b920d166189f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Recipes/Shared Styles/Mobile
+    UI Light.prefab
+  uploadId: 1079828

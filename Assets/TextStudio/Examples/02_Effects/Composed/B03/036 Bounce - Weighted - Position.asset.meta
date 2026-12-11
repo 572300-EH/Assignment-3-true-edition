@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 6a710795521014b62a0d6e4ef0af0119
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Composed/B03/036 Bounce - Weighted
+    - Position.asset
+  uploadId: 1079828

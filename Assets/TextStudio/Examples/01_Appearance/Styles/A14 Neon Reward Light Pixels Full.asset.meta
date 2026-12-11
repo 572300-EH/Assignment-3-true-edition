@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: b5e08811f29e4485aaf42f84c28415f9
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Styles/A14 Neon Reward Light
+    Pixels Full.asset
+  uploadId: 1079828

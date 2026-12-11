@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 6e7a7588254a51e107f0dd53af79019b
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Geometry/ThirdParty/Typography.OpenFont-5877180/LICENSE-MIT.txt
+  uploadId: 1079828

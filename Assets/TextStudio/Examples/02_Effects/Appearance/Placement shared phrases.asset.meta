@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4037e0e8127714f2288a9c35c7f68738
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Appearance/Placement shared phrases.asset
+  uploadId: 1079828

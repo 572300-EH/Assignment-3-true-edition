@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 5544f971ebd3e754c94d7d6d38790a7b
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Fonts/Appearance/Audiowide-Regular/OFL.txt
+  uploadId: 1079828

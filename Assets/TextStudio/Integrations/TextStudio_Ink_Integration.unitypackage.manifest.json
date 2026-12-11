@@ -1,0 +1,181 @@
+{
+    "manifest": {
+        "schemaVersion": 1,
+        "packageId": "57a2b193b87a67444bc8aa7451f1e068",
+        "ownerPackageName": "com.wetzold.text-studio",
+        "ownerVersion": "1.6.0",
+        "payloadKind": 0,
+        "contentFingerprint": "e95bc41735358a8cae3b1fa05f1edd14f27ab66ef7aafc34906293cd2dea9a46",
+        "entries": [
+            {
+                "guid": "57a2b193b87a67444bc8aa7451f1e068",
+                "path": "TextStudio.Integration.Ink",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "9c4dfc7c7e0656694c5e2ed705784a480e5d9722a1b24457b29ad334d9277e0a"
+            },
+            {
+                "guid": "c6451a8de54112f4986565d23bd04198",
+                "path": "TextStudio.Integration.Ink/Editor",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "0a83ac89f7bf83f0ed79d0e745d2f5668e2820c04cb8dc6ceb346b4baff4ae8e"
+            },
+            {
+                "guid": "72d17deab788a30459076235161438ee",
+                "path": "TextStudio.Integration.Ink/Editor/TextStudio.Integration.Ink.Editor.asmdef",
+                "folder": false,
+                "assetSha256": "0420d8ce2e0108ca30daa6358b170d0e6068d674d4a54b118476ec927faff7d2",
+                "metaSha256": "5463da77ee291c9fc5d34266f311f2004b3fe821c53cb3445db8a735337455c7"
+            },
+            {
+                "guid": "ed795bcef9994ad469ecfecce0cdbf55",
+                "path": "TextStudio.Integration.Ink/Editor/TextStudioInkIntegrationProvider.cs",
+                "folder": false,
+                "assetSha256": "8a2306445af75a82ba8c07e641c3befffd12756410d0a42ca7c713f35817c302",
+                "metaSha256": "82c4eed0cdc43bdd6def473d70040aa4d53addfb1fe47202ac99bbdcd9f7873e"
+            },
+            {
+                "guid": "c1f4288cb6946b04b820c1a698158042",
+                "path": "TextStudio.Integration.Ink/Runtime",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "3f3039d319b66f9a4c1d91e7cdec6721754e0d81e373c0420165085984c1f46b"
+            },
+            {
+                "guid": "a6ee05200a09db9459c8e7e76d8010b4",
+                "path": "TextStudio.Integration.Ink/Runtime/TextStudio.Integration.Ink.asmdef",
+                "folder": false,
+                "assetSha256": "58779a6b707971fcc0fe4a2869935e4a3bd2ca564175cbe36e6c24a4671a700c",
+                "metaSha256": "759a7f6cfa464aba0304df4ac786b47c7408a7980929a7a5f7f8ae8dd0e46ac6"
+            },
+            {
+                "guid": "1abc1344cbf3a024ea30604a0a9fed64",
+                "path": "TextStudio.Integration.Ink/Runtime/TextStudioInkStoryBridge.cs",
+                "folder": false,
+                "assetSha256": "e6071e499eefd27cd9d111ed6f06a1670619f710971ac1d77b5d17d6244916bd",
+                "metaSha256": "ca2ce5107d2b9b01f7e8dd0aaa5c4ff2f86efbcabb9d435bf382956c1fb8f18d"
+            },
+            {
+                "guid": "28483d7580b59d840b567d0e8d99a7f1",
+                "path": "TextStudio.Integration.Ink/Samples",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "1d87bd53f8c9f462e3b6e3aaecce581cd7b3c35a5aa2e5d6ac8ba251b170e761"
+            },
+            {
+                "guid": "8e4b557a4aae84b51b8ce0d5936d8049",
+                "path": "TextStudio.Integration.Ink/Samples/Art",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "f2be5c8c5cf3cd54231c746bedde70708a248a1da71a862c1d4bd633b9b3c59d"
+            },
+            {
+                "guid": "614adf7c0c1e645b1b2dd8cfe15f206d",
+                "path": "TextStudio.Integration.Ink/Samples/Art/README.md",
+                "folder": false,
+                "assetSha256": "3b48bbd28e459e916ca3f8db07fcd71df40e56336338e83d023f694f87182af6",
+                "metaSha256": "099ed371449d6098e527e21336237ad2a33b9398f90e428c5c4a81cf8821080a"
+            },
+            {
+                "guid": "2dd13775820224c5183d268aa19c529c",
+                "path": "TextStudio.Integration.Ink/Samples/Art/River routes.png",
+                "folder": false,
+                "assetSha256": "91f6ce5fae206d9f8588952920b85dc3355174b211818773f587642307ca7a1f",
+                "metaSha256": "8113460a485a2cc866b3663ab51b76a8ded05dcf63a9523675182a18c15b0644"
+            },
+            {
+                "guid": "efce21d9537204bb89ebd14decdbebaa",
+                "path": "TextStudio.Integration.Ink/Samples/Art/Traveler portrait.png",
+                "folder": false,
+                "assetSha256": "f54601352af3e123cf27660ae588481c1d4c311fe44389a1e1509480b5f07686",
+                "metaSha256": "8358cd1ba8fcbba1972c447127182e5115e5462a8ab29f9dc3e784634db4c995"
+            },
+            {
+                "guid": "49f95140304600a4c96c0c272f309944",
+                "path": "TextStudio.Integration.Ink/Samples/Generated",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "d92598f72e43e0cc29ade840b09a2fc0131071086be85c03da11b9c190f8783b"
+            },
+            {
+                "guid": "c72d53250a8307b44bb7ed352bcf91f7",
+                "path": "TextStudio.Integration.Ink/Samples/Generated/TextStudioInkDemoStory.json",
+                "folder": false,
+                "assetSha256": "c7d7a8a7686b11185dd8d493dd60c7ec7735c780ac0d52c8bbe5f3719e2d9056",
+                "metaSha256": "a38ab87851904745cb75d052fd786f379d5c89490ea9aad235033a1639dd0e32"
+            },
+            {
+                "guid": "8dfe432553c354c02a0b65f563655eb7",
+                "path": "TextStudio.Integration.Ink/Samples/Ink Choices.unity",
+                "folder": false,
+                "assetSha256": "f15f4470d855788ffbd8f347d21938b0bf71177fd6121cbc6ee21351e0473b8c",
+                "metaSha256": "af62fc23949d2881dfb9d330b3f3e91d2b9933eb59ac1f6b9c520a90857c995a"
+            },
+            {
+                "guid": "96728e899801b944d8056dbe23f8a038",
+                "path": "TextStudio.Integration.Ink/Samples/README.md",
+                "folder": false,
+                "assetSha256": "06941767b6f6ea0c95ef918663e4271ce565e1602f57226e0cdba05752c7cc05",
+                "metaSha256": "2b67d2030ce23e091e3e1a08e551ad999c6131a94339d3e9f8bbf12c89b4e731"
+            },
+            {
+                "guid": "34b9eb8c6a8a4f87a6f8ead5049ef430",
+                "path": "TextStudio.Integration.Ink/Samples/Scripts",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "eb2ce32edcbe077bf0b4029c49044af96ed178afebea096049d7f78694ff6911"
+            },
+            {
+                "guid": "69b01a8df42444d0a5a9e2aaa9251390",
+                "path": "TextStudio.Integration.Ink/Samples/Scripts/TextStudio.Integration.Ink.Samples.asmdef",
+                "folder": false,
+                "assetSha256": "8929c4c58d57873075c26b40087ebe12e22e868252aa8107a1221bbd589c8987",
+                "metaSha256": "1c6266647e15ac309dfe0cae0402a4130309432261d568fda54589e8a843868e"
+            },
+            {
+                "guid": "b1cf586fe7a44365b415bd42d1695918",
+                "path": "TextStudio.Integration.Ink/Samples/Scripts/TextStudioInkCourseControls.cs",
+                "folder": false,
+                "assetSha256": "0230f54663d9bbe7495a7fb7bb1d373da906e0062064685b177a716b568a37e7",
+                "metaSha256": "469c73159f47ad27a35357da405cb8626f6353ae5432ebaf057448e2243e0e63"
+            },
+            {
+                "guid": "3c7e8872529e41ddbed5dd7557b45bd9",
+                "path": "TextStudio.Integration.Ink/Samples/Scripts/TextStudioInkDemoControls.cs",
+                "folder": false,
+                "assetSha256": "4d253d6902ae442c07dc741bab6605782e0e29723b3d02834039be3c6a393a77",
+                "metaSha256": "0e1205d92fc62120bdf2a2d030a52f1be6286fd8183f5c643d7e0165e1867ef1"
+            },
+            {
+                "guid": "86c3b7a514ed461b9b349b6700bc6ca3",
+                "path": "TextStudio.Integration.Ink/Samples/Scripts/TextStudioInkRouteGraphic.cs",
+                "folder": false,
+                "assetSha256": "7c95d2ecde5533b3042d8b04cf79043bdb962420a5e59e32a54927d89973d3c6",
+                "metaSha256": "75ad06373ea4badb50a0e658f49ac6faa0388fdc0230948a99e30f0c12b0fc89"
+            },
+            {
+                "guid": "44d630181d2d64d1a95cc4bb5d1c9651",
+                "path": "TextStudio.Integration.Ink/Samples/Story",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "0f8c299cbd09d084d6bf60e62ca4ecf726e8a65676eebab19988dd5917ee2e8b"
+            },
+            {
+                "guid": "f19371f41d0d74ad3a2aab7bf4a45ac7",
+                "path": "TextStudio.Integration.Ink/Samples/Story/RiverRoutes.ink",
+                "folder": false,
+                "assetSha256": "e3fe1e6984e83fa4432efb92c24fd84199b77f3470523499093a836a6ac52ec7",
+                "metaSha256": "c04d86c8af5073a91a32b5a583a46d58a49a84b864cae614b1fecb5b0c3898be"
+            },
+            {
+                "guid": "6c7e1974042554a71be3d54a6a50681e",
+                "path": "TextStudio.Integration.Ink/Samples/Story/RiverRoutes.json",
+                "folder": false,
+                "assetSha256": "694cde1573448b6aa2f74def42bf7971f651072cec08850c5d5307c6cf7c6a92",
+                "metaSha256": "cf64f9221c75f7f195266b35f8864358427df1f571d373eb5701c40376c49a11"
+            }
+        ]
+    },
+    "archiveSha256": "dd9b8c7ca2b74263439caecaf2cf972b6a62d80ce7727ad782cf7231b5c2901c"
+}

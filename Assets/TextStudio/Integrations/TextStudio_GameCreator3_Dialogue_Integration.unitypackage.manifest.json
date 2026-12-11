@@ -1,0 +1,132 @@
+{
+    "manifest": {
+        "schemaVersion": 1,
+        "packageId": "e1e46d97519a4a8cb5063e2211894f57",
+        "ownerPackageName": "com.wetzold.text-studio",
+        "ownerVersion": "1.6.0",
+        "payloadKind": 0,
+        "contentFingerprint": "14b17b04070742da5d8219aa403812389e1092162230c34d35e10bffbb07c8fd",
+        "entries": [
+            {
+                "guid": "e1e46d97519a4a8cb5063e2211894f57",
+                "path": "TextStudio.Integration.GameCreator3.Dialogue",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "18d74acf15add237bfba4c38119206cf01b1e3688d6d1bfdd01a59e575f34bb2"
+            },
+            {
+                "guid": "7ae49bf6599248b192d5592497e03323",
+                "path": "TextStudio.Integration.GameCreator3.Dialogue/Editor",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "89ba1266548f8c0606ffad138cfa7cb908c6fd883cf828ca737a5e6924358663"
+            },
+            {
+                "guid": "039fe1bbbade454186900701940ac693",
+                "path": "TextStudio.Integration.GameCreator3.Dialogue/Editor/TextStudio.Integration.GameCreator3.Dialogue.Editor.asmdef",
+                "folder": false,
+                "assetSha256": "46302aefe7bbafffb69d3941ec055f9094a42ea9e312b9e17e438cfa4efffefe",
+                "metaSha256": "2929fb02dfb5bbcc15828da48b68d3cc9857dafd6407c180ca2a5a0505280130"
+            },
+            {
+                "guid": "25ba84f932e1dc748a61ec1e9aa99034",
+                "path": "TextStudio.Integration.GameCreator3.Dialogue/Editor/TextStudioDialoguePrefabSetup.cs",
+                "folder": false,
+                "assetSha256": "e36b550d2e80360bd3043886949dbf0f51c72ab1f20e8455dbf625d8978a841f",
+                "metaSha256": "d3d2a7121f65bacbad7d00e855c14e28c34488edf940275c90f15421760b56f5"
+            },
+            {
+                "guid": "16286782c308db34c9b7c24544c66c65",
+                "path": "TextStudio.Integration.GameCreator3.Dialogue/Editor/TextStudioGameCreator3DialogueProvider.cs",
+                "folder": false,
+                "assetSha256": "e08e6cee54b1ba8d2c3b0a3d626c404bdd8b4e1fcc9eb53aace4af4e211203bc",
+                "metaSha256": "91a789e19611d3fa5773fe61b596ba1d05e729bf6bf77dae9201ecc8a03cfafc"
+            },
+            {
+                "guid": "9fbe74d30bcd43a39e6ea475db5d07f5",
+                "path": "TextStudio.Integration.GameCreator3.Dialogue/README.md",
+                "folder": false,
+                "assetSha256": "e65251cc0b0365836e638f5752fd0f75a313cfa2521c21471efe3975a730faed",
+                "metaSha256": "7e05999f939248d45639289591837bcb0fde8217a899fd6154b87f01348947f7"
+            },
+            {
+                "guid": "5fcb5bfc0a3a44289f66e896f4482552",
+                "path": "TextStudio.Integration.GameCreator3.Dialogue/Runtime",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "8560e9e90824a34d20632b52bf56a062b541961049093e29660e2a14f4ad7daa"
+            },
+            {
+                "guid": "529569d43c4d4d41a2022a68529f96c3",
+                "path": "TextStudio.Integration.GameCreator3.Dialogue/Runtime/TextStudio.Integration.GameCreator3.Dialogue.asmdef",
+                "folder": false,
+                "assetSha256": "f13d68105ab6b1cf7b6feccb6423280082e752bf21ee099e5f8a72a07429f8ee",
+                "metaSha256": "c8c52f4aabc8e9d7558aa3b80722c5c83548bdb1a307f436e4a0448ab8579d3a"
+            },
+            {
+                "guid": "42968b131b334c94b351870d74e78b81",
+                "path": "TextStudio.Integration.GameCreator3.Dialogue/Runtime/TextStudioDialogueNativeTypewriter.cs",
+                "folder": false,
+                "assetSha256": "e90944b26b7f8318acb4dd1d8aec1ed84b4ef2cc50ab096693bf471448e54aa3",
+                "metaSha256": "200337685dca9c2157a066233cfe56fdcf6d274a915ebaaa3d55f31628d1f3a3"
+            },
+            {
+                "guid": "1e6abd056a6449db9d53ab1ee090e616",
+                "path": "TextStudio.Integration.GameCreator3.Dialogue/Runtime/TextStudioDialogueReveal.cs",
+                "folder": false,
+                "assetSha256": "827bcc53c8a6f0c4df51e72b892e6ec301c6d85c705b50d237c9a1eab36998fc",
+                "metaSha256": "e7f72a0a579b762ac76ffcc5c4afb0baf26f0793569983f782c3369d4bd677a1"
+            },
+            {
+                "guid": "8c3324d071e145e9807c92da45ad35e4",
+                "path": "TextStudio.Integration.GameCreator3.Dialogue/Runtime/TextStudioDialogueRow.cs",
+                "folder": false,
+                "assetSha256": "c6bd28133228f41e1c75e7ee3c3829cbf5178612e1ee4f1d20394d44ced785fe",
+                "metaSha256": "ab567603c80d77e18d424a4b8172bf2bfae2d8720e11344fdfac7cce5bc91b7f"
+            },
+            {
+                "guid": "5943f44a40ab4324b813b0ed2781016c",
+                "path": "TextStudio.Integration.GameCreator3.Dialogue/Runtime/TextStudioDialogueSkin.cs",
+                "folder": false,
+                "assetSha256": "2d6825a2fb577a54d262160cb4c77e464774068c99994d9d75fd16d4f0fa7d6d",
+                "metaSha256": "8d22a269d79aa2ef41c5d701565bfc0975e8049881ee6a437e26cd07777b7678"
+            },
+            {
+                "guid": "03df77cde4b94c1ca4ec46c6cffab6b7",
+                "path": "TextStudio.Integration.GameCreator3.Dialogue/Runtime/TextStudioDialogueToolkit.cs",
+                "folder": false,
+                "assetSha256": "dacc52fe60b52fa6ab288c60dae904d623e9388d6f6ff1145a5a867252d6a25a",
+                "metaSha256": "d99e95f789cdfd61d615bdbeee109cfa25d2a429c918712e47823caccdd66fc7"
+            },
+            {
+                "guid": "57cb7c74590a4782a037dbb260db6c10",
+                "path": "TextStudio.Integration.GameCreator3.Dialogue/Runtime/TextStudioDialogueUGUI.cs",
+                "folder": false,
+                "assetSha256": "9e4237f0b83aa8b2afe21f0d74bae11826548b0ca96a3ab19078ed95209295eb",
+                "metaSha256": "5031df959753e302017dd754237b868cb9e5c1e09eb9af5981c37995f844791b"
+            },
+            {
+                "guid": "6ba8e9d8c11645ac8dc7e8f0678b8340",
+                "path": "TextStudio.Integration.GameCreator3.Dialogue/Runtime/TextStudioDialogueView.Cues.cs",
+                "folder": false,
+                "assetSha256": "f5a646cbe087778c88d95be86c5ade79dba367750fdcbf68093ae86426a878c6",
+                "metaSha256": "6a79db6a03c7767d0eb07d42e2e39f84dd1e61f410f869f7ba1dd8d74039bdde"
+            },
+            {
+                "guid": "01e96e0cb0144b578ae802eb2e293b2a",
+                "path": "TextStudio.Integration.GameCreator3.Dialogue/Runtime/TextStudioDialogueView.History.cs",
+                "folder": false,
+                "assetSha256": "eed4303ed27341378f47d6162ccd0f02f031d892498dea1ab5411b1262956375",
+                "metaSha256": "6e7a2f0c14b351ca0bc9a140ea35362dbb3217e64ed95d0fd02f849ec8edeb33"
+            },
+            {
+                "guid": "7ec65fc7bcc741b5ac80f231939edcdf",
+                "path": "TextStudio.Integration.GameCreator3.Dialogue/Runtime/TriggerTextStudioDialogueMarker.cs",
+                "folder": false,
+                "assetSha256": "c3dcb5e8dbd4b7508712416ba38c7bb2984fa278d924973a815f7045eda63e22",
+                "metaSha256": "af0c9c4f01fd08b8d185e1b561e4eeaf1239531c08e546a06bac1b8d0e5f86e8"
+            }
+        ]
+    },
+    "archiveSha256": "0302868e0ff21bc298746c85c04d99d58177d3572ccf6d3ac68f73937c430b44"
+}

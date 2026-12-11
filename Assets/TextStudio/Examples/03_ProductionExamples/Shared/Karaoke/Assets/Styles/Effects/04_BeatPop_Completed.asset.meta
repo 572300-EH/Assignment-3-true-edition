@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d388faf1f02d5a5469d75afc996642bd
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/03_ProductionExamples/Shared/Karaoke/Assets/Styles/Effects/04_BeatPop_Completed.asset
+  uploadId: 1079828

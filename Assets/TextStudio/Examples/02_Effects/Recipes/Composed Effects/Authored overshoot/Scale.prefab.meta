@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: df86a8065ccfc4f94a5368b85057de89
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Recipes/Composed Effects/Authored
+    overshoot/Scale.prefab
+  uploadId: 1079828

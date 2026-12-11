@@ -1,0 +1,139 @@
+{
+    "manifest": {
+        "schemaVersion": 1,
+        "packageId": "ad226e90937634fa08621e62352d4d2f",
+        "ownerPackageName": "com.wetzold.text-studio",
+        "ownerVersion": "1.6.0",
+        "payloadKind": 0,
+        "contentFingerprint": "60e6152ea709a57b7f8908ba02fefd12de578a753577b99b8851cca2edabe198",
+        "entries": [
+            {
+                "guid": "ad226e90937634fa08621e62352d4d2f",
+                "path": "TextStudio.Integration.UIEffect",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "e0efd19b9b318df6b7fdec996cad84fca8446807524337b7e425615f81dd6307"
+            },
+            {
+                "guid": "abed8eb3a9ed647cfb71af4dff168410",
+                "path": "TextStudio.Integration.UIEffect/Editor",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "18ac3f36d9b7bdad19c3a1ff06d9accc02fb28c773612f3a25c08651031fae2a"
+            },
+            {
+                "guid": "b200c8a9c377647c39c7fff0391d25d6",
+                "path": "TextStudio.Integration.UIEffect/Editor/TextStudio.Integration.UIEffect.Editor.asmdef",
+                "folder": false,
+                "assetSha256": "aefe1df96d422d7dae3b8815cdc40dc7ffc8d31d4bc1fb2804be7201f9dac7a7",
+                "metaSha256": "a3fcf3dd5be79eb5eb01bd78277ac0d60be6e32828105b97e0a64e86a10f416f"
+            },
+            {
+                "guid": "b92c4d6fd7f734e799a5071ab356163e",
+                "path": "TextStudio.Integration.UIEffect/Editor/TextStudioUIEffectEditorRegistration.cs",
+                "folder": false,
+                "assetSha256": "171cc8a701e7e7010a064dd5996a38196b7182395ed03b53515be012aef36e17",
+                "metaSha256": "500b87134e7dc738cf49fe7a98c39e2784035b72862c7f63ae5ba7913422f0cd"
+            },
+            {
+                "guid": "fe7dc61e6d6b04aae8b13f56a336b968",
+                "path": "TextStudio.Integration.UIEffect/Runtime",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "54f812f07c6da046fc0bacd5ab9d680d897990e2b612f2fda6eecf92366dd472"
+            },
+            {
+                "guid": "5c9fbebe11e5e489894bce6702757d36",
+                "path": "TextStudio.Integration.UIEffect/Runtime/AssemblyInfo.cs",
+                "folder": false,
+                "assetSha256": "1e5f25a6f495cbd2c21038efb76aa59f755ec5168c1c54679526889a79cc6f1e",
+                "metaSha256": "acf38aef33e92d8ef639bd9ae89d95592af26b116634b1460ad571ff9b672852"
+            },
+            {
+                "guid": "e0a83b04e6975481b955263971877ce4",
+                "path": "TextStudio.Integration.UIEffect/Runtime/TextStudio.Integration.UIEffect.asmdef",
+                "folder": false,
+                "assetSha256": "f85dd95a335c558f0d1abf77a4ed1a3e3c9581661b857b8b6d14a9f5c4cee843",
+                "metaSha256": "6a3c9fd7384de7b5ca49cbd1be2a5d65ab6cfaa803359ed7fe36e317e9af88c9"
+            },
+            {
+                "guid": "bb7b552912e97482b8649ef9f89a82ad",
+                "path": "TextStudio.Integration.UIEffect/Runtime/TextStudioUIEffectMeshSync.cs",
+                "folder": false,
+                "assetSha256": "b5e72d34fd1a87edd265a76997e976c884c8a5b38e17a49b87f76acc3adc7007",
+                "metaSha256": "b738c8bf7b0a6feba885841ac8838ca630eb56418d2f518f163346c91e739604"
+            },
+            {
+                "guid": "5df143be48ca4a949904ade710bfd1ac",
+                "path": "TextStudio.Integration.UIEffect/Samples",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "15e6fe03212b1acf8786dde6c539659255ba2155cb8c3580ea9b51e8ab5da7c7"
+            },
+            {
+                "guid": "15370996cded458abfa1f1b2be43ad4a",
+                "path": "TextStudio.Integration.UIEffect/Samples/Art",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "5f24853ccfb85fb0a98dc7f0481e4ace7b753da6bd316a008e13b5ca18c808cb"
+            },
+            {
+                "guid": "6aaa55549f91a4559852d1eef835103d",
+                "path": "TextStudio.Integration.UIEffect/Samples/Art/Horizontal transition gradient.asset",
+                "folder": false,
+                "assetSha256": "03db47573ceaa64520be3120e5e40a3d09f04d162da42fbc4c98207f22f332f8",
+                "metaSha256": "3e02c028f77226df56510f3e3d61ad47c2b87f94a284406c3415f95142c21de9"
+            },
+            {
+                "guid": "e92979895b4704f5e83514f274c587af",
+                "path": "TextStudio.Integration.UIEffect/Samples/Art/Lake overlook.png",
+                "folder": false,
+                "assetSha256": "cc8d3012700e7d8fbac0d344421ede3821104bfb3e6e13ee216b752be87f5a7d",
+                "metaSha256": "ec0feaf2989ee2b1304026dfa375bb551567fc9597f22dcb731887cc27b2c450"
+            },
+            {
+                "guid": "67cfce7ac4ee4ca6b6a07b8076f09f4a",
+                "path": "TextStudio.Integration.UIEffect/Samples/Art/README.md",
+                "folder": false,
+                "assetSha256": "4b68464dc1bcd7f5e633ed734868eadee29f1891b75f1cfc9514fb979ffd99e0",
+                "metaSha256": "b510da4fb7b06150d7d0bfc4b851f12a2dc5242ad1e5dc980f090b5cffe036f9"
+            },
+            {
+                "guid": "8f4361593c7a4f20969e5d4dbb9b073c",
+                "path": "TextStudio.Integration.UIEffect/Samples/README.md",
+                "folder": false,
+                "assetSha256": "621647623a9a4aa5fd74c48052f50f903945fc7c7841330478d1ddaa53600b2a",
+                "metaSha256": "20129c1ba63f5e6a6c9bc4794d27d8e9dc321a6b150c4bdee1e5db471745b8f9"
+            },
+            {
+                "guid": "4627dc7a5ad77b4419c5c514c21e228b",
+                "path": "TextStudio.Integration.UIEffect/Samples/Scripts",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "6e4e23a0e0b365b7680d75834ceb336e056fdb7df9bfa7e8315faa802198f2a3"
+            },
+            {
+                "guid": "3ab9755cef4fc554bb1c7e206bf042aa",
+                "path": "TextStudio.Integration.UIEffect/Samples/Scripts/TextStudio.Samples.UIEffect.asmdef",
+                "folder": false,
+                "assetSha256": "8c26fd807ef66d0204724cc0ca22ca9c2f7d71877f4f6957a1aa18e0ddff428d",
+                "metaSha256": "e671456ed61a303931c1456825b67303117e3041b95ce51b995bf7f6dbf0d86f"
+            },
+            {
+                "guid": "dc754124eacb4cd6a7470448fb13bcf6",
+                "path": "TextStudio.Integration.UIEffect/Samples/Scripts/TextStudioUIEffectCourseController.cs",
+                "folder": false,
+                "assetSha256": "b0ae510cbbf885d49eb694c5e9f840ba284fb0798a635f4c5aa7ee0fba7b86c1",
+                "metaSha256": "524b6efed00c20c99282e6b6cc37c7c4f5cada91cc84c7910361c8d85edd5234"
+            },
+            {
+                "guid": "6d8ae48c2c8d541d59cdd2f3602061ba",
+                "path": "TextStudio.Integration.UIEffect/Samples/UI Effects.unity",
+                "folder": false,
+                "assetSha256": "6fca5b7e009bcf931cc2f1a3d2b7c866fc51d6cd0ecab7101ea7e717ecee8c19",
+                "metaSha256": "7fb10840a43bbb11889ac4702adfd383fb0cc0be69461352e3d95ff1c80b2d50"
+            }
+        ]
+    },
+    "archiveSha256": "b3dabd2b8094ac21f6d7ea79af89c8c5a1738a30fb73030b53069f7d9d79fbe1"
+}

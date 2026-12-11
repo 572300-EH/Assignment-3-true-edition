@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 53a9ce6129694f3792aa9c8b842335f5
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Resources/TextStudio/ReactionPresets/World
+    Typing Sparks Action.asset
+  uploadId: 1079828

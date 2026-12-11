@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 1fb69809c629d4288a9add5d072c6eca
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Typewriter/B01 Built-in Glyph
+    reverse final 1.asset
+  uploadId: 1079828

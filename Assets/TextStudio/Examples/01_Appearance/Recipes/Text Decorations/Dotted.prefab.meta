@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 3933e78323d8f4e2a8dcc4264b63e058
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Recipes/Text Decorations/Dotted.prefab
+  uploadId: 1079828

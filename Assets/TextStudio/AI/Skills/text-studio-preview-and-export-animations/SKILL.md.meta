@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 5d7316b174714d758f4e8f73e19167df
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/AI/Skills/text-studio-preview-and-export-animations/SKILL.md
+  uploadId: 1079828

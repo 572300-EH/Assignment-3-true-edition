@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 12c405df90da042eb81b38c772a73b67
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Recipes/Composed Effects/Bounce/Scale.prefab
+  uploadId: 1079828

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e98ea00873b1fd843a75e1281d3fe254
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/Guides/SpatialInfluence.md
+  uploadId: 1079828

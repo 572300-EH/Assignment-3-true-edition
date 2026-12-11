@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: eaab0451f8d2f4a8c94211a00a3dff80
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Recipes/Composed Effects/Step/Scale.prefab
+  uploadId: 1079828

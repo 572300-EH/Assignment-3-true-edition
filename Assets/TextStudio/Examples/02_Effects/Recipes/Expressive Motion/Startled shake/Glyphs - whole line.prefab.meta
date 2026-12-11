@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 11b6f2bc58aa04a68b845cc88f9471ee
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Recipes/Expressive Motion/Startled
+    shake/Glyphs - whole line.prefab
+  uploadId: 1079828

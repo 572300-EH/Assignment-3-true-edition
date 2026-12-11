@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 92fd681df31444fbc991d0189619490c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Writing/Stroke comparisons/Outline
+    Trace/Bold pressure 100 percent.asset
+  uploadId: 1079828

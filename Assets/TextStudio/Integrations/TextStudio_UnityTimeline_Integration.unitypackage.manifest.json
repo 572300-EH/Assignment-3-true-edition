@@ -1,0 +1,160 @@
+{
+    "manifest": {
+        "schemaVersion": 1,
+        "packageId": "d9bfe4b58cba4936b7566aff151f3100",
+        "ownerPackageName": "com.wetzold.text-studio",
+        "ownerVersion": "1.6.0",
+        "payloadKind": 1,
+        "contentFingerprint": "648eba65bc6a2755cae687827ebb0e6ec076c8acef8fd7806f850b70a4ad5624",
+        "entries": [
+            {
+                "guid": "d9bfe4b58cba4936b7566aff151f3100",
+                "path": "TextStudio.Integration.UnityTimeline",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "14ab2e5bb1f31c388e83487b253018e721dee42e4a67e3ee2cb0f6781b35bc56"
+            },
+            {
+                "guid": "627fda584ab24095bc21811235ce35e8",
+                "path": "TextStudio.Integration.UnityTimeline/Samples",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "987ced8d210be8d41d33efda361a67df8616192d61bc92f93027333a0f91c3e2"
+            },
+            {
+                "guid": "942225b1ec73546b2840f3183bd16b23",
+                "path": "TextStudio.Integration.UnityTimeline/Samples/Art",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "97b97f8b2d04fe91e87d5d868224d050a000c91772186d9d04501ada5420ea10"
+            },
+            {
+                "guid": "ac02e7a08e6994695942713bc0a7fc1b",
+                "path": "TextStudio.Integration.UnityTimeline/Samples/Art/Relay valley.png",
+                "folder": false,
+                "assetSha256": "0c307c1a49fb6f61bf5675675f9a3204c20aac5b22da43a592736d8a4b2f260b",
+                "metaSha256": "9bffb5915db54644a17cdd6c9b04976f7a47b2f927f5834f16cd567b2299ad88"
+            },
+            {
+                "guid": "f0ced0df7f13b8248b579526169b2f11",
+                "path": "TextStudio.Integration.UnityTimeline/Samples/Assets",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "fd4b2ec8c85e5e6fb56324f37d4360219652f38fd5d45601a8e06be00ef8d69c"
+            },
+            {
+                "guid": "625321b62a7a24ff88b3acb113046828",
+                "path": "TextStudio.Integration.UnityTimeline/Samples/Assets/Relay Ridge.playable",
+                "folder": false,
+                "assetSha256": "ffda01f164138c81b8665b2b77db00ed677c830ae2c00c17c40f9529f5a596e9",
+                "metaSha256": "1189a2324cb3d5a3653452580b33c3c9845676895cdb110f75f6567063bd1c17"
+            },
+            {
+                "guid": "ed7f5205b5fb746969c1cd135b1c6d71",
+                "path": "TextStudio.Integration.UnityTimeline/Samples/Assets/Relay drift.asset",
+                "folder": false,
+                "assetSha256": "e3a999431f55d469aaab9fd9661abd75a0edc6d57db27d625df8f9f29b391db8",
+                "metaSha256": "64a062afc89f597c78fb9ba0995e20ee33a1bab549266f0481989e49108d58fc"
+            },
+            {
+                "guid": "59df7d58dad8441c79ba15de75a9fddd",
+                "path": "TextStudio.Integration.UnityTimeline/Samples/Assets/Relay warm highlight.asset",
+                "folder": false,
+                "assetSha256": "88d65408f841473da925ab2ed9429d8ad8e6ed53a1ede3804d6029c298a998d1",
+                "metaSha256": "eb746278ebd67d422faf3967f92a0fc4053c7efd8c1099e86818c0b796441dd1"
+            },
+            {
+                "guid": "93d64048d17010e41a952da870751930",
+                "path": "TextStudio.Integration.UnityTimeline/Samples/Assets/TextStudioTimelineShowcase.playable",
+                "folder": false,
+                "assetSha256": "9ba208e534e843e4b13254d0a6ba1a5ae3751197c498258d55dc6206c993d612",
+                "metaSha256": "975bd662104e1ea7a35bc72aae378507cc1d1900190e31c67b70e79cc8e823f7"
+            },
+            {
+                "guid": "1bc7fced3e0106542ae9c1cd02e314fa",
+                "path": "TextStudio.Integration.UnityTimeline/Samples/Assets/Timeline Wave Emphasis.asset",
+                "folder": false,
+                "assetSha256": "0df019ed18dfd95f194133876fd7328a22c8738f9519d17e4f5e5b8b22a8afb2",
+                "metaSha256": "10f44941abfb956605f677fc6ae7408edc2c0ebc129d38837cff15f79d25a45a"
+            },
+            {
+                "guid": "5f83a9c17d2e4b0f8a6c1e9d3b7f2045",
+                "path": "TextStudio.Integration.UnityTimeline/Samples/Editor",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "e9d693570c565cf8e3bedd729d21b470b0250cdafbe0e8b35d57a0d683400409"
+            },
+            {
+                "guid": "a3e71c9d5b6f42e8a0d4c7f1b2e59683",
+                "path": "TextStudio.Integration.UnityTimeline/Samples/Editor/TextStudio.Samples.UnityTimeline.Editor.asmdef",
+                "folder": false,
+                "assetSha256": "48bf8b39ed73c40843204dbcf107ead535b1216c25302b79fc683a55891568d3",
+                "metaSha256": "af1314fda1476e6f4e36ff82a9e49c92d9700ea21757e403c0235244c034dda8"
+            },
+            {
+                "guid": "31f1a95a5617489eaf338fdae6086fa7",
+                "path": "TextStudio.Integration.UnityTimeline/Samples/Editor/TextStudioTimelineCourseGraphicRefresh.cs",
+                "folder": false,
+                "assetSha256": "06ef9cc76e1d41178c7bca4d06ed76f85bf5eec250d8e4edbcbe9bf323edc6c7",
+                "metaSha256": "8616b09a90ebf663a247046f143fc5a389e233101c5dc30d13c1de2e53c0eba2"
+            },
+            {
+                "guid": "f4b28e6c1a9d47f3b5e0c8d2a761394f",
+                "path": "TextStudio.Integration.UnityTimeline/Samples/Editor/TextStudioTimelineShowcaseEditor.cs",
+                "folder": false,
+                "assetSha256": "c4d999264781daf9081686afa818501382c9768405b717bba45650dfe61a6c79",
+                "metaSha256": "0cee919165ce871ca5137702679b5b1a36bef1935f093c28985fc0eef5521ce3"
+            },
+            {
+                "guid": "2a7d8ccd0b104c9cbdbc2597e767ec6d",
+                "path": "TextStudio.Integration.UnityTimeline/Samples/README.md",
+                "folder": false,
+                "assetSha256": "5fbabc595022f7afa386f8eb72471079d4adae167d9bb6b2ae60121fa234e4c7",
+                "metaSha256": "415d5722b9e6263f5bda5d98ee95cd6ec718ea785a030de503fcc15f044c0d39"
+            },
+            {
+                "guid": "b374d9f1ff7664c67a2bd75c049a3c89",
+                "path": "TextStudio.Integration.UnityTimeline/Samples/Relay Ridge.unity",
+                "folder": false,
+                "assetSha256": "cd54b24d5fc28828618e46744f977474a229555caf4ce2ceb5b943f1303382ef",
+                "metaSha256": "0b671f1e8ab7162bf34fa6bef145fed6073288c5d29aea7c595231daf041dacb"
+            },
+            {
+                "guid": "9fcc448db9d54fdbb77660b7539c05eb",
+                "path": "TextStudio.Integration.UnityTimeline/Samples/Scripts",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "757d2b01cdabeb4a6b8356af8a027995e51dd4bcf73c5c1a3173a0710454923b"
+            },
+            {
+                "guid": "bcd07ea865f64d71a2ccb5a1d31144e4",
+                "path": "TextStudio.Integration.UnityTimeline/Samples/Scripts/TextStudio.Samples.UnityTimeline.asmdef",
+                "folder": false,
+                "assetSha256": "e8fbe7bc10b464f93704128045dcb1ea2748ccf8d64785aa90e44bdfa2bd4f90",
+                "metaSha256": "687c80c0dcbe204bb25c2c72e1429841a2e7a07835149e94b139317ae2c383b0"
+            },
+            {
+                "guid": "155a017b856c4543868a40e195b5afb7",
+                "path": "TextStudio.Integration.UnityTimeline/Samples/Scripts/TextStudioTimelineCourseBeat.cs",
+                "folder": false,
+                "assetSha256": "1fcb18b23b9bee8ec83f1aaa5cd221b1cd8e7c72370586bd1e74fd64c7ec0849",
+                "metaSha256": "4a7fbff467015b4de0b9db1b1b98256419e474985ebb0f4316f21de8beefdb31"
+            },
+            {
+                "guid": "4056fbe07fd94fceb94b0863f13ee5a8",
+                "path": "TextStudio.Integration.UnityTimeline/Samples/Scripts/TextStudioTimelineCourseGraphic.cs",
+                "folder": false,
+                "assetSha256": "26f1d163d3168385ead3299b36cedf16419baec5700f3d4b14ca66b5b3b97c70",
+                "metaSha256": "21580b529eb9c9e934deac8eac3f2e27e5036a708e3491c106550f0dc0b11c2f"
+            },
+            {
+                "guid": "3a7e045917764abe93d14fffd884524b",
+                "path": "TextStudio.Integration.UnityTimeline/Samples/Scripts/TextStudioTimelineShowcase.cs",
+                "folder": false,
+                "assetSha256": "b33d133f032d535beaa2bd7f452e9e51633857f8cb07adb59d727423c3bda8f9",
+                "metaSha256": "9868df89ee821203d5d9539aa83164695981a21a891846f978885842ce4c501f"
+            }
+        ]
+    },
+    "archiveSha256": "2471e2b379f0adc72fbbd0950768e3b2788fb31f9a9715d827d2062c44e307b2"
+}

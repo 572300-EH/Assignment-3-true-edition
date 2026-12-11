@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 35a127eef5c9d41d18d62d8e97269efa
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Fields/06 Shape - Noise - Inverse
+    Spotlight.asset
+  uploadId: 1079828

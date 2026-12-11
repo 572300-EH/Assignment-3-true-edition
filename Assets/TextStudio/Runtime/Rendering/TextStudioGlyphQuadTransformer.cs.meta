@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 5b796be54eabfc241b8b23f2e795289d
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Rendering/TextStudioGlyphQuadTransformer.cs
+  uploadId: 1079828

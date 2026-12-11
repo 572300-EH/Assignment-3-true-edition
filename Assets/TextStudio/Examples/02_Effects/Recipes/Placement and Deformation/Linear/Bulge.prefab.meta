@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: cfe12fc24547442b89d9b39e8af8e1a2
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Recipes/Placement and Deformation/Linear/Bulge.prefab
+  uploadId: 1079828

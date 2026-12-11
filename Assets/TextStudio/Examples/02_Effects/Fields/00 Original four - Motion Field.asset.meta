@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 4b8a131f872ef4b5491d4d16b2e3da0a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Fields/00 Original four - Motion
+    Field.asset
+  uploadId: 1079828

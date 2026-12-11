@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8316410ed76b4456f84d9a427e7b69b7
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Recipes/Inline Images/Preserve
+    original - Text only.prefab
+  uploadId: 1079828

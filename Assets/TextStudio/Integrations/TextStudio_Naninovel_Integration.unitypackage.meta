@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0f8e6c78a352fb7479fd2048dae6db93
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Integrations/TextStudio_Naninovel_Integration.unitypackage
+  uploadId: 1079828

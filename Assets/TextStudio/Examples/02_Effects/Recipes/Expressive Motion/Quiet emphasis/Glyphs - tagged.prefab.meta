@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 82840d2a0605b4a59a674349cd4ebe9b
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Recipes/Expressive Motion/Quiet
+    emphasis/Glyphs - tagged.prefab
+  uploadId: 1079828

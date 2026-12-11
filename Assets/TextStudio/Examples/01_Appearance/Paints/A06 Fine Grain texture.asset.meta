@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d50ca654f983b413f9482e54d8552397
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Paints/A06 Fine Grain texture.asset
+  uploadId: 1079828

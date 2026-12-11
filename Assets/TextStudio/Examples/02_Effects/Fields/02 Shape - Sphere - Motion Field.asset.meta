@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: f38d59ddc60054d688715165d6bd5956
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Fields/02 Shape - Sphere - Motion
+    Field.asset
+  uploadId: 1079828

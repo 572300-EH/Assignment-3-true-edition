@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 9c21007014499c8448ffe0f63ebee9f4
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/Shared/Curves And Playback/Playbacks/Weighted
+    Anticipation.asset
+  uploadId: 1079828

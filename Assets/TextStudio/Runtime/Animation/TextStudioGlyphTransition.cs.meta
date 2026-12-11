@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: cfdeea352dfe72747856fbfa5858bf5b
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Animation/TextStudioGlyphTransition.cs
+  uploadId: 1079828

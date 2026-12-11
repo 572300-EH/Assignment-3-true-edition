@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -5,6 +6,8 @@ public class PlayerMovement : MonoBehaviour
 {
     public int Health;//hp
     public int MaxHealth;
+    public float cooldowndmg = 1.5f;
+    private bool CanTakeDamage = true;
 
     public float MoveSpeed = 5f;//Movement variables.
     public float JumpHeight = 5f;
@@ -17,6 +20,7 @@ public class PlayerMovement : MonoBehaviour
     private Vector2 moveInput;
     private bool IsGrounded;
     private PlayerInput playerinput;
+    private PlayerLook playerlook;
     public PlayerHealthBar _healthBar;
 
     void Start()
@@ -24,6 +28,7 @@ public class PlayerMovement : MonoBehaviour
         Time.timeScale = 1;
         Health = MaxHealth;
         rb = GetComponent<Rigidbody>();
+        playerlook = GetComponent<PlayerLook>();
         playerinput = new PlayerInput();
         if (_healthBar != null)
         {
@@ -64,9 +69,18 @@ public class PlayerMovement : MonoBehaviour
         direction.Normalize();
         rb.linearVelocity = new Vector3(direction.x * MoveSpeed, rb.linearVelocity.y, direction.z * MoveSpeed);
     }
-    public void TakeDamage(int amount)
+    private void AttemptDamage()
     {
-        Health -= amount;
+        if(CanTakeDamage && Health >= 0)
+        {
+            StartCoroutine(TakeDamage(1));
+        }
+    }
+    IEnumerator TakeDamage(int amount)
+    {
+        CanTakeDamage = false;
+        Health = Mathf.Max(0, Health - amount);
+        if (Health < 0) Health = 0;
         if (_healthBar != null)
         {
             _healthBar.SetHealth(Health, MaxHealth);
@@ -74,21 +88,26 @@ public class PlayerMovement : MonoBehaviour
         if(Health <= 0)
         {
             Die();
+            yield break;
         }
+        yield return new WaitForSeconds(cooldowndmg);
+        CanTakeDamage = true;
 
     }
     private void Die()
     {
         Cursor.lockState = CursorLockMode.None;//makes mouse stay in the middle of the screen and be invisible.
         Cursor.visible = true;
-        Time.timeScale = 0;
+        if(playerlook != null)
+        {
+            playerlook.Alive = false;
+        }
         RespawnSystem.instance.EnableDeath();
     }
     private void OnCollisionEnter(Collision collision)
     {
         if (collision.gameObject.CompareTag("Enemy"))
-        {
-            TakeDamage(1);
+        {AttemptDamage();
         }
     }
 

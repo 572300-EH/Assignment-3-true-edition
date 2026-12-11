@@ -1,0 +1,41 @@
+{
+    "manifest": {
+        "schemaVersion": 1,
+        "packageId": "62af8c025e5d4b20bf45e0b562e77112",
+        "ownerPackageName": "com.wetzold.text-studio",
+        "ownerVersion": "1.6.0",
+        "payloadKind": 1,
+        "contentFingerprint": "46185262cd9e2f394034835c82fa6923016526cc1a2701a108355f3ba2c9d04c",
+        "entries": [
+            {
+                "guid": "62af8c025e5d4b20bf45e0b562e77112",
+                "path": "TextStudio.Integration.UniText.Free.Sample",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "f8830b1e96d9b7e5401f0283f099c4babb9422f6c4af57ad866274cddf21f66c"
+            },
+            {
+                "guid": "bd8abfbab62c95746a79483e28abedf7",
+                "path": "TextStudio.Integration.UniText.Free.Sample/Multilingual Lettering.unity",
+                "folder": false,
+                "assetSha256": "63ac501a285449f3a27551e355b750171423d2a0126a941e0d1200f85afe98fc",
+                "metaSha256": "476508dbc2cea7fe26a23e78121b7d8b08d9c261109e1789d3ecbc26072f056e"
+            },
+            {
+                "guid": "18727552f50b4c029c26ca61a3242ef4",
+                "path": "TextStudio.Integration.UniText.Free.Sample/README.md",
+                "folder": false,
+                "assetSha256": "c8aa97abf05738eaa5c99cc7e4948fe13dbd240e6239c4370c52afbd0c76a4e8",
+                "metaSha256": "c9d32b744576bf9287e247efd9ca55ee08fd40137dd0d655cf0193cbb1567c76"
+            },
+            {
+                "guid": "2e635746469d4c0288f60bea3609872a",
+                "path": "TextStudio.Integration.UniText.Free.Sample/package.json",
+                "folder": false,
+                "assetSha256": "d1ab5b0555d0d845513f130c1cc0be6e6b5b7095076f2c385b87f20d3c251554",
+                "metaSha256": "a39e3bc7a65f741f66e64438cca9048a08b3b58fca4ee3c01137401e219b8566"
+            }
+        ]
+    },
+    "archiveSha256": "0bd4e432df01990f223678804f2300dd1857203a31e3cac2bf2caeed1807f410"
+}

@@ -1,0 +1,230 @@
+{
+    "manifest": {
+        "schemaVersion": 1,
+        "packageId": "7bdc781cbd2d5c540a8248310ae9f065",
+        "ownerPackageName": "com.wetzold.text-studio",
+        "ownerVersion": "1.6.0",
+        "payloadKind": 0,
+        "contentFingerprint": "13a1b745829264d6afef4e3f6542bc18c8a4abe9ac60b660d2ec43f3e5c8c7d7",
+        "entries": [
+            {
+                "guid": "7bdc781cbd2d5c540a8248310ae9f065",
+                "path": "TextStudio.Integration.Naninovel",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "6dd8350934be9e3828d1021b733ed6b45224772ef69e5baf1542cae0da1dc618"
+            },
+            {
+                "guid": "7e9887bc5abbda4448b39bae1770ae6f",
+                "path": "TextStudio.Integration.Naninovel/Editor",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "6a872b9507115a95ca890747f65a2c7be85e0a5a2d2623f6b671c38abcace995"
+            },
+            {
+                "guid": "e147378233bbb7c44a8342851c80b657",
+                "path": "TextStudio.Integration.Naninovel/Editor/TextStudio.Integration.Naninovel.Editor.asmdef",
+                "folder": false,
+                "assetSha256": "7aed71a1c7b0a7bebf28820b2378abcf1ea8d19f1c6c639abc7461b2bfcd9713",
+                "metaSha256": "1a2f2f18f98387a4631babc0b91431b653333216831f286f02ed09fff334e6cb"
+            },
+            {
+                "guid": "1d2319f68093e0b4bbce2a83f6308550",
+                "path": "TextStudio.Integration.Naninovel/Editor/TextStudioNaninovelIntegrationProvider.cs",
+                "folder": false,
+                "assetSha256": "209d0c9062c2272a38d9179328eb0b0e1764af7a9dd8b2115e100a062fe3a65f",
+                "metaSha256": "919b26500c153a89fb1bbfa0fb9430fe2644ee750bf4474bddbe65b44e29b4f4"
+            },
+            {
+                "guid": "dedb5e2c52cdd2e4a912af78775ca84e",
+                "path": "TextStudio.Integration.Naninovel/Runtime",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "783420d7f76df37cc2337faae7ba7a6f26fcb6f921552b6d909107f8ab750acb"
+            },
+            {
+                "guid": "332cabd6beb0f0d4f86ef2f263e2c9f5",
+                "path": "TextStudio.Integration.Naninovel/Runtime/TextStudio.Integration.Naninovel.asmdef",
+                "folder": false,
+                "assetSha256": "80359d4545e1155c4dfbea669df4746478dc55275e38722456e442c82567c3db",
+                "metaSha256": "95fb166528108234f81b2412b1a8b304dad59067d3f6b2d7bb6470f07639e4b8"
+            },
+            {
+                "guid": "be2fe3a67bc9bae4abbeaf341f3d8c5c",
+                "path": "TextStudio.Integration.Naninovel/Runtime/TextStudioNaninovelCommandAction.cs",
+                "folder": false,
+                "assetSha256": "e9c74e3ba05567364c490943f7cc86cffdb1b8546e21484380b917a4d485daf8",
+                "metaSha256": "b10f5597b6b763838626e1d939a7a30874e5a694037180c88675afeb8c4da867"
+            },
+            {
+                "guid": "2377af3f71f5f534884ad849d958bd32",
+                "path": "TextStudio.Integration.Naninovel/Runtime/TextStudioNaninovelMarkupCompiler.cs",
+                "folder": false,
+                "assetSha256": "5b216f18fc36c28717c90b9c8f6fb549387a524286c79214af6396e84b78089d",
+                "metaSha256": "9afdf5cb36de709fea6188df79452171fc7134dd1facb7293a6bdb12f84c51ad"
+            },
+            {
+                "guid": "619b058178098654d93083ea1c982949",
+                "path": "TextStudio.Integration.Naninovel/Runtime/TextStudioNaninovelMarkupPreprocessor.cs",
+                "folder": false,
+                "assetSha256": "da1a8c7618a3726bd791d3cce12b14d0bff895cd6b1d19dc959bdcda71938deb",
+                "metaSha256": "7eb4d359ed16ae09365300c3e03eabf46c897aceb484ed2cfd0e5818a41d8f53"
+            },
+            {
+                "guid": "f3a71eec5152f7e419aec7ebb4fc711c",
+                "path": "TextStudio.Integration.Naninovel/Runtime/TextStudioNaninovelRevealableText.cs",
+                "folder": false,
+                "assetSha256": "f14396cdf64064da5bd074aa590a99da50e47b9ea8558031c5942b0e7493f47a",
+                "metaSha256": "c1e03e0330637d8d930b51b5054589a0a55366cef27da0168c16ba053dafef29"
+            },
+            {
+                "guid": "98be4782a3835f54f85d5c9caa2883cf",
+                "path": "TextStudio.Integration.Naninovel/Samples",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "322f687eaed6f2f9d55491478bf50e0ac8c9daac09e0114e9d11e6cf41d0145e"
+            },
+            {
+                "guid": "f33ac8f513418479498aefa3215530f4",
+                "path": "TextStudio.Integration.Naninovel/Samples/Art",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "9ccc040dc53b1a59a8eaedbc6974bd709ab7d781387921b0fffcf578c4a55d81"
+            },
+            {
+                "guid": "6549c51634c7a4eefb4aff9c1bbb4157",
+                "path": "TextStudio.Integration.Naninovel/Samples/Art/Forest camp.png",
+                "folder": false,
+                "assetSha256": "a04e76c97508b83d22199247d516c80d462018cc99382c0dc1bee26a4f4ed25d",
+                "metaSha256": "e8f9d5a4b7d81d93bc28060f0620eca5fecd623cf461c7bca64fe89942bbfabb"
+            },
+            {
+                "guid": "191a2a2dfc95d4579ad70a8586371ef3",
+                "path": "TextStudio.Integration.Naninovel/Samples/Art/README.md",
+                "folder": false,
+                "assetSha256": "6754bf07822c0dd048d25a2e4dd19b9041978f257b9999b6270b41a80325c2be",
+                "metaSha256": "4693c9a5a514450fb26e74ef94dfd609e04fd5400251f532e765a0698e737834"
+            },
+            {
+                "guid": "7c8451bf3195f4a5b8bef9e6d0f6694f",
+                "path": "TextStudio.Integration.Naninovel/Samples/Naninovel Dialogue.unity",
+                "folder": false,
+                "assetSha256": "43f3ddf97f37cd49d7d187cc2f92f3ef03a95cb06cd4f742b5e73287297e3b61",
+                "metaSha256": "f3e7f1f3fb9115e7f95cfb2e4838550a61cd9b7514b25b7091a3ed43836a656a"
+            },
+            {
+                "guid": "fd658b5885053cf4ab1b7a3964996445",
+                "path": "TextStudio.Integration.Naninovel/Samples/README.md",
+                "folder": false,
+                "assetSha256": "2c14a573752a31e8c9918add83934e0488a5423575413fb15cf66341f79eda59",
+                "metaSha256": "060a9be547702dede9433f8c9586189df05af776f1db5545a8c8348795d95b2e"
+            },
+            {
+                "guid": "cc84f67e74f3248c5a51230f52df4458",
+                "path": "TextStudio.Integration.Naninovel/Samples/Resources",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "ecd392f711a859ea09ec9040baf001aa7b99ce0fd6ef43b6650d2c12eac205aa"
+            },
+            {
+                "guid": "0aa9a9acf017d41d099b693a83fb4ccb",
+                "path": "TextStudio.Integration.Naninovel/Samples/Resources/Naninovel",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "485f04712706a3139e8f8636f0cc61d4f01fd26db0a3ab0c1dc00762d728a19d"
+            },
+            {
+                "guid": "b9b74c381ce6144bc89d85541a78536c",
+                "path": "TextStudio.Integration.Naninovel/Samples/Resources/Naninovel/CharacterAvatars",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "ef828ef99f623bf53827e41e0dc1284a12010206e50c2686bc8895232baf38cd"
+            },
+            {
+                "guid": "98dd70a720b4e4262b810c67111deb97",
+                "path": "TextStudio.Integration.Naninovel/Samples/Resources/Naninovel/CharacterAvatars/TextStudioLuma",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "cd0e15cc79d7e9da12e61357957dccd8579a256f6debaee281b4fa794d053200"
+            },
+            {
+                "guid": "0fea23c8d6688451182867712148c80a",
+                "path": "TextStudio.Integration.Naninovel/Samples/Resources/Naninovel/CharacterAvatars/TextStudioLuma/Default.png",
+                "folder": false,
+                "assetSha256": "2d5e3381f6669d7ab4946926eb95d162b58f2504353186f08f64a04ac84dd940",
+                "metaSha256": "0a9318230a8194b0ef88e861dac64d420b63e4e1f64ae3cbeb4631eaa0fecfe6"
+            },
+            {
+                "guid": "dc03d159afd284a17818f58bc7d6227d",
+                "path": "TextStudio.Integration.Naninovel/Samples/Resources/Naninovel/Scripts",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "2447e2541e1825139adccded6e431344445e9b7b72979cdbabe2f298442f3be6"
+            },
+            {
+                "guid": "686a568dd11dc46cea5042521df59779",
+                "path": "TextStudio.Integration.Naninovel/Samples/Resources/Naninovel/Scripts/TextStudioForestCamp.nani",
+                "folder": false,
+                "assetSha256": "3112f522fc6463db65e8b89c15e37a009201e403b77071ef1788dacc55ee61aa",
+                "metaSha256": "92858299085dada76a5c406f09743e0dd5df2f55af4e2386202c0571015e92a8"
+            },
+            {
+                "guid": "a3a825951102e4c598e8b769d6ac20db",
+                "path": "TextStudio.Integration.Naninovel/Samples/Resources/Naninovel/TextPrinters",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "c094e8ada59853a95d9e57fe3c33d89ec8941785262a8f569288799ed509f183"
+            },
+            {
+                "guid": "99a6abfefd0b3462585975004bec1950",
+                "path": "TextStudio.Integration.Naninovel/Samples/Resources/Naninovel/TextPrinters/TextStudioForestCamp.prefab",
+                "folder": false,
+                "assetSha256": "15c8f3b2f5e1162fa2b251a339ac459c0ab8a69cd66812995daeff1d7c03bd47",
+                "metaSha256": "057a0f9966e4faaccac0cf9f7a26185bb04b111a23ea369f01302a3e0537c939"
+            },
+            {
+                "guid": "374eaf35714441d6a551e566fcee3ca8",
+                "path": "TextStudio.Integration.Naninovel/Samples/Scripts",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "5acdb022254e3108355e8a611ec323893da45cb4f47e020614e8b1e436820350"
+            },
+            {
+                "guid": "d21ee355218304975a05a07ccbc32d2b",
+                "path": "TextStudio.Integration.Naninovel/Samples/Scripts/Dialogue",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "4670db436b6875b4666c8b36959ae43233d10a0a958378f1e55d774f99e0a2d7"
+            },
+            {
+                "guid": "cfd511295739e49cca7d4846f6e54d27",
+                "path": "TextStudio.Integration.Naninovel/Samples/Scripts/Dialogue/TextStudio.Integration.Naninovel.Course.asmdef",
+                "folder": false,
+                "assetSha256": "44d44953aa14983af9bc52c51817a4fbc4a931cef13f28c8f0d1621450a16b8b",
+                "metaSha256": "711c47e7b5ac1364064379cb5a4da242331ace423b6fd6c2404099fea9a3281a"
+            },
+            {
+                "guid": "ac11668e35eba4adcba673100005a9bf",
+                "path": "TextStudio.Integration.Naninovel/Samples/Scripts/Dialogue/TextStudioNaninovelCourseControls.cs",
+                "folder": false,
+                "assetSha256": "d3727312e5d19c6d64a40dbb0ab4885e040cdfb36b9096649763d7a4b0b5a444",
+                "metaSha256": "9ab174666e5fc8ee8a957fbedb1252e31a6ec13f6bd8fee7a3fc847e26d89e4b"
+            },
+            {
+                "guid": "44178e1927f94002be943d8ada20546d",
+                "path": "TextStudio.Integration.Naninovel/Samples/Scripts/TextStudio.Integration.Naninovel.Samples.asmdef",
+                "folder": false,
+                "assetSha256": "c3823ffc4c8ecbe3664536fc8e489878fd63a2c9878c5c18b511f9c3732b02de",
+                "metaSha256": "6eae0f8a21212d6a39ab3146c372664b31193efd596584c219c41a3d68aac6d4"
+            },
+            {
+                "guid": "9bfad14dfb4f4adb9066a59be0086e50",
+                "path": "TextStudio.Integration.Naninovel/Samples/Scripts/TextStudioNaninovelSampleSource.cs",
+                "folder": false,
+                "assetSha256": "958b82a6d04ab7fc9da268b4de0646d7d42c3c4b89e62532ce76b4c27c1e56f1",
+                "metaSha256": "d3a7c90e320422f562aa8898f7dd39472057d0844c546156866131d6a5081cdd"
+            }
+        ]
+    },
+    "archiveSha256": "668a2a0e7b54bd496cff409c47012975fc8b7a23f4dd14f9d68e4415b21f3222"
+}

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c691b2c6f01424b68a2d55723c5120f9
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Recipes/Text Decorations/Live
+    writing.prefab
+  uploadId: 1079828

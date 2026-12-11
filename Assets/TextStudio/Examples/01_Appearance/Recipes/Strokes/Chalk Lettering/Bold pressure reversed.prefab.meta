@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b58ff8dacf71d4dd1aeb77cb9d8ddcc5
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Recipes/Strokes/Chalk Lettering/Bold
+    pressure reversed.prefab
+  uploadId: 1079828

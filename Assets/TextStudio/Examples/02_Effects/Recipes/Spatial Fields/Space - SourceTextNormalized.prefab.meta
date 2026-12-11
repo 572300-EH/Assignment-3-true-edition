@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b421f0920b50a48e998a6847e05da1fa
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Recipes/Spatial Fields/Space -
+    SourceTextNormalized.prefab
+  uploadId: 1079828

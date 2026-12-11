@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: cb2c65ad32cd53e4eb54a77a1f9b89b3
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Rendering/TextStudioTextChangeHandoff.Numeric.cs
+  uploadId: 1079828

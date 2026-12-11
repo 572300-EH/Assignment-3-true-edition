@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a30392bc8bb849c8838299d4f440a8bd
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Karaoke/Karaoke Marker.mat
+  uploadId: 1079828

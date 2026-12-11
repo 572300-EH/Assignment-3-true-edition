@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1bcd15dd7b275754c9a7b8bffd03a0ba
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/Shared/Curves And Playback/Curves/Step.asset
+  uploadId: 1079828

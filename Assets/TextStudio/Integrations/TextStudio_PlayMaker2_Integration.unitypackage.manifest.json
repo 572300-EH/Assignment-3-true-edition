@@ -1,0 +1,258 @@
+{
+    "manifest": {
+        "schemaVersion": 1,
+        "packageId": "1a66f145bd4f3064faaac95913dc32b5",
+        "ownerPackageName": "com.wetzold.text-studio",
+        "ownerVersion": "1.6.0",
+        "payloadKind": 0,
+        "contentFingerprint": "765f0a0110a0f670cd60dcf94a4a9488c6db5920b9a897871239d04a222d4fcb",
+        "entries": [
+            {
+                "guid": "1a66f145bd4f3064faaac95913dc32b5",
+                "path": "TextStudio.Integration.PlayMaker2",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "bb0a8b6a27e7add3d4527eba8a994bb952bcfa6f85764895b32d78996c69161f"
+            },
+            {
+                "guid": "d4dee6aa56fae6b49960877ff9540dd8",
+                "path": "TextStudio.Integration.PlayMaker2/Editor",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "0d28033bb89998d26fc53d67982ee31abd825e289c507563a4c0a93cb88c67a9"
+            },
+            {
+                "guid": "9919e6d580206cb4788e0c4fcc00a525",
+                "path": "TextStudio.Integration.PlayMaker2/Editor/TextStudio.Integration.PlayMaker2.Editor.asmdef",
+                "folder": false,
+                "assetSha256": "d1ff8ca833cd7365a13ca89b004616ca268e71e95af7e9fc74dfc6e04c8297e3",
+                "metaSha256": "a19c51048c5e8444ae027cbbb39f9d975cf577b365ec933a3dd82e19be31aa12"
+            },
+            {
+                "guid": "29e646a0b76728445b378d868e41ff50",
+                "path": "TextStudio.Integration.PlayMaker2/Editor/TextStudioPlayMaker2EventRelayEditor.cs",
+                "folder": false,
+                "assetSha256": "0d23ed3d3daf29cea6ad9d7c772e3cdfb2428292d6ced20112ea7ff4c42f441a",
+                "metaSha256": "ab8b190f8cdf1546217b3664a70f4b22fa6fa3664f88e4f3134fedc5b49c49a6"
+            },
+            {
+                "guid": "c9cce19e508616e4794e390e566994c3",
+                "path": "TextStudio.Integration.PlayMaker2/PLAYMAKER2_API.md",
+                "folder": false,
+                "assetSha256": "4467013e7be2bf60c9e7592e82b8bf20e5e7dc45519d090cc5f9aebb025a2e2c",
+                "metaSha256": "7d06d04e0073f10318a5d70983a398a475caa44c2b5a7fbee70d6f4a98a79920"
+            },
+            {
+                "guid": "62fb31986d7c9f34cbd4cecfdfb4056e",
+                "path": "TextStudio.Integration.PlayMaker2/README.md",
+                "folder": false,
+                "assetSha256": "9b2f0e0a9b927f435c18acd70b5e838ad2153dac281f3447f5ed87b341f6e636",
+                "metaSha256": "42539841478e307d25146a878ee48851a0d27cd1ae38c5fc733546212e0cdd45"
+            },
+            {
+                "guid": "58a0f8f3ffb58fe4f9a2f7511025ef32",
+                "path": "TextStudio.Integration.PlayMaker2/Runtime",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "1f91703581e2f3096d428e8c343d9fbceda20285f85630c7f0551d53cb0c0291"
+            },
+            {
+                "guid": "decc077882bfb554ea7afdee50895ce5",
+                "path": "TextStudio.Integration.PlayMaker2/Runtime/Actions",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "f30bc606654ec088ec7822bf4f254279e9c72e3cfb0b19ec4c7790525af5a6f0"
+            },
+            {
+                "guid": "461ddcfdd7d468f4b86648b79cace94d",
+                "path": "TextStudio.Integration.PlayMaker2/Runtime/Actions/TextStudioActionBase.cs",
+                "folder": false,
+                "assetSha256": "5857419f5b4b897890b1852addc05320901c5a7201d9eaf5bc7352fb75e7e678",
+                "metaSha256": "c17cdda476a13fc9f81376071f70f0a09446a59ef95be1534ce4a014709266d1"
+            },
+            {
+                "guid": "ea0f1ee01cebfb3488035a5c1890ee13",
+                "path": "TextStudio.Integration.PlayMaker2/Runtime/Actions/TextStudioEventActions.cs",
+                "folder": false,
+                "assetSha256": "4359130e6f9912175732ff88127da14bcc9a33d62dc4fa2fcae9a6e9d28927a6",
+                "metaSha256": "7438b52a7dafacdeacf481e106a9f21559639cec7e03e6590f6fa2e1e52a6bb0"
+            },
+            {
+                "guid": "50465f0c479d1434b93a0c5b9860aa39",
+                "path": "TextStudio.Integration.PlayMaker2/Runtime/Actions/TextStudioHideActions.cs",
+                "folder": false,
+                "assetSha256": "043db700eb8a890b576b8e92a3e06e60736c31de4f62d0cf47b319778dd86b5a",
+                "metaSha256": "5eb0c3c1c1dae7c4cb92afcab0ce3b31dcc6f8c4b94340ed58488ec5e3027383"
+            },
+            {
+                "guid": "bc61386363f077f40a63f001410e40f3",
+                "path": "TextStudio.Integration.PlayMaker2/Runtime/Actions/TextStudioRelayActions.cs",
+                "folder": false,
+                "assetSha256": "df3bcfe7eb8e3bfb205ff6980a25be0779b67898d29f380c164b51bb91116f90",
+                "metaSha256": "fce061e584f844b84c4ec1c2742a0b5a07ebf780adcc52c510579b052978e1f2"
+            },
+            {
+                "guid": "373e5e60071de2a4eb9daa2039b65217",
+                "path": "TextStudio.Integration.PlayMaker2/Runtime/Actions/TextStudioRevealActions.cs",
+                "folder": false,
+                "assetSha256": "1085883031c251612d1af81b45c836094e0d770d167e9aacee48b45612d72272",
+                "metaSha256": "0bdd2378002ee80075e63834f73ba490a702fa1b73da98420789002a882d4546"
+            },
+            {
+                "guid": "31ac3b8a2be982c4f842f4e2bbac5601",
+                "path": "TextStudio.Integration.PlayMaker2/Runtime/Actions/TextStudioStateActions.cs",
+                "folder": false,
+                "assetSha256": "698d41f01fd95059c7e8f26664a859cde3efec5965b29482e88cd91e6f66ee64",
+                "metaSha256": "b0d9e5e97cbf44eb82338640e3f7f2c6379aa2a0bd7ecf34f9876edeeb9ed3c7"
+            },
+            {
+                "guid": "85742c6bc44945148a405c1bdfc4cc75",
+                "path": "TextStudio.Integration.PlayMaker2/Runtime/Actions/TextStudioTextActions.cs",
+                "folder": false,
+                "assetSha256": "ef86f2e5f6c6e814e7c03775badd4c31ffcef60a35429f42da9e9866ca69da6c",
+                "metaSha256": "7dcb00beff66bcadcc95770fc88b805806124638db1162ba3e20d79d35392225"
+            },
+            {
+                "guid": "dd7618f0f207b9445877e7147c12e951",
+                "path": "TextStudio.Integration.PlayMaker2/Runtime/Actions/TextStudioWaitActions.cs",
+                "folder": false,
+                "assetSha256": "a6e8b58aac7d84e22390f30b813419af6c5d2746db7bd0c0ced85c221828bfea",
+                "metaSha256": "bc43cc620b8857ef1e7fc1efde467385b82e503427b142285d5ce097f48636bd"
+            },
+            {
+                "guid": "e78fcdd2b23e4f6e9d8ca6b613faf8df",
+                "path": "TextStudio.Integration.PlayMaker2/Runtime/AssemblyInfo.cs",
+                "folder": false,
+                "assetSha256": "8577a11176e68176fb0438ef7e69741db8ab00056f6d42da0c4a5e5df74a68f4",
+                "metaSha256": "4ed6287b4b8c3911ab14c3c6dd2bc09643838bdec9c654e014c6fdfa0a1c9d2a"
+            },
+            {
+                "guid": "0415b3115ac283349bc0c31db274bffd",
+                "path": "TextStudio.Integration.PlayMaker2/Runtime/TextStudio.Integration.PlayMaker2.asmdef",
+                "folder": false,
+                "assetSha256": "ad874fedc7fb0a0ea514595b1b92a82ec2d2c26ac685e24e2068cc393a09c898",
+                "metaSha256": "0cfda3fec397cfa4db73f4fc5f698ebb94dbfad50484926c21e7487a51edcd7c"
+            },
+            {
+                "guid": "674b2b3ac694f264dadd166de6882484",
+                "path": "TextStudio.Integration.PlayMaker2/Runtime/TextStudioPlayMaker2EventRelay.cs",
+                "folder": false,
+                "assetSha256": "2fd666d1c091e3123acc921f7efd5f9ff705ea0028d8ea41cab3d6c5285ac60f",
+                "metaSha256": "856ed528d4fbce5b5efdc1100a71029a8109675f1c0ee23f9e8ed3fbeb7d09bd"
+            },
+            {
+                "guid": "8ead8e28e5b1c5f448e8ba06b3f337ea",
+                "path": "TextStudio.Integration.PlayMaker2/Runtime/Variables",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "5a68539ccd753d9a4a0c722a8ede9b68a5a5e8375c04953d15356c0ce74b14be"
+            },
+            {
+                "guid": "03de8ba3438d7784d91d2617483b3286",
+                "path": "TextStudio.Integration.PlayMaker2/Runtime/Variables/TextStudioTextVariable.cs",
+                "folder": false,
+                "assetSha256": "4157ebf212bfb56341f65990ddf36d7d03410a718c69461eb408a7b05604a552",
+                "metaSha256": "bf009c7d53452e557b88ad8c9bfe85e32a9ebb9ad813aaf7f66be564043a9285"
+            },
+            {
+                "guid": "2833b867b3ed0d14da64172631063a91",
+                "path": "TextStudio.Integration.PlayMaker2/Samples",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "8ce7d75777bc57653c0dc0965972251e628f15446875a3e1f017bb00a11ec91f"
+            },
+            {
+                "guid": "cea4911cf99184dc0be6a6ca8428759a",
+                "path": "TextStudio.Integration.PlayMaker2/Samples/Art",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "d80e0cadb5da1e9aaf5e4446f23f8a84f7066017aee3f2ceaf2b85b7ace4cf54"
+            },
+            {
+                "guid": "621e689540c8b40028d6c8ad7fc95114",
+                "path": "TextStudio.Integration.PlayMaker2/Samples/Art/Forest gate unlit.png",
+                "folder": false,
+                "assetSha256": "d3814697314ed706508706ca934f32e75f36d73c89625ab959f489bb12f9529d",
+                "metaSha256": "b01b2f64bb380db74113118d5c21e20883b981144786156bb455d08147280aba"
+            },
+            {
+                "guid": "3f203d2375ecc4a18ac06a66e02a448f",
+                "path": "TextStudio.Integration.PlayMaker2/Samples/Art/Forest gate.png",
+                "folder": false,
+                "assetSha256": "9d8df4db2d7b3e8e36f21672ec3b96dd834d7d94013f8b56ecc2a8d47fd0d6ff",
+                "metaSha256": "09582020c637eeb3cd6cbb1ace9e59957ee3922507f21a4c6218a12d759cfdb5"
+            },
+            {
+                "guid": "eeeda6c5e3b2e4db7b3ef1c3b1f2e493",
+                "path": "TextStudio.Integration.PlayMaker2/Samples/Art/README.md",
+                "folder": false,
+                "assetSha256": "c3c72abba264342650df5e5f1088c719cce7b4eb1055e5bd1b6860cff8b46cc0",
+                "metaSha256": "b6f8aa18eb31744002f574721d453290e7c113db9944c0d71cb012fcab80d899"
+            },
+            {
+                "guid": "52aaa42a776ec42f19973724c4283a92",
+                "path": "TextStudio.Integration.PlayMaker2/Samples/Demo notes.md",
+                "folder": false,
+                "assetSha256": "d7c9816086350e0b1c46b298ddfcde0bea8586d329a21b4eb2825f98242ea32e",
+                "metaSha256": "7acbdd4cd7ca58e90d20d0dd75fa2a5f95e76aaca0ef638b5eca334b851dd6ad"
+            },
+            {
+                "guid": "4378ee54dcc924f23a78670b1cc6feac",
+                "path": "TextStudio.Integration.PlayMaker2/Samples/PlayMaker Dialogue.unity",
+                "folder": false,
+                "assetSha256": "a40469506690fe842b19969ef4378aa64a445e4b32e53fe56d6f6fd12a879879",
+                "metaSha256": "fb64175e9c269dc90e6555bd0fda1a50c504171642d188f771c716530727f38b"
+            },
+            {
+                "guid": "ef780085b387b8c4e9562ec59b2785a4",
+                "path": "TextStudio.Integration.PlayMaker2/Samples/README.md",
+                "folder": false,
+                "assetSha256": "6603d1b487fa3b66789a55663b1dda35a5f9ab6c2f8d31106056939b290fb1c0",
+                "metaSha256": "81971b8ff71492c756f0db5fead57703ab844ca33204121960e17e01b0c22fd0"
+            },
+            {
+                "guid": "6412436d263864947a02a8231d759dfa",
+                "path": "TextStudio.Integration.PlayMaker2/Samples/Runtime",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "bb55d345c23b4cdb0dadee1f0c5a9f6ce50457011cf900a4b37f4fe6e8e004cb"
+            },
+            {
+                "guid": "f92d9f4fea764874b977370002f531b7",
+                "path": "TextStudio.Integration.PlayMaker2/Samples/Runtime/TextStudio.Integration.PlayMaker2.Samples.asmdef",
+                "folder": false,
+                "assetSha256": "56bec026b052c4a0f964b15e05436771d77d2d69a5dba018aaeb8fcbf7c18de5",
+                "metaSha256": "6c3f0fd1ac9ffe1cb266c4712fe16c2d1c38fab5edaff75c091a4e00fa7735dc"
+            },
+            {
+                "guid": "7173d46553df840008d9571cbe73c850",
+                "path": "TextStudio.Integration.PlayMaker2/Samples/Runtime/TextStudioPlayMaker2CoursePresentation.cs",
+                "folder": false,
+                "assetSha256": "f53b0d8b95cc0214e887e14485d47a796fb8e4b31b8854b09a1b0e8e987d2205",
+                "metaSha256": "ae48d417f44d629f954eb87cadb46bfa2898a91b4ddb6e627779f65a22811715"
+            },
+            {
+                "guid": "7fa601c471754b74cb7b5656b4a22c70",
+                "path": "TextStudio.Integration.PlayMaker2/Samples/Runtime/TextStudioPlayMaker2ResponsiveLayout.cs",
+                "folder": false,
+                "assetSha256": "42067426ce64414ff703106019db06eab5bba47177a1840fc8a2bb44b7e284b6",
+                "metaSha256": "71cea1675527075fe3813cc784b7a735081f8bf99d0e0c84ac62dd0828134a5e"
+            },
+            {
+                "guid": "892068effb870814cbeffe4ece601a1a",
+                "path": "TextStudio.Integration.PlayMaker2/Samples/Runtime/TextStudioPlayMaker2SampleActions.cs",
+                "folder": false,
+                "assetSha256": "c570ec8443144d172da09bf4ad53576ed548acb40294f06280a030d0ff5246e8",
+                "metaSha256": "f8ad0c9b913d41fd195d78932e73c50cda40979d5ee79e810a03a247423d1a70"
+            },
+            {
+                "guid": "bd97bfbed204dc84893a4528a691dccd",
+                "path": "TextStudio.Integration.PlayMaker2/Samples/Runtime/TextStudioPlayMaker2SamplePresenter.cs",
+                "folder": false,
+                "assetSha256": "83bffabefbe3f5c830b8f76ac16df09ed93d1b3fa424610492459934d1160751",
+                "metaSha256": "cf18ccbf368f0a938ac100e167b222a97573979eafa64994331eb67ad940af73"
+            }
+        ]
+    },
+    "archiveSha256": "2ff78b584141c0db08bde33493fd1b55da3bde367ab0a1c8a8505e45f86ca68a"
+}

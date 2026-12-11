@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 2b2f8718ddbf642ca81ac635deed8ff6
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Writing/Stroke comparisons/Authored
+    Signature/Bold pressure reversed 100 percent.asset
+  uploadId: 1079828

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2e3c6084f475d4e40b555639c73d545e
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Recipes/Expressive Motion/Terminal
+    decode/Glyphs - tagged.prefab
+  uploadId: 1079828

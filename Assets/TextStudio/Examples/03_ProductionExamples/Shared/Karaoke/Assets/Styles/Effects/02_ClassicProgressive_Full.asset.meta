@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5417a0babd75afc488d4dd9ea2e7dfb7
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/03_ProductionExamples/Shared/Karaoke/Assets/Styles/Effects/02_ClassicProgressive_Full.asset
+  uploadId: 1079828

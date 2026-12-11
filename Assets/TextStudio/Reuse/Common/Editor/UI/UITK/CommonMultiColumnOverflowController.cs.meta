@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: e22f396f19b043fe91edc8bac34af373
+timeCreated: 1783800000
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Reuse/Common/Editor/UI/UITK/CommonMultiColumnOverflowController.cs
+  uploadId: 1079828

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: bafb59749e7264ee18fbd5d8fa3a5ab8
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Fonts/Writing/Kalam/OFL.txt
+  uploadId: 1079828

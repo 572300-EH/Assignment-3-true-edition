@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 4a83c16d71a54fdfa4bf024baf74b0e4
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/AI/Skills/text-studio-connect-supported-integrations/SKILL.md
+  uploadId: 1079828

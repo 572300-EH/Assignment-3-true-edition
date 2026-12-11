@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 87d9f681e69f28a4fa053c97e92ede65
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Reuse/Common/Runtime/ImpossibleRobert.Common.asmdef
+  uploadId: 1079828

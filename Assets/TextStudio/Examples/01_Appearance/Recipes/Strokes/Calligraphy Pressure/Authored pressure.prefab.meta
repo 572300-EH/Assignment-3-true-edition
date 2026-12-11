@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ed9d077fbe79e4c25bd128b8534b6995
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Recipes/Strokes/Calligraphy
+    Pressure/Authored pressure.prefab
+  uploadId: 1079828

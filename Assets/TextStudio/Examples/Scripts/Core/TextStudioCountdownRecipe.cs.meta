@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: a34f36baeffa2438cb71f9aa06bff589
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/Scripts/Core/TextStudioCountdownRecipe.cs
+  uploadId: 1079828

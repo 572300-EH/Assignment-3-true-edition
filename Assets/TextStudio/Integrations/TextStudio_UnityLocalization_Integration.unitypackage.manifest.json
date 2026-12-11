@@ -1,0 +1,384 @@
+{
+    "manifest": {
+        "schemaVersion": 1,
+        "packageId": "51cb0a5a1f0094fb1b3009d10c2949c5",
+        "ownerPackageName": "com.wetzold.text-studio",
+        "ownerVersion": "1.6.0",
+        "payloadKind": 0,
+        "contentFingerprint": "ee7923978fe10823559728c7e275be9a33e9fe52185356f61e6864ae967a504a",
+        "entries": [
+            {
+                "guid": "51cb0a5a1f0094fb1b3009d10c2949c5",
+                "path": "TextStudio.Integration.UnityLocalization",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "98811ffe560102a2a08d5ed2426ef0b3bf61b9f988c4cda13a3a6ca17f30027e"
+            },
+            {
+                "guid": "2f64bffeb91d5f34382e94090f93b179",
+                "path": "TextStudio.Integration.UnityLocalization/Editor",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "f6e6381092ae625da72c7aa6e81ea9335e601ac2430ff946dfe7a7194e55d437"
+            },
+            {
+                "guid": "6fe31bb199fc7c64daff76a9f58aa261",
+                "path": "TextStudio.Integration.UnityLocalization/Editor/TextStudio.Integration.UnityLocalization.Editor.asmdef",
+                "folder": false,
+                "assetSha256": "974622b43f09a4dbe67838476979bd70d8e5fcb4d8e6a43e147ab354c237028a",
+                "metaSha256": "70afbe4a304c01af4b5b1de1ca5fe0cb9e2e4ca1f31c6bbe12c9ae52104f97de"
+            },
+            {
+                "guid": "8b7dfdb1a7db341bcbedfc350467c05d",
+                "path": "TextStudio.Integration.UnityLocalization/Editor/TextStudioLocalizationFontSaveGuard.cs",
+                "folder": false,
+                "assetSha256": "926e04bcf5d87c119554bf7321f2fa62962579d8f8e3efee42919bb1f13b15fe",
+                "metaSha256": "f75f5accfd6a20d413d00713ece775bf0a2c9781afd79d4a5a32fcdce1f8bc46"
+            },
+            {
+                "guid": "5e48bfdd1148446cb990def6e6ccd264",
+                "path": "TextStudio.Integration.UnityLocalization/Editor/TextStudioLocalizationPreparationCoverage.cs",
+                "folder": false,
+                "assetSha256": "850a2c57de020d926d38a6d2e3178739b6c2a3f2bb057e37b03024d5134109a8",
+                "metaSha256": "ea28f0cf5e2b81fe69e22651620e6125e11979f0abab2c33107253dab9d35ed9"
+            },
+            {
+                "guid": "fa72253d6220a754ba6dc3d009c1e902",
+                "path": "TextStudio.Integration.UnityLocalization/Editor/TextStudioUnityLocalizationProvider.cs",
+                "folder": false,
+                "assetSha256": "d05908845746fd6ec62ace83a469b6c4bfaaaba7df768c964ddd698810e84861",
+                "metaSha256": "ad1c819e9d20eb6b2f070b53aa8f8850ce429fcbfa3615e0fa025f1d8ca68e62"
+            },
+            {
+                "guid": "573afcbdcb1d1e549b3885cb8393848c",
+                "path": "TextStudio.Integration.UnityLocalization/Editor/TmpShaderAssetRegistration.cs",
+                "folder": false,
+                "assetSha256": "daac03127e78ff366e5893984447a6f8f831c93da5a914c0b9b99835192dee44",
+                "metaSha256": "2787b59c1b5f05234dcbe435f4916f6e2b83cffa0664b6067307d2f10a807774"
+            },
+            {
+                "guid": "7b39d1502ebc34768958e4c36766902c",
+                "path": "TextStudio.Integration.UnityLocalization/Runtime",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "8639933d9dbf2907e558202b29136443c90ef8e25013cdea0ba19c2c266f2cd1"
+            },
+            {
+                "guid": "a8ce63f785c744db0aa3f56b81f6af14",
+                "path": "TextStudio.Integration.UnityLocalization/Runtime/TextStudio.Integration.UnityLocalization.asmdef",
+                "folder": false,
+                "assetSha256": "e15843bf3351733958231b73bb2b6c74ce9c4966db9c6b065b1998e0dcfed6f5",
+                "metaSha256": "fc310795d361990ec7be3c12e4b1a5c9765a45c8175a5b9822c8b66d86072c83"
+            },
+            {
+                "guid": "c2dafd5534a0e48a98f38550b8176657",
+                "path": "TextStudio.Integration.UnityLocalization/Runtime/TextStudioLocaleSwitcher.cs",
+                "folder": false,
+                "assetSha256": "90ef0484faa1616808da3fbfc05a4095f9290fd41ab4e52c74ae92954daedff4",
+                "metaSha256": "db0df4835273e808d43f681ea7a900cee77eb6dc8bc3af1bf8a32378bac81dc9"
+            },
+            {
+                "guid": "a3b5649b080e44db89c89013068e0816",
+                "path": "TextStudio.Integration.UnityLocalization/Runtime/TextStudioLocalizeString.cs",
+                "folder": false,
+                "assetSha256": "211973eff384310f003d7fb74a0c4203f351384115a56443b62005fba125ab29",
+                "metaSha256": "90a19677fa1838e6d98e33fb435bf31ec2308a2804879b83da2a021d209d614d"
+            },
+            {
+                "guid": "1ec7e141d3a814cbf823ae442412a57b",
+                "path": "TextStudio.Integration.UnityLocalization/Samples",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "05473bc25a1fb6cce3aa51f18e44eaaad8ec69a5c788cb168903f2a71013c788"
+            },
+            {
+                "guid": "f747a568b620342f0b9d561ee62ec009",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Art",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "576292774d4a9b610c225c563167d368220cde05b8d38cbf7ce130e9cfaa5319"
+            },
+            {
+                "guid": "f23828b4c7b664139aef68d3beebeb7d",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Art/Mountain traversal.png",
+                "folder": false,
+                "assetSha256": "656a942409a221f49021611824e0070fe73d40527f9dda13d6ac420cb4937729",
+                "metaSha256": "970181c85f31ddc7346a7494ef1a275fa5821915a219521b955f8e41148c99c1"
+            },
+            {
+                "guid": "070280bc82f8c4e0bb860a6acf1f96f9",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Art/README.md",
+                "folder": false,
+                "assetSha256": "7c030418810f685a7d4d60de918d576aeaa6d85eb0d7d94dc56923840901b5b7",
+                "metaSha256": "ffc98f0a198ef66ab825b82180fe095ebe46679b0a570351a0541cccb5050a46"
+            },
+            {
+                "guid": "72e1d43251d0d4bb08993f8954919415",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Fonts",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "f91def30a86404dd808681e98c0b32b81f5872ed8ad772c09352515b5c86951e"
+            },
+            {
+                "guid": "01f94c018f56f4d66b3b72bbe34ab898",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Fonts/Copyright.txt",
+                "folder": false,
+                "assetSha256": "28dacc5bcbd0e01af658be0083b618f2227548b4a1640634b714160232af566c",
+                "metaSha256": "719310129abc44a607c4c274d67431cf3adf0ea370ea5ca8121eda3bc2c8101e"
+            },
+            {
+                "guid": "2ad5451d1c189400580a2f0563875b4b",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Fonts/Course Japanese SDF.asset",
+                "folder": false,
+                "assetSha256": "b4a146f9fc14950b8b47c31d4d4bd0dfa8423fe5063349a63feefa38452877b5",
+                "metaSha256": "2eaf636843432920f7779480d8b11f19c8fe664949114319bb4584cd4c93993f"
+            },
+            {
+                "guid": "404250e24a99346e282281c5cbd66200",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Fonts/NotoSansJP-Regular.otf",
+                "folder": false,
+                "assetSha256": "dff723ba59d57d136764a04b9b2d03205544f7cd785a711442d6d2d085ac5073",
+                "metaSha256": "7694f72f5b5e95843cf617af2ea7f48b32441b2501b72f13d03272d2385dd9f9"
+            },
+            {
+                "guid": "ef030e85bdd5e461aaf55a635aea4cea",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Fonts/OFL.txt",
+                "folder": false,
+                "assetSha256": "88f117575237307bdd86a17ef15e21790fc9a662fe4dfb103ca1ca077f0d9982",
+                "metaSha256": "10fe36edbc98a64fb52b2bdeb9a96954537a34e8abf29ed50850438b966265f0"
+            },
+            {
+                "guid": "1c73591aae8c84171a10eb73482b90d8",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Fonts/provenance.json",
+                "folder": false,
+                "assetSha256": "bbfa1cafd40010f5df71a6dbf88e0dcc562531a4d892aabc2633250ead841f07",
+                "metaSha256": "37a5cb261e22170da3bee56df21c4552da245900f4227099c7461bff81360ab8"
+            },
+            {
+                "guid": "fda873483842449a7863382a730a05e5",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Generated",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "8033bbd34937ff8303ae89605b1225971479330b0bb25f6137f287ae7f64705e"
+            },
+            {
+                "guid": "1f37bed3476f24ded917400c00569b02",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Generated/Locales",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "dda9f047bddd0a0ee1693d11d800fbe94d73f574b0a5ab8b2b3adf93b31f6e6b"
+            },
+            {
+                "guid": "39dd06086e4ea5444bff292ce3b8cc98",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Generated/Locales/TextStudioDemo_ar.asset",
+                "folder": false,
+                "assetSha256": "e54710454cb95d88da20cc71086dbf4c5b76aecdff51f33897c80fa3ff68e16f",
+                "metaSha256": "ea14615867216d67053930715e7a8ae38825a6a6c39750817dfe6b76649fbe74"
+            },
+            {
+                "guid": "68e6666b656c148678696da4f1e7129b",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Generated/Locales/TextStudioDemo_de.asset",
+                "folder": false,
+                "assetSha256": "50d8a2a900adf0d7608b95be6707eaa9bca8b00e405fed1400cdca3fba3489d6",
+                "metaSha256": "7f4e1e740696dd5555cfe8f45119bde15a3e501cff16fdb13c00527c43b60d86"
+            },
+            {
+                "guid": "4fe5142cb9ff7489780c5a49cda1c069",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Generated/Locales/TextStudioDemo_en.asset",
+                "folder": false,
+                "assetSha256": "cef99df0453bc26d66f4017ed0d4b4841ff6c3e93a952313de12bd1bb6378e24",
+                "metaSha256": "fb85d0066249369eafc2a8fa7e29ba5b573904981ba49c0c9f1cc40a4af79004"
+            },
+            {
+                "guid": "6b6e0992f8fb84253ad813a713af44dc",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Generated/Locales/TextStudioDemo_es.asset",
+                "folder": false,
+                "assetSha256": "d738611b42cd60d525d619c897c7e1c153e19c3ff6fc124cefbb9a76e4a60c9f",
+                "metaSha256": "c4ebc30bda9712bb4fecdf0ed1d4fa908fbe0593a4f11ca3ebbca8c05ef1370f"
+            },
+            {
+                "guid": "1d1bd4f2c155af744bf8b83ca578a9a2",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Generated/Locales/TextStudioDemo_ja.asset",
+                "folder": false,
+                "assetSha256": "b0bf022ca0511b23847325b794ca758a90134aa65ab2defc34c3e5d1e7dfd052",
+                "metaSha256": "fb9305ba7120e6b2b93e1e238d86b0789701ed490983d98d885897d2eedce24d"
+            },
+            {
+                "guid": "61f0dd5ce2090438b8c44d97587b63e4",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Generated/LocalizationSettings.asset",
+                "folder": false,
+                "assetSha256": "513c56061528bfcb2fb814e41b98007b6ab6d5dee6d11239c22289137af3ed0d",
+                "metaSha256": "03e1facf7468309cc67190024aa6edd6d91d8e2493fddbba401c8cccb9c799fa"
+            },
+            {
+                "guid": "d670d4192330c4563a5909c66498c250",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Generated/Tables",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "5242c9ddef9ce6ea095a6bafd1926714b41d5f234c18f63a29615688eb307443"
+            },
+            {
+                "guid": "94b916a4aa02949459030280e0765ce0",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Generated/Tables/TextStudioDemoDialogue Shared Data.asset",
+                "folder": false,
+                "assetSha256": "c262759234122a3e9d3de00c7bf853142c4b8c8d54b3d9331b9dced8468d8938",
+                "metaSha256": "0cab5dc05a2c7b166897d3eed38c011a8ad8ca3a4a253fe3635b10d9d25e0ff2"
+            },
+            {
+                "guid": "9fcca16147c4540d89134f78aa6eedfb",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Generated/Tables/TextStudioDemoDialogue.asset",
+                "folder": false,
+                "assetSha256": "5819b0a2a57f6a4f2d6a469a3ede070b1b29fd73cd32fc74559d2ecc3934e18e",
+                "metaSha256": "fb9c36cec913a66d95bfa9a87b970eb3c8a9def2dca57b87a2e60c8a9c9e195f"
+            },
+            {
+                "guid": "8597125f81631764a94c0d3c86f0f917",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Generated/Tables/TextStudioDemoDialogue_ar.asset",
+                "folder": false,
+                "assetSha256": "9be694e4056156d9a920540906f4e2ee0770d363109d69b2fdd7d4212db09ea6",
+                "metaSha256": "ebc3bccf44f87979dfa0a3b79a51f0f8517fc9f7cc57481ebc90b2becc8bb3cf"
+            },
+            {
+                "guid": "2fba0d893432941b7a70b244395e9c71",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Generated/Tables/TextStudioDemoDialogue_de.asset",
+                "folder": false,
+                "assetSha256": "2ef218242d2228484be1d104b66cf9aeea43f8861b02ff9f49a60aca636adc30",
+                "metaSha256": "5b3d234665d37b85983c7abaec578d3096a30f12a127f3e85c0d2b1f7c0b6353"
+            },
+            {
+                "guid": "45a981b985159431382ddca03932a251",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Generated/Tables/TextStudioDemoDialogue_en.asset",
+                "folder": false,
+                "assetSha256": "0b2e4e571229576c241f9b2c9adaba1a3f2d14d93e9bb988c3a18e0df8c54da2",
+                "metaSha256": "4ca7b1a9a23fb980dd8da673a5988323748c9373dda1ced649e6d0808bc9fcde"
+            },
+            {
+                "guid": "1af35329325994bf2b92952ee33d6ec2",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Generated/Tables/TextStudioDemoDialogue_es.asset",
+                "folder": false,
+                "assetSha256": "3d15b0b041d052005620dd21e2dee324636bf173a664ab3e7773d63c02bb53e9",
+                "metaSha256": "122708956b232f7a06223686b4e92de6513f54b9aba59858b194d43756594666"
+            },
+            {
+                "guid": "840e3af1ef3e44544bb79e7e1bd711be",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Generated/Tables/TextStudioDemoDialogue_ja.asset",
+                "folder": false,
+                "assetSha256": "864deb0b5beb04273de7187a636109d657fcb3269a18a789548babe5043c70bb",
+                "metaSha256": "205329fa2b5cccd3216375fe270f58108e5fa2a4f0ca114badfda0382f98e208"
+            },
+            {
+                "guid": "1784f1e9df04f4b898ed2a5212ede1c6",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Localized Captions.unity",
+                "folder": false,
+                "assetSha256": "ec4201ae29adb4082a8a7253ba89614909555ded0fcca129516996dfb2c1ef9a",
+                "metaSha256": "3ccebfffc68aa14c58040e72810209ca8f447856bcc4d4adaa2b27a1522ab176"
+            },
+            {
+                "guid": "d4ad4b4ce82f451c94d228de1a0f4db4",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/README.md",
+                "folder": false,
+                "assetSha256": "5f3bd3adb661577d29bccca0f758a657f6fd123e76be9a7d0f52b4ec4fe8c54d",
+                "metaSha256": "1bbf1dfbf84a2f602ca49afecbf3d6a46db2bbe01f080e474c43d816affaf75d"
+            },
+            {
+                "guid": "aed887054b8fe421ea01d3eaeabdd5a4",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Scripts",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "9e7192e532b7925c48fe2de9488806f245644d64fc49c37fc8e47a9e2911ddef"
+            },
+            {
+                "guid": "4320bdd7149714324b279f8b3f5037b7",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Scripts/TextStudio.Samples.UnityLocalization.asmdef",
+                "folder": false,
+                "assetSha256": "ba331b26d2c5ba08317a2253e2d24f4a575d150547f557e4599250d9275edfcf",
+                "metaSha256": "1eedaf481fd3e46ff6de61ac0e7225a9234ea751d8b3e77929fd4d83baa17bcf"
+            },
+            {
+                "guid": "fbb71686e55fb4d86951da463d12064d",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Scripts/TextStudioLocalizationCourseControls.cs",
+                "folder": false,
+                "assetSha256": "53024da3997110698b5a7f749c89929ddaf80bb6448c6f1b40d0b304221f7fa4",
+                "metaSha256": "cf3fce36a9073bf5487261c6c5332d583eede6ab404fa63cb339342796f1608c"
+            },
+            {
+                "guid": "b9ac3dfd69a02420885e3d293954308f",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Scripts/TextStudioLocalizationDemoStatus.cs",
+                "folder": false,
+                "assetSha256": "954c47e545ce7df096c8a32630edcac88ca8da76db3f251e301cf05af72a13af",
+                "metaSha256": "e544c8532960285d621e7ab0123f9317eeef0cdf074c9cf3dc38ea1a6a9f357a"
+            },
+            {
+                "guid": "e9aee2ba7e4844374b66ab7ec9dd78a5",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Scripts/TextStudioLocalizedLabelRecipe.cs",
+                "folder": false,
+                "assetSha256": "95833880f4a638178e0d10bd519cf72719d3fdfa7bf6305c3b867c3e239f15b5",
+                "metaSha256": "586731460c66ae8c68fe82f23255b8d932343f34bef6d3190d38f130b5d2c8dc"
+            },
+            {
+                "guid": "1d90bf87e4e974ec5bfaa62218ff0098",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Tables",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "e0e624b0f4d3c27ece299b946efd8704ba550f7e329ee79b94c6f284256d3460"
+            },
+            {
+                "guid": "78e0b08101cc54ab884acdfd46e827a3",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Tables/TextStudioCourseCaptions Shared Data.asset",
+                "folder": false,
+                "assetSha256": "9c6b3e2e67b222cdcd595b328dae75c96a5e8326fd2e4b723aecb43bb092aef0",
+                "metaSha256": "604941573a439ab9151114fdc0d686ddf3b07e5e1297d0201304674b039b89b1"
+            },
+            {
+                "guid": "360fe65ce0d6c46eab3dcf7eea8ba72e",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Tables/TextStudioCourseCaptions.asset",
+                "folder": false,
+                "assetSha256": "ff581e008cc6d90d7eae9e936b82826ed45c7b3d8ff73ebb671b6de10a791d5d",
+                "metaSha256": "1d69bdaa20744c18b6e73ab96623f2cee6877dd8049d7b109ca4fe6ae3c68716"
+            },
+            {
+                "guid": "3057031f59ed946d5918745ec3e955bf",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Tables/TextStudioCourseCaptions_de.asset",
+                "folder": false,
+                "assetSha256": "20ef66e42de1d4b0b0456b231852d4a37c266a1f33b6d3cbd4d381a7a12a4be1",
+                "metaSha256": "d9415cbfa72d4204ce9e89923f7518128c922acc260accdaf150c33d5d9d269a"
+            },
+            {
+                "guid": "d3faf0a27d9704fc7b8dcc64372a971f",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Tables/TextStudioCourseCaptions_en.asset",
+                "folder": false,
+                "assetSha256": "f1e0cca992e0f9c601297cd259db2d876040830c8e243089e1b3ead9616cc7bf",
+                "metaSha256": "f093356ab8d050b01895ff3220a1dddcb449880a1f65dc40fdcf688873ffbc8d"
+            },
+            {
+                "guid": "ae1196078448d4ebf99bb08d7f3fc13d",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/Tables/TextStudioCourseCaptions_ja.asset",
+                "folder": false,
+                "assetSha256": "e7e01df005029309ef4ebc380521b4749275ff963592ced20d5536ec444783c7",
+                "metaSha256": "fc3fd71b968ff8824ad595d379c578e9f02276660b038e4f74f1745695759abe"
+            },
+            {
+                "guid": "e7de35de27a204d428ff4221b32cfa1b",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/UI",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "5487612cbed02b1061b9f05e710e78e4af3dbbf5a05d086c9045e5494498196a"
+            },
+            {
+                "guid": "5d4c8a4124ef34631b3f81918a6fdbe2",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/UI/LocalizedCaption.uxml",
+                "folder": false,
+                "assetSha256": "696cedec11eb37a6f9ac041157faf5af37ebc78f076585fd5fd2530f8a05c268",
+                "metaSha256": "1c642f039c2a4451071b87fe3c4a4d86c6e7095973b569e7863a9ccaa0590af0"
+            },
+            {
+                "guid": "23b69efe997434d1696a083d29574a9e",
+                "path": "TextStudio.Integration.UnityLocalization/Samples/UI/LocalizedCaptionPanel.asset",
+                "folder": false,
+                "assetSha256": "9527cee72da49eed06eaddd892cbfcbb4c85b35971a857f6b78335be0a28c91e",
+                "metaSha256": "3b048eca7280f60c23580cf6fb87bc35a66adf04b97972c014f094bf8bdd8fb6"
+            }
+        ]
+    },
+    "archiveSha256": "4d19e4643c2d19170df9c85cf1f6a90eae64d803fb62adc1f6d6fe8935ab2db1"
+}

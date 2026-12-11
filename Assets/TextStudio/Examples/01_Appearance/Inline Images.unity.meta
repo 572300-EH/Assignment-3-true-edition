@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 1b6b5fd3a690641e8a27c4976d0787d3
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Inline Images.unity
+  uploadId: 1079828

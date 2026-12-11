@@ -1,0 +1,370 @@
+{
+    "manifest": {
+        "schemaVersion": 1,
+        "packageId": "c1c2814b41a734c2ca1c0f8ac4e6891e",
+        "ownerPackageName": "com.wetzold.text-studio",
+        "ownerVersion": "1.6.0",
+        "payloadKind": 0,
+        "contentFingerprint": "9dcddf2cad07b2c41152dc92d69252269bda2ef248a6d8f884a9040bc76247c2",
+        "entries": [
+            {
+                "guid": "c1c2814b41a734c2ca1c0f8ac4e6891e",
+                "path": "TextStudio.Integration.UniText",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "4baac934560cadfd9090ceb9ddfee51c404898f41bfa14b892a82712aae91be4"
+            },
+            {
+                "guid": "09a25f56a355ffa429b1479d436db063",
+                "path": "TextStudio.Integration.UniText/Editor",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "05d817e8e910b99f64feec42d943167ff111738b59b228e1f82ba89f6e769c16"
+            },
+            {
+                "guid": "7b05579e8293f45bcbdfc13dd619834a",
+                "path": "TextStudio.Integration.UniText/Editor/AssemblyInfo.cs",
+                "folder": false,
+                "assetSha256": "e7b4ab5209587c91f1780fc84f394faf755f98ae070de458fae1f8bd7baf7258",
+                "metaSha256": "87e989a4d6371c5c822045ec9ca2a8a2244f7816c9f4b0c36de4028b98764714"
+            },
+            {
+                "guid": "b5f8992460f14d9c91b236a576938093",
+                "path": "TextStudio.Integration.UniText/Editor/Folio",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "168d3f6c2d5277d38ccd02de9d171794202237927acbadb75462277855a379f2"
+            },
+            {
+                "guid": "48bd9ac4a2fca2f48ad2b213a9084d27",
+                "path": "TextStudio.Integration.UniText/Editor/Folio/AssemblyInfo.cs",
+                "folder": false,
+                "assetSha256": "6a5c25f70bfb1c13b80554714f9554ede3287e97c1ba0d22ed6734d43864d895",
+                "metaSha256": "71cadd9824b6491f83d01054407a85d5c3aa44e40bfde4332725e1908a60a062"
+            },
+            {
+                "guid": "6e41a54c351c4d32bc9dc28df0e7cbdf",
+                "path": "TextStudio.Integration.UniText/Editor/Folio/TextStudio.Integration.UniText.Folio.Editor.asmdef",
+                "folder": false,
+                "assetSha256": "32df6ac717e5019ae48ac505b9359a46c2b355aa7352ddf6672c43357ea88fa3",
+                "metaSha256": "e4ac74c6c4d24c1ab128ff4e4b852fdbc85b9f0e3f8b96997838f1de7f79c06b"
+            },
+            {
+                "guid": "d28fa74f927d409fb9124912ef6d601b",
+                "path": "TextStudio.Integration.UniText/Editor/Folio/TextStudioUniTextCanvasEditor.cs",
+                "folder": false,
+                "assetSha256": "d122450a0048dafe22adaf68340161814e7557a199c0593b67ecc704bafebbf1",
+                "metaSha256": "d7946fe1a9be61387d53790c511665c8f15f7847dc7f2547cd617b9f24493506"
+            },
+            {
+                "guid": "603af87663c74d86afa02b4aecb5e6fa",
+                "path": "TextStudio.Integration.UniText/Editor/Folio/TextStudioUniTextOwnershipConversion.cs",
+                "folder": false,
+                "assetSha256": "1746d1bd4a57cedae5595f0deb964001b8bbaec85a626db3ca934d94521dcea1",
+                "metaSha256": "b50c2f15ed88828c53a4279d95d9f9407238204bd5e5bfa77b59a1b01a51fff0"
+            },
+            {
+                "guid": "7e2a88ba6e374bc0881d2179a844a657",
+                "path": "TextStudio.Integration.UniText/Editor/Folio/TextStudioUniTextWorldEditor.cs",
+                "folder": false,
+                "assetSha256": "2a71c80b2ac9741d74e53718b879ce3cb3017c107aac388d8ed4bee24a3a5881",
+                "metaSha256": "cfa3d43a1897ff42dcf87fd751c083ec8d391069a599c12846189214e5d474af"
+            },
+            {
+                "guid": "061548cb70a24e05a136ef47a3e75822",
+                "path": "TextStudio.Integration.UniText/Editor/Folio/UniTextFolioEditorRegistration.cs",
+                "folder": false,
+                "assetSha256": "81754e56d7ef7d8534a94d01b0b0a4dae1c8762afdcffa1803dd48bdb78aee4b",
+                "metaSha256": "b84479078b71c9dab3b7da176455c61bcb33bea748f24842100035379c0e5da3"
+            },
+            {
+                "guid": "3b87a410df8a4622a9364787c74ded74",
+                "path": "TextStudio.Integration.UniText/Editor/Free",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "321efa6620a4d595698e98e1c4f4e826e5c1ab4380bab20f47cd8ec0e1b73c6b"
+            },
+            {
+                "guid": "3701346e9ce14c3eab33524d637cbe2e",
+                "path": "TextStudio.Integration.UniText/Editor/Free/TextStudio.Integration.UniText.Free.Editor.asmdef",
+                "folder": false,
+                "assetSha256": "37772966816e2a31d84cdcff2dbcd0bc1d32b862844bb818992aba4978db04f0",
+                "metaSha256": "80d41359e9ae9dfe867ed28bc2cfc24abaf268f83aad2f0fc959bd1e51842448"
+            },
+            {
+                "guid": "7f6061977c824b9fbbe94878f755613a",
+                "path": "TextStudio.Integration.UniText/Editor/Free/UniTextFreeEditorRegistration.cs",
+                "folder": false,
+                "assetSha256": "fa90ff43877312a4a2d41d71141b939f6f7fbed8ee76e2daa0654653231f5da1",
+                "metaSha256": "445855a7c2840f5dcf074a4908925426ab343def5c6571fe5547decd8fbacc87"
+            },
+            {
+                "guid": "2201b777ad4eef44192ebb8d6b04d230",
+                "path": "TextStudio.Integration.UniText/Editor/TextStudio.Integration.UniText.Editor.asmdef",
+                "folder": false,
+                "assetSha256": "772745accef520b94a03982d9b5610fcede154423cfaff7a7eb30fc04d4b9738",
+                "metaSha256": "4b055631d611be09615c8ebf555775f28cdd394c36b32716e8911bc78e86f213"
+            },
+            {
+                "guid": "d5096890622544cc96c66f21a48a170a",
+                "path": "TextStudio.Integration.UniText/Editor/TextStudioUniTextEditorDiagnostics.cs",
+                "folder": false,
+                "assetSha256": "01b5dcf4d2bf877b0b03ebfec758aa943c6f7b2731d405b00d401c41da910fe4",
+                "metaSha256": "0591ffbd6c6574ada27f7c3a06deb027cb5adade5aa988943ffe59dc44b95a89"
+            },
+            {
+                "guid": "b9ed2d1a4696d5648804e0599f790298",
+                "path": "TextStudio.Integration.UniText/Editor/TextStudioUniTextIntegrationProvider.cs",
+                "folder": false,
+                "assetSha256": "47f2b99ef3ebc49f616d11711110a008308c0ce745edd20cef91a3a25be0094b",
+                "metaSha256": "91fa58f5148df9fb3ac4ad1de0b84565aa9f153436c40b4976b689d638fa879e"
+            },
+            {
+                "guid": "89004d7bc1834b92959f231446220ad7",
+                "path": "TextStudio.Integration.UniText/Editor/TextStudioUniTextSampleProviders.cs",
+                "folder": false,
+                "assetSha256": "d2875376a6234cc0b028a183a2daef5c37092f24a49e26d3eb9d61fcbd9557c7",
+                "metaSha256": "90f13e3d3229add26aeea08f750b6491db9698d8faf882e3973d6c740de8be95"
+            },
+            {
+                "guid": "c13807be9c7294860baccc3b6a1bf419",
+                "path": "TextStudio.Integration.UniText/README.md",
+                "folder": false,
+                "assetSha256": "42e568af0e26f2c7a2aeacafaa56edf40d1ad055ed75ddbe21dccfd26100d0cc",
+                "metaSha256": "5d8315bd98269da0775a9c1e459e1e2dd06b05af125a2b8e69e5116b25d1e61b"
+            },
+            {
+                "guid": "1eba3de13f39a407eada0040d2aa5597",
+                "path": "TextStudio.Integration.UniText/Runtime",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "b7abc84c28fa9ac8c1c49b6b92fcb92016753df8262210e63ad1e0e2a8e25d76"
+            },
+            {
+                "guid": "bd35da298d3b4462ab6590c18a6775cc",
+                "path": "TextStudio.Integration.UniText/Runtime/AssemblyInfo.cs",
+                "folder": false,
+                "assetSha256": "404b4ff755473c4407551fad517c1bf035d557c3ee04f70c791712b6fe891041",
+                "metaSha256": "2f2c279253da35f97ebb8a9208b05978bb6e7b25e4bb0de4b427552e9143f658"
+            },
+            {
+                "guid": "f3ccbbb2b28e4dd7b65581b891416479",
+                "path": "TextStudio.Integration.UniText/Runtime/Folio",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "a68485e3fb5085ab659c8f3d67d4af94d67eada0b73ad0ef8a4653793ce54253"
+            },
+            {
+                "guid": "ef6ac3316f33438f82adac715f5c216d",
+                "path": "TextStudio.Integration.UniText/Runtime/Folio/AssemblyInfo.cs",
+                "folder": false,
+                "assetSha256": "3ad4587097073c7618c1f3dea6f5311479dba12e1a91515c06b467ec857aacea",
+                "metaSha256": "115203342f9d2df83c758a4d32a0ebbfae0a41c1ed8e4d2fbff56d9351ce9bff"
+            },
+            {
+                "guid": "399abac0c34241c7985cf6e4d355650c",
+                "path": "TextStudio.Integration.UniText/Runtime/Folio/Resources",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "9719a79a241f7ea325ee6c99df79d1e03f512cb92a5d4f0f055b2ee2c65865cf"
+            },
+            {
+                "guid": "110a967a033f4847b7e1dd05ee4b8c4c",
+                "path": "TextStudio.Integration.UniText/Runtime/Folio/Resources/TextStudioUniTextGlyphUnionCopy.shader",
+                "folder": false,
+                "assetSha256": "7129e0cec299874614035d35a0c9b3bcf86145ad84c649e4d301ba7d1d1c2620",
+                "metaSha256": "051624e2f29435d1c68c119924c2107b24d8ef6e99cdb3ed0484da19c1112177"
+            },
+            {
+                "guid": "5e84006ce5094b609373aa51c64b1b9e",
+                "path": "TextStudio.Integration.UniText/Runtime/Folio/TextStudio.Integration.UniText.Folio.asmdef",
+                "folder": false,
+                "assetSha256": "148b9b16d3b58c8b97a3f0a66975b1ae234cbd0dcba3471dc725ffdd78c4de6f",
+                "metaSha256": "b59f9eb469f3574545bf891c1e0c2071efa157534e34262784d7aff1c9de3eb0"
+            },
+            {
+                "guid": "6e1e3deee96e44ee8d8c36c1c81172c9",
+                "path": "TextStudio.Integration.UniText/Runtime/Folio/TextStudioUniTextCanvas.cs",
+                "folder": false,
+                "assetSha256": "ef6baa70b2d32bcf07fa335292b8b51f590648af599536d97a28f8ce23f16839",
+                "metaSha256": "c8768c2e1522f1398e8a8891c7a9823429841ea997718e8370ce48a7c785eb9d"
+            },
+            {
+                "guid": "4533878081884fbda1b3a45e5dcceae7",
+                "path": "TextStudio.Integration.UniText/Runtime/Folio/TextStudioUniTextFolioGlyphUnionCapture.cs",
+                "folder": false,
+                "assetSha256": "804625bb4cc310c13a66967e3608ce9a4dc97b0f49417c038929ec97263ef5f2",
+                "metaSha256": "21a18fb220db00ead03ceb7a84a5bc30ef0b5a7a6808a11dcbe4c4398a12fb74"
+            },
+            {
+                "guid": "0fda783ae6dd426c9957c8890174a615",
+                "path": "TextStudio.Integration.UniText/Runtime/Folio/TextStudioUniTextFolioReactionCapture.cs",
+                "folder": false,
+                "assetSha256": "07b3c3baf5f1967e247f191fee71c72ae1213521e554c694dab056dfae44ad40",
+                "metaSha256": "f7626b706430536dbad930a097fdbaa53961f2069af218635aad8ffcfd875d26"
+            },
+            {
+                "guid": "b2bff8441a12417ca3418e7544dca4b1",
+                "path": "TextStudio.Integration.UniText/Runtime/Folio/TextStudioUniTextFolioWorldReactionCapture.cs",
+                "folder": false,
+                "assetSha256": "601d8ca885355026cf0ec6158a71a22b6d0e1ffec3586ce45e21bdc98e06fcd8",
+                "metaSha256": "bc8070e910330a5ea67aaa966eece08656d5ed60b6b79bf2e422c261737480fa"
+            },
+            {
+                "guid": "e303037e58a4541d4b3006385e3fe1a8",
+                "path": "TextStudio.Integration.UniText/Runtime/Folio/TextStudioUniTextMathProfile.cs",
+                "folder": false,
+                "assetSha256": "d2ce8a7c1abb4612b7f02b36054cd9f56514027bdd93f6fd329f125010e358bd",
+                "metaSha256": "7bce20b2957c42d9b2b7c56656e605aa0dfbf480aec383e54d7625cd5b3f95d7"
+            },
+            {
+                "guid": "e6c8a5009f4b47c6b438b1f762d7e462",
+                "path": "TextStudio.Integration.UniText/Runtime/Folio/TextStudioUniTextWorld.cs",
+                "folder": false,
+                "assetSha256": "a00e7260615c0581653964fa4642440044793d439ba45f35340dfd9460d74b95",
+                "metaSha256": "8e51809e7359531c77c410671cdfcac786f281fb0fd8dd5b3eac15c9799fb773"
+            },
+            {
+                "guid": "9bcbac34c8b22bd45ba472371b62b9a9",
+                "path": "TextStudio.Integration.UniText/Runtime/Folio/UniTextFolioAdapter.BalancedHeadings.cs",
+                "folder": false,
+                "assetSha256": "ee88e073dcc2d0968139139a1e2150ea2b5bdc0367ab712f24d96c99c6d5a195",
+                "metaSha256": "17b241a09a2eca9c53e8182f8a94515f6f637834a19252dbed79fbd0c5084075"
+            },
+            {
+                "guid": "30b7fb370b6b4eb792953a9be8809a67",
+                "path": "TextStudio.Integration.UniText/Runtime/Folio/UniTextFolioAdapter.cs",
+                "folder": false,
+                "assetSha256": "e266eaa3e12e387d52330358a13e3bd4a9313b52a37d3a9b8b4ca48dcd1d803c",
+                "metaSha256": "041de243224366e31ac144318da7a3398706f0cd3b13c9590123732d8285e600"
+            },
+            {
+                "guid": "4016171f9ef104bd6b7e6baa9c15b8a9",
+                "path": "TextStudio.Integration.UniText/Runtime/Folio/UniTextFolioFontSources.cs",
+                "folder": false,
+                "assetSha256": "f993f02d444b5c5b8a139bf8fe001e3cf1df6a811299bb523b195094fe292619",
+                "metaSha256": "7d2cd1b2a45409ed8d88727d1f7a02f9d403b1d0d196d20568dc002635ef9d4d"
+            },
+            {
+                "guid": "1ff952e3bf607489ebe1a29eaf70da0e",
+                "path": "TextStudio.Integration.UniText/Runtime/Folio/UniTextMathCaptureContext.cs",
+                "folder": false,
+                "assetSha256": "3bdff0453f5205bce47c7e58dba2fba2d3600af2dced844d841594cfd86f1c14",
+                "metaSha256": "f972b7f88b352f42b4eb9513fe8ce29b9c61700817339656859d18b67a19fc61"
+            },
+            {
+                "guid": "669331cb94f042579a2998e0c7ea3481",
+                "path": "TextStudio.Integration.UniText/Runtime/Folio/UniTextSuppressedWorldViewport.cs",
+                "folder": false,
+                "assetSha256": "f287ca23e610e0852d78199f151e4bc34344aae7082e5b24caaa8203e9a8337b",
+                "metaSha256": "325fdb783f13a170cf3e17a7d6fbc95d28753ba8c6bf76957caa0495c8db665e"
+            },
+            {
+                "guid": "80d3239aad464f428fa1391234d54138",
+                "path": "TextStudio.Integration.UniText/Runtime/Free",
+                "folder": true,
+                "assetSha256": "",
+                "metaSha256": "2432efb98e3fa41302a7f6cb5b76553b2d898be9462abeb076846f19dccdb897"
+            },
+            {
+                "guid": "284f5dcf1bea443597281146a54932c4",
+                "path": "TextStudio.Integration.UniText/Runtime/Free/AssemblyInfo.cs",
+                "folder": false,
+                "assetSha256": "5aaf7626809f5bead22ab39fc433fccf35b6f924ce61c31969bfc6069bb6ee2a",
+                "metaSha256": "f038747ddb783bc8ec8285570eeb0684345ac508934dddec7c23a2f16e67083a"
+            },
+            {
+                "guid": "3c0bfd41a8734ef0b975b3be2d57b829",
+                "path": "TextStudio.Integration.UniText/Runtime/Free/TextStudio.Integration.UniText.Free.asmdef",
+                "folder": false,
+                "assetSha256": "4269fbccad34b19f33d3ce6b9df9be0493adcd4f782d8bdacf7c871e1dcc2f4c",
+                "metaSha256": "aa2ae7e037820667ab6f9cde57529bed7a5f2a4af0f3c1448fc5968e3ce58d19"
+            },
+            {
+                "guid": "56f7d49bc9a5443b9a4d624675090aea",
+                "path": "TextStudio.Integration.UniText/Runtime/Free/TextStudioUniTextFreeReactionCapture.cs",
+                "folder": false,
+                "assetSha256": "df835a99f77d09eaa9de41999dde3a61f51c1c63d829600dfdb02f7c9ca7fc48",
+                "metaSha256": "7fef04d13505466d5cff6002c6658ffec9cbe13f2d2c68e18cd0c3c9a7bda3f2"
+            },
+            {
+                "guid": "8b54c58338e34cd1972c6a519fd1dd73",
+                "path": "TextStudio.Integration.UniText/Runtime/Free/UniTextFreeAdapter.cs",
+                "folder": false,
+                "assetSha256": "1e9579c987ca83b187cb724827060828117506639f9d8749c3c3702c2e942c09",
+                "metaSha256": "538b7d0c11370ed92fbf3b2df182216bdb0867f81c7ed50557b7748a811ce01e"
+            },
+            {
+                "guid": "6277d1b4258504d9190569de81f5f657",
+                "path": "TextStudio.Integration.UniText/Runtime/TextStudio.Integration.UniText.asmdef",
+                "folder": false,
+                "assetSha256": "c4b967a433617c5bf7e9a1f6a9e4600e6badbdd1ac0cde8c633b762fc9588789",
+                "metaSha256": "3879e463e14607dddc1e7d6795ecc025e77feb9d39c844a2f96cf8fbf89e5710"
+            },
+            {
+                "guid": "1e71d1ed6eeff42759ab9afd4b7cb67c",
+                "path": "TextStudio.Integration.UniText/Runtime/TextStudioUniTextBackend.Math.cs",
+                "folder": false,
+                "assetSha256": "f143fdf8b6dcd1a711198c517110fd8948dcbea7e28efa36f77e49df5e471adc",
+                "metaSha256": "1b6c147dcf828304e9a5d333b0e4cf2abf448e6531a37693aaaa8dca6a7d803b"
+            },
+            {
+                "guid": "21e4146704ae400897b10a7b560ae15a",
+                "path": "TextStudio.Integration.UniText/Runtime/TextStudioUniTextBackend.Occurrences.cs",
+                "folder": false,
+                "assetSha256": "d3acd357f53b239fb3b2d21813e69bb7f4c70a074bbf5045b12796c9d9d46ea8",
+                "metaSha256": "28810aede07b9e06a00194e84fb5928bfddba329439b24311d02f1fa1b8a8404"
+            },
+            {
+                "guid": "fdb76f18e23da4f2daacda40d4022465",
+                "path": "TextStudio.Integration.UniText/Runtime/TextStudioUniTextBackend.Publication.cs",
+                "folder": false,
+                "assetSha256": "732614fe9de33171abfff3bef8baf23bfc0af9431783c2f84b6d8d6315a1f37e",
+                "metaSha256": "961bdbfe6b762725678f8b3fcb22ef20351df4e7579031802d3966ae2e07a6cc"
+            },
+            {
+                "guid": "b30a83bc080ad42c2af2ce96e40ad7de",
+                "path": "TextStudio.Integration.UniText/Runtime/TextStudioUniTextBackend.cs",
+                "folder": false,
+                "assetSha256": "6f1aac6f75727c27ca5f100ab3685e1516f32cf2820d4ce7073e862f50b50edf",
+                "metaSha256": "2ef8e33802705fbda691500a813c1e4270c1b3b004200f01e4f7b4457cbe18e0"
+            },
+            {
+                "guid": "7b83ff8987c2f44b7add214ad98baf90",
+                "path": "TextStudio.Integration.UniText/Runtime/TextStudioUniTextCaptureBridge.cs",
+                "folder": false,
+                "assetSha256": "ad34dc8f2a36029ea06b3e4d6b0048d72f9a51f7c3e4bc21ac9b09a1f99b2367",
+                "metaSha256": "bd75662b7edfabc10f4b2ce94390cea4117f631d6811fbbcb0911d6203f17384"
+            },
+            {
+                "guid": "5a1d5f31fc534cb2951db9ef97896966",
+                "path": "TextStudio.Integration.UniText/Runtime/UniTextAdapterContracts.cs",
+                "folder": false,
+                "assetSha256": "75b11a4263fb2691354e438b9cb72d5d5e6e8909e1bfd96755b5049497b600fa",
+                "metaSha256": "07bdc0525c5a8e47a463d1693ec062ad63701e0be035892aaa591b564e9644a8"
+            },
+            {
+                "guid": "3b59ba54e04547b399828844472816f4",
+                "path": "TextStudio.Integration.UniText/Runtime/UniTextAdapterRegistry.cs",
+                "folder": false,
+                "assetSha256": "a7e21d6b6102c9de962ae813d42eedc5435af4acf7b046a68163cc78419c8dc1",
+                "metaSha256": "a4f5282364a264b6cf6461d8932531d08e6c2cba4ce84142acead816b649e4d9"
+            },
+            {
+                "guid": "fdb923d5c9e97435696969770c4b663a",
+                "path": "TextStudio.Integration.UniText/Runtime/UniTextSourceProjection.cs",
+                "folder": false,
+                "assetSha256": "d2560eca5bce7a4b70d7a0c157e5c455fcace840eedf6bc1d7f7587f510e11de",
+                "metaSha256": "394fc2ba71523d8a1aa84245285de8edf2eda40fba8c25c04cbe1107e2157267"
+            },
+            {
+                "guid": "4a5bec0857d14cd0a39c8e6fce3e2b7a",
+                "path": "TextStudio.Integration.UniText/package.json",
+                "folder": false,
+                "assetSha256": "6fd63698c63d755e559fa5973e7adbe97731a857be10bf687d4d7ed3b3f90477",
+                "metaSha256": "c6388ad0eeea7c0c3990fccff83fdfc5ca48eeb99d883c03cc69fe96771ec11d"
+            }
+        ]
+    },
+    "archiveSha256": "c0176fbf236cce7096d82863cf8445e8c44795f8bc94e261fb493fd8e1917051"
+}

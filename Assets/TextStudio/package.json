@@ -1,0 +1,36 @@
+{
+  "name": "com.wetzold.text-studio",
+  "displayName": "Text Studio",
+  "description": "Premium modular text framework for Unity. One semantic animation pipeline for TextMeshPro, existing Unity UI Text, and UI Toolkit, with optional advanced shaping integrations. Drop-in defaults for curves, effects, playbacks, actions, and timings ship as code-defined built-ins so animated text works immediately.",
+  "version": "1.6.0",
+  "unity": "2023.2",
+  "dependencies": {
+    "com.unity.ugui": "2.0.0",
+    "com.unity.modules.audio": "1.0.0",
+    "com.unity.modules.imageconversion": "1.0.0",
+    "com.unity.modules.particlesystem": "1.0.0",
+    "com.unity.modules.uielements": "1.0.0"
+  },
+  "keywords": [
+    "text",
+    "animation",
+    "effects",
+    "typewriter",
+    "reveal",
+    "placement",
+    "TMP",
+    "UGUI",
+    "UITK"
+  ],
+  "category": "Text",
+  "type": "library",
+  "homepage": "https://www.wetzold.com/tools/text-studio/",
+  "documentationUrl": "https://www.wetzold.com/tools/text-studio/docs/",
+  "changelogUrl": "https://www.wetzold.com/tools/text-studio/changelog/",
+  "licensesUrl": "https://www.wetzold.com/tools/text-studio/",
+  "author": {
+    "name": "Impossible Robert",
+    "url": "https://www.wetzold.com/tools",
+    "email": "support@wetzold.com"
+  }
+}

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 8a23d2b1ac137174d94c4e8e01d1320f
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/Shared/Curves And Playback/Effects/Curve
+    Bounce.asset
+  uploadId: 1079828

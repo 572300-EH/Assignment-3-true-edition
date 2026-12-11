@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 6fe21132d462d402f880bced41d0cfd8
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Styles/A14 Mobile UI Dark Pixels
+    Full.asset
+  uploadId: 1079828

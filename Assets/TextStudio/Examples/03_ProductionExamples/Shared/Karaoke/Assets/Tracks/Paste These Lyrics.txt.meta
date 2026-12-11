@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4cd0ce6cc89d86247bbf4914e9e75b12
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/03_ProductionExamples/Shared/Karaoke/Assets/Tracks/Paste
+    These Lyrics.txt
+  uploadId: 1079828

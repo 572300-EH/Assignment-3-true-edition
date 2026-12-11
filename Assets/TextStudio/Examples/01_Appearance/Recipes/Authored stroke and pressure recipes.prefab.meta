@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b6c4f4f93f1df40a3904250f4e517e16
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Recipes/Authored stroke and
+    pressure recipes.prefab
+  uploadId: 1079828

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 9435b5a4dc2847eda01846f6359abec0
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Editor/Inspectors/TextStudio2DReflectionMapConversion.shader
+  uploadId: 1079828

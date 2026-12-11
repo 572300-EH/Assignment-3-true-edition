@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 25e2a44c321db304db47ecf7b4a3ae93
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/04_CompleteDemo/Whisperwood/TextStudioWhisperwood_Canvas.unity
+  uploadId: 1079828

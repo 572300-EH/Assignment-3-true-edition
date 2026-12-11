@@ -1,0 +1,27 @@
+{
+    "name": "TextStudio.Splines",
+    "rootNamespace": "TextStudio.Splines",
+    "references": [
+        "TextStudio",
+        "Unity.TextMeshPro",
+        "Unity.Splines",
+        "Unity.Mathematics"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "USE_SPLINES"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.splines",
+            "expression": "2.0.0",
+            "define": "USE_SPLINES"
+        }
+    ],
+    "noEngineReferences": false
+}

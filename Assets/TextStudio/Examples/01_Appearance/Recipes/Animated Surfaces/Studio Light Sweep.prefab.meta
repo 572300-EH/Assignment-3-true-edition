@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 81655e7b6451a46f48f691f4c05ca147
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Recipes/Animated Surfaces/Studio
+    Light Sweep.prefab
+  uploadId: 1079828

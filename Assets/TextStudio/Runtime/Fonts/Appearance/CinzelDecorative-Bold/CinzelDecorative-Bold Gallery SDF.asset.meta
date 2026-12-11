@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 474065c53b010de429a3c1a77b71bd04
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Fonts/Appearance/CinzelDecorative-Bold/CinzelDecorative-Bold
+    Gallery SDF.asset
+  uploadId: 1079828

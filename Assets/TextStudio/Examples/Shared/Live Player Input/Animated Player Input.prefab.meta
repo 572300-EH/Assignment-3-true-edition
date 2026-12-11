@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 98f78cdfc520056429897d7f93e20a37
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/Shared/Live Player Input/Animated Player
+    Input.prefab
+  uploadId: 1079828

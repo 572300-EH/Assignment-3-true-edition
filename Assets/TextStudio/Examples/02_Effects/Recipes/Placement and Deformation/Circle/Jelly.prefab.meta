@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b8e32e5e2f13e4a228ebf66c851746fe
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Recipes/Placement and Deformation/Circle/Jelly.prefab
+  uploadId: 1079828

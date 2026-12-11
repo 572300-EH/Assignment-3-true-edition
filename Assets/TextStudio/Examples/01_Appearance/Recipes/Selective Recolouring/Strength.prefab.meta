@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 95a6418d4c7de46fb8c20159fd66cb04
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Recipes/Selective Recolouring/Strength.prefab
+  uploadId: 1079828

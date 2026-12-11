@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: dce652ea09b3a36479bf947637ee81b8
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/Shared/Appearance/Relay Icons Sprite.asset
+  uploadId: 1079828

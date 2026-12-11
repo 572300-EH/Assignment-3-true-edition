@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: de2e7069939d45e4bae7cb42b7a9444a
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Rendering/TextStudio2DHeroCompositor.RowMasks.cs
+  uploadId: 1079828

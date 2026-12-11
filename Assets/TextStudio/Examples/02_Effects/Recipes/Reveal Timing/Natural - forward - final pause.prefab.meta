@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1a69bafa5d4b748beada5e703c1d7af4
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Recipes/Reveal Timing/Natural
+    - forward - final pause.prefab
+  uploadId: 1079828

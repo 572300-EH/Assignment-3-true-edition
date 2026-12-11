@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 967bb9eb2a8b8430ca9c0e5156c92a5a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/04_CompleteDemo/Whisperwood/Data/Luma word
+    highlight.asset
+  uploadId: 1079828

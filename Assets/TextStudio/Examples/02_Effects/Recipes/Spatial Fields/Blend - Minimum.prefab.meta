@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a833c42650aab4017b7191db0b0a05ec
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Recipes/Spatial Fields/Blend -
+    Minimum.prefab
+  uploadId: 1079828

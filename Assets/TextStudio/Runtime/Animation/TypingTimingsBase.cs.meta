@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: 6428fba3676d4da99bf0c720ba8800ea
+timeCreated: 1785312000
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Animation/TypingTimingsBase.cs
+  uploadId: 1079828

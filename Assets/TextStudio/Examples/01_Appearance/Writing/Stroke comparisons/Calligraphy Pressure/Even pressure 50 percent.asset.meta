@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: e96d5807d0a234d83a9da119e17a6d4b
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Writing/Stroke comparisons/Calligraphy
+    Pressure/Even pressure 50 percent.asset
+  uploadId: 1079828

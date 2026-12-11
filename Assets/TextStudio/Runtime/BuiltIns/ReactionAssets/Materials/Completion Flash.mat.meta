@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: c0973d5e2c75de24aa718a47365b604d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/BuiltIns/ReactionAssets/Materials/Completion
+    Flash.mat
+  uploadId: 1079828

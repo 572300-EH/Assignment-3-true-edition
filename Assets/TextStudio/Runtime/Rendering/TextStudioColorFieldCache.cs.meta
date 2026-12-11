@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: b57365e455f944ffb10c5b271522aef6
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Rendering/TextStudioColorFieldCache.cs
+  uploadId: 1079828

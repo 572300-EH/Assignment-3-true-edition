@@ -1244,20 +1244,16 @@
       <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.SettingsProvider.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Unity.VSCode.Editor">
-      <HintPath>Library\ScriptAssemblies\Unity.VSCode.Editor.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
     <Reference Include="Unity.RenderPipelines.Universal.2D.Editor.Overrides">
       <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Universal.2D.Editor.Overrides.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Unity.AI.Navigation.Updater">
-      <HintPath>Library\ScriptAssemblies\Unity.AI.Navigation.Updater.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
     <Reference Include="Unity.RenderPipelines.Universal.Editor">
       <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Universal.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.AI.Navigation.Updater">
+      <HintPath>Library\ScriptAssemblies\Unity.AI.Navigation.Updater.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.Timeline">
@@ -1266,6 +1262,10 @@
     </Reference>
     <Reference Include="Unity.AI.Navigation.Editor">
       <HintPath>Library\ScriptAssemblies\Unity.AI.Navigation.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.VSCode.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.VSCode.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="PPv2URPConverters">
@@ -1462,13 +1462,57 @@
       <Project>{2675E939-D730-0BF0-835C-283F6A3CCBDC}</Project>
       <Name>ToonyColorsPro.Demo.Editor</Name>
     </ProjectReference>
+    <ProjectReference Include="TextStudio.Editor.csproj">
+      <Project>{1F3D4C59-E1DE-9287-92D1-A54FDEA5144D}</Project>
+      <Name>TextStudio.Editor</Name>
+    </ProjectReference>
+    <ProjectReference Include="TextStudio.Examples.Editor.csproj">
+      <Project>{F3A14212-B969-EFB9-DA2C-3305D6FED546}</Project>
+      <Name>TextStudio.Examples.Editor</Name>
+    </ProjectReference>
+    <ProjectReference Include="TextStudio.Examples.Tutorials.csproj">
+      <Project>{AC7C9866-DED8-B67D-849B-921CEB4E9289}</Project>
+      <Name>TextStudio.Examples.Tutorials</Name>
+    </ProjectReference>
+    <ProjectReference Include="ImpossibleRobert.Common.Editor.csproj">
+      <Project>{3A5EBACC-EE73-5E54-E536-7F7A31299961}</Project>
+      <Name>ImpossibleRobert.Common.Editor</Name>
+    </ProjectReference>
+    <ProjectReference Include="TextStudio.Timeline.Editor.csproj">
+      <Project>{A52C09D8-5701-2D8E-4742-89B4C580E09E}</Project>
+      <Name>TextStudio.Timeline.Editor</Name>
+    </ProjectReference>
+    <ProjectReference Include="TextStudio.Examples.Whisperwood.csproj">
+      <Project>{3566948D-B077-7E07-AB52-5AB609C88EB1}</Project>
+      <Name>TextStudio.Examples.Whisperwood</Name>
+    </ProjectReference>
+    <ProjectReference Include="TextStudio.Examples.Production.csproj">
+      <Project>{45F06323-716E-80A8-E565-BD45DB851869}</Project>
+      <Name>TextStudio.Examples.Production</Name>
+    </ProjectReference>
+    <ProjectReference Include="TextStudio.csproj">
+      <Project>{C421D0C2-A145-9E98-472D-D3025D96F34D}</Project>
+      <Name>TextStudio</Name>
+    </ProjectReference>
+    <ProjectReference Include="TextStudio.Examples.Whisperwood.InputSystem.csproj">
+      <Project>{3BC6F91B-9F93-87CF-B8E9-B270AACE4E8E}</Project>
+      <Name>TextStudio.Examples.Whisperwood.InputSystem</Name>
+    </ProjectReference>
     <ProjectReference Include="CFXRRuntime.csproj">
       <Project>{7D6929A9-B8D7-7B5B-0526-16F4FB4512ED}</Project>
       <Name>CFXRRuntime</Name>
     </ProjectReference>
+    <ProjectReference Include="TextStudio.Timeline.csproj">
+      <Project>{DF710C24-2F41-3B8B-3743-BFF0CDFDDBF6}</Project>
+      <Name>TextStudio.Timeline</Name>
+    </ProjectReference>
     <ProjectReference Include="CFXR.WelcomeScreen.csproj">
       <Project>{B3BFD70C-6C8F-0F0C-14C5-398CE048C27F}</Project>
       <Name>CFXR.WelcomeScreen</Name>
+    </ProjectReference>
+    <ProjectReference Include="TextStudio.InputSystem.Editor.csproj">
+      <Project>{D5BA85ED-4AE1-10C8-2208-796E9C7EC597}</Project>
+      <Name>TextStudio.InputSystem.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="CFXRDemo.csproj">
       <Project>{393909EC-C411-D09C-3703-2300CEE1F006}</Project>
@@ -1478,9 +1522,17 @@
       <Project>{F80FC84C-E0F5-C0E1-7F1A-14066AD5ACEA}</Project>
       <Name>KinoBloom.Runtime</Name>
     </ProjectReference>
+    <ProjectReference Include="ImpossibleRobert.Common.csproj">
+      <Project>{F922A108-F777-1281-89FD-7AF7575EDD8D}</Project>
+      <Name>ImpossibleRobert.Common</Name>
+    </ProjectReference>
     <ProjectReference Include="CFXREditor.csproj">
       <Project>{7B352340-6510-3F76-EB29-A456BC951804}</Project>
       <Name>CFXREditor</Name>
+    </ProjectReference>
+    <ProjectReference Include="TextStudio.InputSystem.csproj">
+      <Project>{4467736F-A608-E583-23FE-45016B40BB8F}</Project>
+      <Name>TextStudio.InputSystem</Name>
     </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />

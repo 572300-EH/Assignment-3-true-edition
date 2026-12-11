@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 9d5c7b3a4f6e41b2a8c0d7e9f1a2b3c4
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Timeline/TextStudioTimelineReceiver.cs
+  uploadId: 1079828

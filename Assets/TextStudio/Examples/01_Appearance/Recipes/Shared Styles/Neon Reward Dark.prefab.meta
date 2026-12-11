@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: dffd21f988cad47188c9470c25b9856f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Recipes/Shared Styles/Neon
+    Reward Dark.prefab
+  uploadId: 1079828

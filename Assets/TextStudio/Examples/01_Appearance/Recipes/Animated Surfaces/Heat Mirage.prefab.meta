@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 3db7d5f4a04a94a0e9ee4e4ad5eec708
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Recipes/Animated Surfaces/Heat
+    Mirage.prefab
+  uploadId: 1079828

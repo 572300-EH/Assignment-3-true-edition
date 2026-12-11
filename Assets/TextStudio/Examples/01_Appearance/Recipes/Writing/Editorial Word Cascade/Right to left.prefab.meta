@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 73023bfd583f84f318490cc41fc0588c
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Recipes/Writing/Editorial Word
+    Cascade/Right to left.prefab
+  uploadId: 1079828

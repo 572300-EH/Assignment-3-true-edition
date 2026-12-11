@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 1a7da7fa6e711443abbe0e44146b845d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Writing Sources/A10 Luma Authored
+    Reversed.asset
+  uploadId: 1079828

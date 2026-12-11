@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 0194cefe1b1f48f0969db98a7a5b643a
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Runtime/Rendering/TextStudioContourPrecision.cs
+  uploadId: 1079828

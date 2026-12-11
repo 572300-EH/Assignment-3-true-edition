@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 12e14c525685b4d19b5e0806e0627881
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Recipes/Strokes/Stroke To Fill/Bold
+    pressure.prefab
+  uploadId: 1079828

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: dac2eb30498d848b7a39cfd7b57d2470
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Combat/B12 World Calm.prefab
+  uploadId: 1079828

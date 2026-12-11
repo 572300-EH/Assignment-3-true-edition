@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 24571e173f90d4750be66b15d46259fe
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Recipes/Connected surface recipes.prefab
+  uploadId: 1079828

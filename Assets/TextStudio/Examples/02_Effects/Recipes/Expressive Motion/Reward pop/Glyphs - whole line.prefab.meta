@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: cd8df76a92e254beabf2e5622a0ad7da
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Recipes/Expressive Motion/Reward
+    pop/Glyphs - whole line.prefab
+  uploadId: 1079828

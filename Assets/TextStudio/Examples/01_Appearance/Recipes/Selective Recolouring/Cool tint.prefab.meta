@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 58f9fd0aa08b942cc88e4be0cbcf0f75
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/01_Appearance/Recipes/Selective Recolouring/Cool
+    tint.prefab
+  uploadId: 1079828

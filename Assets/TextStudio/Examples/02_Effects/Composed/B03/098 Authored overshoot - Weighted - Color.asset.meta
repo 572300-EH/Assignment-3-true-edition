@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 76e9e008aa9414b92a077466f883f09c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 394000
+  packageName: Text Studio - Text Animation for Unity | TextMeshPro & UI Toolkit
+  packageVersion: 1.6.0
+  assetPath: Assets/TextStudio/Examples/02_Effects/Composed/B03/098 Authored overshoot
+    - Weighted - Color.asset
+  uploadId: 1079828
