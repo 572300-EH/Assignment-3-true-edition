@@ -10,10 +10,9 @@ public class EnemyScript : MonoBehaviour,IDamageable
     [SerializeField] private ParticleSystem ImpactParticles;
     [SerializeField] private Material HitMaterial;
     private PlayerLook playerlook;
+    private ENEMYManager EM;
     private Rigidbody RB;
     private ENEMYHealthBar _healthBar;
-    private EnemyDieCount DIECOUNTER;
-    private GameObject DCOUNTUI;
     private Material NormMaterial;
 
     private ParticleSystem ImpactInstance;
@@ -23,9 +22,8 @@ public class EnemyScript : MonoBehaviour,IDamageable
         NormMaterial = GetComponent<Renderer>().material;
         playerlook = GameObject.FindWithTag("Player").GetComponent<PlayerLook>();
         _healthBar = GetComponentInChildren<ENEMYHealthBar>();
-        DCOUNTUI = GameObject.FindWithTag("DIECOUNTER");
+        EM = GameObject.Find("ENEMYManagers").GetComponent<ENEMYManager>();
         RB = GetComponent<Rigidbody>();
-        DIECOUNTER = DCOUNTUI.GetComponent<EnemyDieCount>();
         if(_healthBar != null)
         {
             _healthBar.Initalize(MAXHealth);
@@ -48,14 +46,15 @@ public class EnemyScript : MonoBehaviour,IDamageable
         spawnImpactParticles();
         if (Health <= 0)
         {
-            if (DIECOUNTER != null)
+            if(EnemyDieCount.Instance != null)
             {
-                DIECOUNTER.UICountCheck();
+                EnemyDieCount.Instance.UICountCheck();
             }
             if (EXPManager.Instance != null)
             {
                 EXPManager.Instance.GainEXP(2);
             }
+            EM.EnemyCurrentlyAlive--;
             Destroy(gameObject);
         }
         StartCoroutine(FlashHitMaterial());

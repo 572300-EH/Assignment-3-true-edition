@@ -3,6 +3,8 @@ using UnityEngine;
 
 public class EnemyDieCount : MonoBehaviour
 {
+    public static EnemyDieCount Instance;
+    
     public int Count;
     public TMP_Text CountTEXT;
 

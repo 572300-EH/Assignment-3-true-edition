@@ -24,7 +24,7 @@ public class EnemyNAV : MonoBehaviour
         }
         else
         {
-            Enemy.ResetPath(); 
+            Destroy(gameObject);
         }
 
     }
