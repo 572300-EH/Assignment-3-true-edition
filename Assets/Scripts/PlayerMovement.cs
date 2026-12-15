@@ -40,34 +40,35 @@ public class PlayerMovement : MonoBehaviour
     {
         if (Keyboard.current.eKey.wasPressedThisFrame)
         {
-            TakeDamage(1);
+            AttemptDamage();
         }
     }
     private void FixedUpdate()
     {
         CheckGround();
         MovePlayer();
-    }
-    void OnJump()//made using input managers from unity
-    {
-        if(IsGrounded)
-        rb.AddForce(new Vector3(0, JumpHeight, 0), ForceMode.Impulse);
-    }
-    void CheckGround()//using position from ground check the radius is the distance and the layer its checking is the mask.
-    {
-        IsGrounded = Physics.CheckSphere(GroundCheck.position, GroundDistance, GroundMask);
-    }
 
-    void OnMovement(InputValue value)
-    {
-        moveInput = value.Get<Vector2>();
+        void OnJump()//made using input managers from unity
+        {
+            if (IsGrounded)
+                rb.AddForce(new Vector3(0, JumpHeight, 0), ForceMode.Impulse);
+        }
+        void CheckGround()//using position from ground check the radius is the distance and the layer its checking is the mask.
+        {
+            IsGrounded = Physics.CheckSphere(GroundCheck.position, GroundDistance, GroundMask);
+        }
 
-    }
-    void MovePlayer()
-    {
-        Vector3 direction = transform.right * moveInput.x + transform.forward * moveInput.y;
-        direction.Normalize();
-        rb.linearVelocity = new Vector3(direction.x * MoveSpeed, rb.linearVelocity.y, direction.z * MoveSpeed);
+        void OnMovement(InputValue value)
+        {
+            moveInput = value.Get<Vector2>();
+
+        }
+        void MovePlayer()
+        {
+            Vector3 direction = transform.right * moveInput.x + transform.forward * moveInput.y;
+            direction.Normalize();
+            rb.linearVelocity = new Vector3(direction.x * MoveSpeed, rb.linearVelocity.y, direction.z * MoveSpeed);
+        }
     }
     private void AttemptDamage()
     {

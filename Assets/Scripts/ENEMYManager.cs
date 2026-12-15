@@ -6,9 +6,11 @@ public class ENEMYManager : MonoBehaviour
 {
     [SerializeField] GameObject Enemy;
     [SerializeField] GameObject Player;
+    [SerializeField] PlayerLook PL;
+    [SerializeField] EXPManager EXP;
     [SerializeField] Transform PlayerPos;
     [SerializeField] Transform EnemiesParent;
-    [SerializeField] float TimeBetweenSpawns = 0.5f;
+    [SerializeField] float TimeBetweenSpawns = 1f;
     public int EnemyCurrentlyAlive;
 
 
@@ -17,7 +19,6 @@ public class ENEMYManager : MonoBehaviour
     [SerializeField] private float MinDistance = 8f;
     [SerializeField] private float NavMeshSearchRadius = 3f;
     [SerializeField] private LayerMask GroundLayer;
-    [SerializeField] private LayerMask ObsticleLayer;
 
 
     public static ENEMYManager Instance;
@@ -30,7 +31,9 @@ public class ENEMYManager : MonoBehaviour
     private void Start()
     {
         if(Player == null)Player = GameObject.FindWithTag("Player");
-        if(Player != null) PlayerPos = Player.transform;
+        if(Player != null) PL = Player.GetComponent<PlayerLook>();
+        if(EXP == null) EXP = GameObject.Find("EXPPARENT").GetComponent<EXPManager>();
+        if (Player != null) PlayerPos = Player.transform;
 
 
         if (EnemiesParent == null) EnemiesParent = GameObject.Find("EnemyContainer").transform;
@@ -45,15 +48,21 @@ public class ENEMYManager : MonoBehaviour
 
         if (CurrentTimeBetweenSpawns <= 0)
         {
-            if (EnemyCurrentlyAlive < 100)
+            if (EnemyCurrentlyAlive < 100 && PlayerPos != null)
             {
-                SpawnEnemy();
-                EnemyCurrentlyAlive++;
+                if (RandomPosition(out Vector3 spawnPos))
+                {
+                    if (PL != null && PL.Alive)
+                    {
+                        SpawnEnemy(spawnPos);
+                        EnemyCurrentlyAlive++;
+                    }
+                }
             }
             CurrentTimeBetweenSpawns = TimeBetweenSpawns;
         }
     }
-    bool RandomPosition()
+    bool RandomPosition(out Vector3 ValidPos)
     {
         for (int i = 0; i < 10; i++)
         {
@@ -63,22 +72,39 @@ public class ENEMYManager : MonoBehaviour
             Vector3 offset = new Vector3((Mathf.Cos(Angle) * Distance), 0f, Mathf.Sin(Angle) * Distance);
             Vector3 Candidate = PlayerPos.position + offset; //anchor to player before sampling
 
-            if(NavMesh.SamplePosition(offset,out NavMeshHit NavHit, NavMeshSearchRadius, NavMesh.AllAreas))
+            if(NavMesh.SamplePosition(Candidate,out NavMeshHit NavHit, NavMeshSearchRadius, NavMesh.AllAreas))
             {
                 if(Vector3.Distance(NavHit.position,PlayerPos.position) >= MinDistance)
                 {
-                    spawnPos = NavHit.position;
+                    ValidPos = NavHit.position;
+                    return true;
+                }
+            }
+            else if(Physics.Raycast(Candidate + Vector3.up * 10f, Vector3.down, out RaycastHit hit, 25f, GroundLayer))
+            {
+             Vector3 GroundPos = hit.point;
+                bool hitsWall = Physics.CheckSphere(GroundPos + Vector3.up * 1f, 0.6f, GroundLayer);
+                
+                if(!hitsWall && Vector3.Distance(GroundPos,PlayerPos.position) >= MinDistance)
+                {
+                    ValidPos = GroundPos;
                     return true;
                 }
             }
         }
-        
+        ValidPos = Vector3.zero;
+        return false;
+
     }
-    void SpawnEnemy()
+    void SpawnEnemy(Vector3 SpawnPos)
     {
         
-            var e = Instantiate(Enemy, RandomPosition(), Quaternion.identity, EnemiesParent);
+            var e = Instantiate(Enemy, SpawnPos, Quaternion.identity, EnemiesParent);
         
+        if(e.TryGetComponent(out NavMeshAgent agent))
+        {
+            agent.Warp(SpawnPos);
+        }
     }
     public void NukeEnemies()
     {

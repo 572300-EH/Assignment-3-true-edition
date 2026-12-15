@@ -128,7 +128,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 45059308}
-  m_Layer: 8
+  m_Layer: 3
   m_Name: WorldManager
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -283,7 +283,7 @@ GameObject:
   - component: {fileID: 97821568}
   - component: {fileID: 97821567}
   - component: {fileID: 97821566}
-  m_Layer: 8
+  m_Layer: 3
   m_Name: PolyShape (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3923,20 +3923,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ENEMYManager
   Enemy: {fileID: 4788941147577093864, guid: a2f3de63501ebc247bfed620a2191cc0, type: 3}
   Player: {fileID: 1476680859}
+  PL: {fileID: 0}
   PlayerPos: {fileID: 0}
   EnemiesParent: {fileID: 791232666}
-  TimeBetweenSpawns: 0.5
+  TimeBetweenSpawns: 1
   EnemyCurrentlyAlive: 0
   CurrentTimeBetweenSpawns: 0
-  spawnrange: 16
-  MinDistance: 3
-  NavMeshSearchRadius: 0
+  spawnrange: 24
+  MinDistance: 8
+  NavMeshSearchRadius: 3
   GroundLayer:
     serializedVersion: 2
-    m_Bits: 0
-  ObsticleLayer:
-    serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 8
 --- !u!1 &133772734
 GameObject:
   m_ObjectHideFlags: 0
@@ -6291,7 +6289,7 @@ GameObject:
   - component: {fileID: 1074623592}
   - component: {fileID: 1074623591}
   - component: {fileID: 1074623590}
-  m_Layer: 8
+  m_Layer: 3
   m_Name: Ground
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6406,7 +6404,7 @@ GameObject:
   - component: {fileID: 1079740092}
   - component: {fileID: 1079740091}
   - component: {fileID: 1079740090}
-  m_Layer: 8
+  m_Layer: 3
   m_Name: PolyShape
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7463,7 +7461,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1242680857}
   - component: {fileID: 1242680856}
-  m_Layer: 8
+  m_Layer: 3
   m_Name: NavMesh Surface
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8306,7 +8304,7 @@ GameObject:
   - component: {fileID: 1686975080}
   - component: {fileID: 1686975079}
   - component: {fileID: 1686975078}
-  m_Layer: 8
+  m_Layer: 3
   m_Name: PolyShape (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9331,7 +9329,7 @@ GameObject:
   - component: {fileID: 1837392992}
   - component: {fileID: 1837392991}
   - component: {fileID: 1837392990}
-  m_Layer: 8
+  m_Layer: 3
   m_Name: Door
   m_TagString: Untagged
   m_Icon: {fileID: 0}
