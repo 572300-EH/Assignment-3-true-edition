@@ -120,8 +120,8 @@ Material:
     - _Glossiness: 0
     - _GlossyReflections: 0
     - _Metallic: 0
-    - _OcclusionStrength: 0.71
-    - _Parallax: 0.08
+    - _OcclusionStrength: 0.726
+    - _Parallax: 0.0331
     - _QueueOffset: 0
     - _ReceiveShadows: 1
     - _Smoothness: 0.037
