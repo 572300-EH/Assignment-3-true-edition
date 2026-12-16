@@ -6,11 +6,12 @@ public class EnemyScript : MonoBehaviour,IDamageable
  
 
     public float Health;
-    public float MAXHealth;
+    public float MAXHealth = 3;
     [SerializeField] private ParticleSystem ImpactParticles;
     [SerializeField] private Material HitMaterial;
     private PlayerLook playerlook;
     private ENEMYManager EM;
+    private EXPManager EXP;
     private Rigidbody RB;
     private ENEMYHealthBar _healthBar;
     private Material NormMaterial;
@@ -18,13 +19,18 @@ public class EnemyScript : MonoBehaviour,IDamageable
     private ParticleSystem ImpactInstance;
     private void Awake()
     {
-        Health = MAXHealth;
+        
         NormMaterial = GetComponent<Renderer>().material;
         playerlook = GameObject.FindWithTag("Player").GetComponent<PlayerLook>();
         _healthBar = GetComponentInChildren<ENEMYHealthBar>();
         EM = GameObject.Find("ENEMYManagers").GetComponent<ENEMYManager>();
+        EXP = GameObject.Find("EXPPARENT").GetComponent<EXPManager>();
         RB = GetComponent<Rigidbody>();
-        if(_healthBar != null)
+        if(EXP.Level > 1) MAXHealth = MAXHealth * (EXP.Level - 1);
+        else 
+        { MAXHealth = 2; }
+        Health = MAXHealth;
+        if (_healthBar != null)
         {
             _healthBar.Initalize(MAXHealth);
         }

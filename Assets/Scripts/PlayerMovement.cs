@@ -2,115 +2,144 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
+[RequireComponent(typeof(Rigidbody))]
 public class PlayerMovement : MonoBehaviour
 {
-    public int Health;//hp
-    public int MaxHealth;
+    [Header("Health Settings")]
+    public int Health;
+    public int MaxHealth = 100;
     public float cooldowndmg = 1.5f;
     private bool CanTakeDamage = true;
 
-    public float MoveSpeed = 5f;//Movement variables.
+    [Header("Movement Settings")]
+    public float MoveSpeed = 5f;
     public float JumpHeight = 5f;
 
-    public Transform GroundCheck;//ground check stuff
+    [Header("Ground Check")]
+    public Transform GroundCheck;
     public float GroundDistance = 0.4f;
     public LayerMask GroundMask;
 
-    private Rigidbody rb;//bools and components.
+    private Rigidbody rb;
     private Vector2 moveInput;
     private bool IsGrounded;
-    private PlayerInput playerinput;
     private PlayerLook playerlook;
     public PlayerHealthBar _healthBar;
+    public EXPManager EXP;
 
     void Start()
     {
-        Time.timeScale = 1;
+        Time.timeScale = 1f;
         Health = MaxHealth;
         rb = GetComponent<Rigidbody>();
         playerlook = GetComponent<PlayerLook>();
-        playerinput = new PlayerInput();
+        EXP = GameObject.Find("EXPPARENT").GetComponent<EXPManager>();
+
         if (_healthBar != null)
         {
             _healthBar.Initalize(Health, MaxHealth);
             _healthBar.SetHealth(Health, MaxHealth);
         }
     }
+
     private void Update()
     {
-        if (Keyboard.current.eKey.wasPressedThisFrame)
-        {
-            AttemptDamage();
-        }
     }
+
     private void FixedUpdate()
     {
         CheckGround();
         MovePlayer();
+    }
 
-        void OnJump()//made using input managers from unity
+    // --- Input System Callbacks (Must be at class level, not inside FixedUpdate) ---
+
+    public void OnJump(InputValue value)
+    {
+        if (value.isPressed && IsGrounded)
         {
-            if (IsGrounded)
-                rb.AddForce(new Vector3(0, JumpHeight, 0), ForceMode.Impulse);
+            rb.AddForce(new Vector3(0f, JumpHeight, 0f), ForceMode.Impulse);
         }
-        void CheckGround()//using position from ground check the radius is the distance and the layer its checking is the mask.
+    }
+
+    public void OnMovement(InputValue value)
+    {
+        moveInput = value.Get<Vector2>();
+    }
+
+    // --- Physics & Movement ---
+
+    private void CheckGround()
+    {
+        if (GroundCheck != null)
         {
             IsGrounded = Physics.CheckSphere(GroundCheck.position, GroundDistance, GroundMask);
         }
-
-        void OnMovement(InputValue value)
-        {
-            moveInput = value.Get<Vector2>();
-
-        }
-        void MovePlayer()
-        {
-            Vector3 direction = transform.right * moveInput.x + transform.forward * moveInput.y;
-            direction.Normalize();
-            rb.linearVelocity = new Vector3(direction.x * MoveSpeed, rb.linearVelocity.y, direction.z * MoveSpeed);
-        }
     }
-    private void AttemptDamage()
+
+    private void MovePlayer()
     {
-        if(CanTakeDamage && Health >= 0)
+        Vector3 direction = transform.right * moveInput.x + transform.forward * moveInput.y;
+
+        if (direction.sqrMagnitude > 1f)
         {
-            StartCoroutine(TakeDamage(1));
+            direction.Normalize();
+        }
+
+        rb.linearVelocity = new Vector3(direction.x * MoveSpeed, rb.linearVelocity.y, direction.z * MoveSpeed);
+    }
+
+    // --- Health & Damage ---
+
+    private void AttemptDamage(int value)
+    {
+        if (CanTakeDamage && Health > 0)
+        {
+            StartCoroutine(TakeDamage(value));
         }
     }
-    IEnumerator TakeDamage(int amount)
+
+    private IEnumerator TakeDamage(int amount)
     {
         CanTakeDamage = false;
         Health = Mathf.Max(0, Health - amount);
-        if (Health < 0) Health = 0;
+
         if (_healthBar != null)
         {
             _healthBar.SetHealth(Health, MaxHealth);
         }
-        if(Health <= 0)
+
+        if (Health <= 0)
         {
             Die();
             yield break;
         }
+
         yield return new WaitForSeconds(cooldowndmg);
         CanTakeDamage = true;
-
     }
+
     private void Die()
     {
-        Cursor.lockState = CursorLockMode.None;//makes mouse stay in the middle of the screen and be invisible.
+        Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
-        if(playerlook != null)
+
+        if (playerlook != null)
         {
             playerlook.Alive = false;
         }
-        RespawnSystem.instance.EnableDeath();
-    }
-    private void OnCollisionEnter(Collision collision)
-    {
-        if (collision.gameObject.CompareTag("Enemy"))
-        {AttemptDamage();
+
+        if (RespawnSystem.instance != null)
+        {
+            RespawnSystem.instance.EnableDeath();
         }
     }
 
+    private void OnCollisionEnter(Collision collision)
+    {
+        if (collision.gameObject.CompareTag("Enemy"))
+        {
+            AttemptDamage();
+        }
+    }
 }
-
