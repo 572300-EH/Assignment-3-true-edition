@@ -66,12 +66,14 @@ public class ENEMYManager : MonoBehaviour
     {
         for (int i = 0; i < 10; i++)
         {
+            
             float Angle = Random.Range(0f, Mathf.PI * 2f);
             float Distance = Random.Range(MinDistance, spawnrange);
 
             Vector3 offset = new Vector3((Mathf.Cos(Angle) * Distance), 0f, Mathf.Sin(Angle) * Distance);
             Vector3 Candidate = PlayerPos.position + offset; //anchor to player before sampling
 
+            //all these if statements are to check if the enemy is spawning with ground under it or if its in a wall.
             if(NavMesh.SamplePosition(Candidate,out NavMeshHit NavHit, NavMeshSearchRadius, NavMesh.AllAreas))
             {
                 if(Vector3.Distance(NavHit.position,PlayerPos.position) >= MinDistance)
@@ -116,7 +118,7 @@ public class ENEMYManager : MonoBehaviour
     }
     public GameObject EnemyChoice()
     {
-               // Placeholder for enemy selection logic
+         // Placeholder for enemy selection logic
         // Currently returns the Faceless enemy prefab
         return EnemyFaceless;
     }

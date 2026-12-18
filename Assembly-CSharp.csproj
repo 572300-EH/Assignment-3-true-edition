@@ -62,23 +62,25 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\Eugatnom\GritlineToonShader\Demo\Scripts\RotatePlanetDemo.cs" />
+    <Compile Include="Assets\Scripts\EnemyScripts\EnemyScipt.cs" />
+    <Compile Include="Assets\Scripts\CardSCripts\CARDSO.cs" />
     <Compile Include="Assets\PlayerInput.cs" />
+    <Compile Include="Assets\Scripts\PlayerScripts\EXP Manager.cs" />
     <Compile Include="Assets\Eugatnom\GritlineToonShader\Demo\Scripts\RotateInn.cs" />
-    <Compile Include="Assets\Scripts\PlayerLook.cs" />
-    <Compile Include="Assets\Scripts\EnemyScipt.cs" />
-    <Compile Include="Assets\Scripts\Slash.cs" />
-    <Compile Include="Assets\Scripts\Respawn System.cs" />
-    <Compile Include="Assets\Scripts\Enemy NAV.cs" />
-    <Compile Include="Assets\Scripts\CARDSO.cs" />
-    <Compile Include="Assets\Scripts\EXP Manager.cs" />
-    <Compile Include="Assets\Scripts\ENEMYManager.cs" />
-    <Compile Include="Assets\Scripts\BillBoard Script.cs" />
+    <Compile Include="Assets\Scripts\PlayerScripts\Player Health Bar.cs" />
+    <Compile Include="Assets\Scripts\CardSCripts\Card.cs" />
+    <Compile Include="Assets\Scripts\CardSCripts\Card Manager.cs" />
+    <Compile Include="Assets\Scripts\EnemyScripts\Enemy NAV.cs" />
+    <Compile Include="Assets\Scripts\Misc\Respawn System.cs" />
+    <Compile Include="Assets\Scripts\EnemyScripts\ENEMYHealthBar1.cs" />
+    <Compile Include="Assets\Scripts\EnemyScripts\ENEMYManager.cs" />
     <Compile Include="Assets\TutorialInfo\Scripts\Readme.cs" />
-    <Compile Include="Assets\Scripts\PlayerMovement.cs" />
-    <Compile Include="Assets\Scripts\Melee.cs" />
-    <Compile Include="Assets\Scripts\ENEMYHealthBar1.cs" />
-    <Compile Include="Assets\Scripts\Player Health Bar.cs" />
-    <Compile Include="Assets\Scripts\Enemy Die Count.cs" />
+    <Compile Include="Assets\Scripts\PlayerScripts\PlayerLook.cs" />
+    <Compile Include="Assets\Scripts\EnemyScripts\Enemy Die Count.cs" />
+    <Compile Include="Assets\Scripts\PlayerScripts\Melee.cs" />
+    <Compile Include="Assets\Scripts\PlayerScripts\PlayerMovement.cs" />
+    <Compile Include="Assets\Scripts\PlayerScripts\Slash.cs" />
+    <Compile Include="Assets\Scripts\EnemyScripts\BillBoard Script.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\TextMesh Pro\Shaders\TMPro.cginc" />
@@ -681,6 +683,14 @@
     </Reference>
     <Reference Include="System.Runtime.CompilerServices.Unsafe">
       <HintPath>Library\PackageCache\com.unity.collections@aea9d3bd5e19\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Android.Types">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Data\PlaybackEngines\AndroidPlayer\Unity.Android.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Android.Gradle">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Data\PlaybackEngines\AndroidPlayer\Unity.Android.Gradle.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="netstandard">
