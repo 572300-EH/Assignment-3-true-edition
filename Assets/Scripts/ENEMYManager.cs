@@ -4,7 +4,7 @@ using UnityEngine.InputSystem;
 
 public class ENEMYManager : MonoBehaviour
 {
-    [SerializeField] GameObject Enemy;
+    [SerializeField] GameObject EnemyFaceless;
     [SerializeField] GameObject Player;
     [SerializeField] PlayerLook PL;
     [SerializeField] EXPManager EXP;
@@ -15,8 +15,8 @@ public class ENEMYManager : MonoBehaviour
 
 
     [SerializeField] private float CurrentTimeBetweenSpawns;
-    [SerializeField] private float spawnrange = 24f;
-    [SerializeField] private float MinDistance = 8f;
+    [SerializeField] private float spawnrange = 60f;
+    [SerializeField] private float MinDistance = 24f;
     [SerializeField] private float NavMeshSearchRadius = 3f;
     [SerializeField] private LayerMask GroundLayer;
 
@@ -99,7 +99,7 @@ public class ENEMYManager : MonoBehaviour
     void SpawnEnemy(Vector3 SpawnPos)
     {
         
-            var e = Instantiate(Enemy, SpawnPos, Quaternion.identity, EnemiesParent);
+            var e = Instantiate(EnemyChoice(), SpawnPos, Quaternion.identity, EnemiesParent);
         
         if(e.TryGetComponent(out NavMeshAgent agent))
         {
@@ -113,5 +113,11 @@ public class ENEMYManager : MonoBehaviour
         {
             Destroy(e.gameObject);
         }
+    }
+    public GameObject EnemyChoice()
+    {
+               // Placeholder for enemy selection logic
+        // Currently returns the Faceless enemy prefab
+        return EnemyFaceless;
     }
 }

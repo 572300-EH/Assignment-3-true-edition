@@ -8,7 +8,7 @@ public class PlayerMovement : MonoBehaviour
     [Header("Health Settings")]
     public int Health;
     public int MaxHealth = 100;
-    public float cooldowndmg = 1.5f;
+    public float cooldowndmg = 0.6f;
     private bool CanTakeDamage = true;
 
     [Header("Movement Settings")]
@@ -24,6 +24,7 @@ public class PlayerMovement : MonoBehaviour
     private Vector2 moveInput;
     private bool IsGrounded;
     private PlayerLook playerlook;
+    [SerializeField]private EnemyScript enemyScript;
     public PlayerHealthBar _healthBar;
     public EXPManager EXP;
 
@@ -91,11 +92,11 @@ public class PlayerMovement : MonoBehaviour
 
     // --- Health & Damage ---
 
-    private void AttemptDamage(int value)
+    private void AttemptDamage()
     {
         if (CanTakeDamage && Health > 0)
         {
-            StartCoroutine(TakeDamage(value));
+            StartCoroutine(TakeDamage(1));
         }
     }
 

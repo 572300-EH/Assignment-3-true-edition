@@ -9,6 +9,7 @@ public class EnemyScript : MonoBehaviour,IDamageable
     public float MAXHealth = 3;
     [SerializeField] private ParticleSystem ImpactParticles;
     [SerializeField] private Material HitMaterial;
+    [SerializeField] private int EnemyType;
     private PlayerLook playerlook;
     private ENEMYManager EM;
     private EXPManager EXP;
@@ -26,6 +27,8 @@ public class EnemyScript : MonoBehaviour,IDamageable
         EM = GameObject.Find("ENEMYManagers").GetComponent<ENEMYManager>();
         EXP = GameObject.Find("EXPPARENT").GetComponent<EXPManager>();
         RB = GetComponent<Rigidbody>();
+       
+        
         if(EXP.Level > 1) MAXHealth = MAXHealth * (EXP.Level - 1);
         else 
         { MAXHealth = 2; }
